@@ -32,7 +32,7 @@
     "description": "The label of footer link with label=Glossario linking to /docs/aiuto/glossario"
   },
   "copyright": {
-    "message": "Copyright © 2026 Alessandro Sester. Documentación de usuario de Home Control.",
+    "message": "Copyright © 2026 Home Control. Documentación de usuario.",
     "description": "The footer copyright"
   }
 }
