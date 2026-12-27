@@ -93,7 +93,7 @@ export default function Mail() {
             <Translate id="contact.error">Invio non riuscito. Riprova tra qualche minuto.</Translate>
           </p>
         )}
-        <p>
+        <p style={{marginTop: '1.5rem'}}>
           <Translate id="contact.androidInvite">
             L'accesso all'app Android è disponibile solo su invito: se sei interessato, scrivimi e ti spiegherò come funziona.
           </Translate>
