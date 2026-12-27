@@ -70,7 +70,7 @@ const config = {
           {to: '/docs/primi-passi/panoramica', label: 'Primi passi', position: 'left'},
           {to: '/docs/plugin/panoramica', label: 'Plugin', position: 'left'},
           {to: '/docs/android/panoramica', label: 'Android', position: 'left'},
-          {label: 'Contatti', href: 'mailto:alessandro.sester@gmail.com', position: 'right'},
+          {type: 'custom-contact', position: 'right'},
           {type: 'localeDropdown', position: 'right'},
         ],
       },
