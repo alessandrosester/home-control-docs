@@ -9,5 +9,5 @@
 | DOC-05 | English, French, Spanish and German equivalents | Done |
 | DOC-06 | Production build, link and confidentiality review | Done |
 | DOC-07 | Owner review and publication authorization | Done (2026-12-27: keep repository private, publish wiki only) |
-| DOC-08 | Enable GitHub Pages (Actions source) and push deploy trigger | Done (owner authorized 2026-12-27; repository stays private) |
-| DOC-09 | Weekly synchronization review, Mondays 07:00 Europe/Rome | Pending setup |
+| DOC-08 | Enable GitHub Pages (Actions source) and push deploy trigger | Done (2026-12-27: owner authorized making this documentation repository public because Pages is unavailable for private repositories on the current plan; application repositories stay private) |
+| DOC-09 | Weekly synchronization review, Mondays 07:00 Europe/Rome | Done (scheduled; first run 2026-12-28) |
