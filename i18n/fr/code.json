@@ -410,10 +410,10 @@
     "message": "Contact"
   },
   "contact.description": {
-    "message": "Écrivez à Alessandro pour des informations sur Home Control."
+    "message": "Écrivez pour des informations sur Home Control."
   },
   "contact.intro": {
-    "message": "Remplissez le formulaire : votre message arrive directement à Alessandro par email."
+    "message": "Remplissez le formulaire : votre message arrive directement par email."
   },
   "contact.name": {
     "message": "Nom"
@@ -437,10 +437,10 @@
     "message": "Envoyer"
   },
   "contact.sent": {
-    "message": "Message envoyé. Merci, Alessandro vous répondra par email."
+    "message": "Message envoyé. Merci, nous vous répondrons par email."
   },
   "contact.error": {
-    "message": "L'envoi a échoué. Réessayez, ou écrivez à"
+    "message": "L'envoi a échoué. Réessayez dans quelques minutes."
   },
   "contact.staticIntro": {
     "message": "Pour des informations sur Home Control, vous pouvez me contacter par email :"

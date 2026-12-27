@@ -42,14 +42,14 @@ export default function Mail() {
   return (
     <Layout
       title={translate({id: 'contact.title', message: 'Contatti'})}
-      description={translate({id: 'contact.description', message: 'Scrivi ad Alessandro per informazioni su Home Control.'})}>
+      description={translate({id: 'contact.description', message: 'Scrivi per informazioni su Home Control.'})}>
       <main className="container margin-vert--lg" style={{maxWidth: '640px'}}>
         <h1>
           <Translate id="contact.title">Contatti</Translate>
         </h1>
         <p>
           <Translate id="contact.intro">
-            Compila il modulo: il messaggio arriva direttamente ad Alessandro via email.
+            Compila il modulo: il messaggio arriva direttamente via email.
           </Translate>
         </p>
         <form onSubmit={onSubmit}>
@@ -85,21 +85,14 @@ export default function Mail() {
         </form>
         {state === 'sent' && (
           <p className="alert alert--success margin-top--md" role="status">
-            <Translate id="contact.sent">Messaggio inviato. Grazie, Alessandro ti risponderà via email.</Translate>
+            <Translate id="contact.sent">Messaggio inviato. Grazie, ti risponderemo via email.</Translate>
           </p>
         )}
         {state === 'error' && (
           <p className="alert alert--danger margin-top--md" role="alert">
-            <Translate id="contact.error">Invio non riuscito. Riprova, oppure scrivi a</Translate>{' '}
-            <a href="mailto:alessandro.sester@gmail.com">alessandro.sester@gmail.com</a>.
+            <Translate id="contact.error">Invio non riuscito. Riprova tra qualche minuto.</Translate>
           </p>
         )}
-        <p className="margin-top--lg">
-          <Translate id="contact.staticIntro">
-            Per informazioni su Home Control puoi contattarmi via email:
-          </Translate>{' '}
-          <a href="mailto:alessandro.sester@gmail.com">alessandro.sester@gmail.com</a>
-        </p>
         <p>
           <Translate id="contact.androidInvite">
             L'accesso all'app Android è disponibile solo su invito: se sei interessato, scrivimi e ti spiegherò come funziona.

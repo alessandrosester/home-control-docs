@@ -94,7 +94,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Alessandro Sester. Documentazione utente Home Control.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Home Control. Documentazione utente.`,
       },
       prism: {
         theme: prismThemes.github,
