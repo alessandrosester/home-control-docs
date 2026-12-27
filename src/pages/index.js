@@ -22,7 +22,7 @@ function HomepageHeader() {
         </div>
         <p className="hero__subtitle">
           <Translate id="homepage.tagline">
-            Home Control HMS centralizza dispositivi e automazioni di marchi diversi in un'unica interfaccia Web, con l'app Android a supporto per smartphone, tablet e notifiche.
+            Home Control centralizza dispositivi e automazioni di marchi diversi in un'unica interfaccia Web, con l'app Android a supporto per smartphone, tablet e notifiche.
           </Translate>
         </p>
         <div className={styles.buttons}>
