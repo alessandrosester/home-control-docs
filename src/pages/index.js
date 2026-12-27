@@ -33,6 +33,11 @@ function HomepageHeader() {
             <Translate id="homepage.plugins">Plugin e integrazioni</Translate>
           </Link>
         </div>
+        <p style={{marginTop: '1rem', fontSize: '0.95rem', opacity: 0.85}}>
+          <Translate id="homepage.androidInvite">
+            L'accesso all'app Android è disponibile solo su invito.
+          </Translate>
+        </p>
       </div>
     </header>
   );

@@ -441,5 +441,14 @@
   },
   "contact.error": {
     "message": "Sending failed. Please try again, or write to"
+  },
+  "contact.staticIntro": {
+    "message": "For information about Home Control, you can contact me by email:"
+  },
+  "contact.androidInvite": {
+    "message": "Access to the Android app is by invitation only: if you are interested, write to me and I will explain how it works."
+  },
+  "homepage.androidInvite": {
+    "message": "Access to the Android app is by invitation only."
   }
 }

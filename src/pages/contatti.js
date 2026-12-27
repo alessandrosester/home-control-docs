@@ -1,42 +1,8 @@
-import React, {useState} from 'react';
+import React from 'react';
 import Layout from '@theme/Layout';
 import Translate, {translate} from '@docusaurus/Translate';
 
 export default function Contatti() {
-  const [state, setState] = useState('idle');
-
-  async function onSubmit(event) {
-    event.preventDefault();
-    setState('sending');
-    const data = new FormData(event.target);
-    try {
-      const response = await fetch(
-        'https://formsubmit.co/ajax/alessandro.sester@gmail.com',
-        {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-          body: JSON.stringify({
-            name: data.get('name'),
-            email: data.get('email'),
-            _subject: `Home Control - ${data.get('subject')}`,
-            message: data.get('message'),
-            _template: 'table',
-          }),
-        },
-      );
-      const result = await response.json();
-      setState(result.success === 'true' || result.success === true ? 'sent' : 'error');
-      if (result.success === 'true' || result.success === true) {
-        event.target.reset();
-      }
-    } catch {
-      setState('error');
-    }
-  }
-
-  const field = {display: 'block', width: '100%', padding: '0.7rem', marginTop: '0.35rem', borderRadius: '8px', border: '1px solid var(--ifm-color-emphasis-300)', background: 'var(--ifm-background-surface-color)', color: 'var(--ifm-font-color-base)'};
-  const label = {display: 'block', marginBottom: '1rem', fontWeight: 600};
-
   return (
     <Layout
       title={translate({id: 'contact.title', message: 'Contatti'})}
@@ -46,52 +12,18 @@ export default function Contatti() {
           <Translate id="contact.title">Contatti</Translate>
         </h1>
         <p>
-          <Translate id="contact.intro">
-            Compila il modulo: il messaggio arriva direttamente ad Alessandro via email.
+          <Translate id="contact.staticIntro">
+            Per informazioni su Home Control puoi contattarmi via email:
           </Translate>
         </p>
-        <form onSubmit={onSubmit}>
-          <label style={label}>
-            <Translate id="contact.name">Nome</Translate>
-            <input style={field} type="text" name="name" required />
-          </label>
-          <label style={label}>
-            <Translate id="contact.email">La tua email</Translate>
-            <input style={field} type="email" name="email" required />
-          </label>
-          <label style={label}>
-            <Translate id="contact.subject">Oggetto</Translate>
-            <input
-              style={field}
-              type="text"
-              name="subject"
-              required
-              defaultValue={translate({id: 'contact.subjectDefault', message: 'Richiesta informazioni'})}
-            />
-          </label>
-          <label style={label}>
-            <Translate id="contact.message">Messaggio</Translate>
-            <textarea style={field} name="message" rows="6" required />
-          </label>
-          <button className="button button--primary button--lg" type="submit" disabled={state === 'sending'}>
-            {state === 'sending' ? (
-              <Translate id="contact.sending">Invio in corso…</Translate>
-            ) : (
-              <Translate id="contact.send">Invia</Translate>
-            )}
-          </button>
-        </form>
-        {state === 'sent' && (
-          <p className="alert alert--success margin-top--md" role="status">
-            <Translate id="contact.sent">Messaggio inviato. Grazie, Alessandro ti risponderà via email.</Translate>
-          </p>
-        )}
-        {state === 'error' && (
-          <p className="alert alert--danger margin-top--md" role="alert">
-            <Translate id="contact.error">Invio non riuscito. Riprova, oppure scrivi a</Translate>{' '}
-            <a href="mailto:alessandro.sester@gmail.com">alessandro.sester@gmail.com</a>.
-          </p>
-        )}
+        <p style={{fontSize: '1.2rem', fontWeight: 600}}>
+          <a href="mailto:alessandro.sester@gmail.com">alessandro.sester@gmail.com</a>
+        </p>
+        <p>
+          <Translate id="contact.androidInvite">
+            L'accesso all'app Android è disponibile solo su invito: se sei interessato, scrivimi e ti spiegherò come funziona.
+          </Translate>
+        </p>
       </main>
     </Layout>
   );
