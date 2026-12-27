@@ -450,5 +450,8 @@
   },
   "homepage.androidInvite": {
     "message": "El acceso a la app Android es solo con invitación."
+  },
+  "contact.privacy": {
+    "message": "He leído y acepto la política de privacidad y doy mi consentimiento para el tratamiento de mis datos para responder a esta solicitud."
   }
 }

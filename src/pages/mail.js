@@ -75,6 +75,14 @@ export default function Mail() {
             <Translate id="contact.message">Messaggio</Translate>
             <textarea style={field} name="message" rows="6" required />
           </label>
+          <label style={{display: 'flex', gap: '0.6rem', alignItems: 'flex-start', marginBottom: '1rem', fontWeight: 400}}>
+            <input type="checkbox" name="privacy" required style={{marginTop: '0.3rem'}} />
+            <span>
+              <Translate id="contact.privacy">
+                Ho letto e accetto l'informativa privacy e acconsento al trattamento dei miei dati per rispondere a questa richiesta.
+              </Translate>
+            </span>
+          </label>
           <button className="button button--primary button--lg" type="submit" disabled={state === 'sending'}>
             {state === 'sending' ? (
               <Translate id="contact.sending">Invio in corso…</Translate>
