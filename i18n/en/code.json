@@ -405,5 +405,41 @@
   },
   "homepage.screenshots.mobile": {
     "message": "The same home from your smartphone"
+  },
+  "contact.title": {
+    "message": "Contact"
+  },
+  "contact.description": {
+    "message": "Write to Alessandro for information about Home Control."
+  },
+  "contact.intro": {
+    "message": "Fill in the form: your message goes straight to Alessandro by email."
+  },
+  "contact.name": {
+    "message": "Name"
+  },
+  "contact.email": {
+    "message": "Your email"
+  },
+  "contact.subject": {
+    "message": "Subject"
+  },
+  "contact.subjectDefault": {
+    "message": "Information request"
+  },
+  "contact.message": {
+    "message": "Message"
+  },
+  "contact.sending": {
+    "message": "Sending…"
+  },
+  "contact.send": {
+    "message": "Send"
+  },
+  "contact.sent": {
+    "message": "Message sent. Thank you, Alessandro will reply by email."
+  },
+  "contact.error": {
+    "message": "Sending failed. Please try again, or write to"
   }
 }
