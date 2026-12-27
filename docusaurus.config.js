@@ -94,7 +94,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Home Control. Documentazione utente.`,
+        copyright: 'Copyright © Home Control. Documentazione utente.',
       },
       prism: {
         theme: prismThemes.github,
