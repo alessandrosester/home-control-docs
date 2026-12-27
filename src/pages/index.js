@@ -22,8 +22,7 @@ function HomepageHeader() {
         </div>
         <p className="hero__subtitle">
           <Translate id="homepage.tagline">
-            La casa, i suoi dispositivi e le sue automazioni in un unico posto:
-            guida pratica per chi la vive e per chi la installa.
+            Home Control HMS centralizza dispositivi e automazioni di marchi diversi in un'unica interfaccia Web, con l'app Android a supporto per smartphone, tablet e notifiche.
           </Translate>
         </p>
         <div className={styles.buttons}>
