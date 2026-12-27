@@ -42,3 +42,33 @@
 .markdown img {
   border-radius: 12px;
 }
+
+/* Hero: black in dark mode, very light in light mode */
+[data-theme='light'] .hero--primary {
+  background: #f5f5f7;
+  color: #111116;
+}
+
+.hero--primary .button--secondary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #111116;
+}
+
+.hero--primary .button--outline.button--secondary {
+  background: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+[data-theme='light'] .hero--primary .button--secondary {
+  background: #111116;
+  border-color: #111116;
+  color: #ffffff;
+}
+
+[data-theme='light'] .hero--primary .button--outline.button--secondary {
+  background: transparent;
+  border-color: #111116;
+  color: #111116;
+}

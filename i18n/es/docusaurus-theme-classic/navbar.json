@@ -22,5 +22,9 @@
   "item.label.Android": {
     "message": "Android",
     "description": "Navbar item with label Android"
+  },
+  "item.label.Contatti": {
+    "message": "Contacto",
+    "description": "Navbar item with label Contatti"
   }
 }
