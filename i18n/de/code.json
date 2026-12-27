@@ -292,7 +292,7 @@
     "message": "Alle Ergebnisse anzeigen"
   },
   "theme.SearchBar.label": {
-    "message": "Suche",
+    "message": "Suchen",
     "description": "The ARIA label and placeholder for search button"
   },
   "theme.SearchPage.existingResultsTitle": {

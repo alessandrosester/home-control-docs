@@ -1,0 +1,6 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Cerca",
+    "description": "The ARIA label and placeholder for search button"
+  }
+}

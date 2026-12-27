@@ -72,3 +72,21 @@
   border-color: #111116;
   color: #111116;
 }
+
+/* Footer: very light with dark text in light mode, black with white text in dark mode */
+[data-theme='light'] .footer {
+  --ifm-footer-background-color: #f5f5f7;
+  --ifm-footer-color: #111116;
+  --ifm-footer-link-color: #111116;
+  --ifm-footer-title-color: #111116;
+  background: #f5f5f7;
+  color: #111116;
+}
+[data-theme='dark'] .footer {
+  --ifm-footer-background-color: #000000;
+  --ifm-footer-color: #ffffff;
+  --ifm-footer-link-color: #ffffff;
+  --ifm-footer-title-color: #ffffff;
+  background: #000000;
+  color: #ffffff;
+}
