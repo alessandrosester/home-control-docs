@@ -1,0 +1,38 @@
+{
+  "link.title.Guida": {
+    "message": "Guide",
+    "description": "The title of the footer links column with title=Guida in the footer"
+  },
+  "link.title.Aiuto": {
+    "message": "Aide",
+    "description": "The title of the footer links column with title=Aiuto in the footer"
+  },
+  "link.item.label.Introduzione": {
+    "message": "Introduction",
+    "description": "The label of footer link with label=Introduzione linking to /docs/intro"
+  },
+  "link.item.label.Primi passi": {
+    "message": "Premiers pas",
+    "description": "The label of footer link with label=Primi passi linking to /docs/primi-passi/panoramica"
+  },
+  "link.item.label.Plugin e integrazioni": {
+    "message": "Plugins et intégrations",
+    "description": "The label of footer link with label=Plugin e integrazioni linking to /docs/plugin/panoramica"
+  },
+  "link.item.label.Risoluzione problemi": {
+    "message": "Résolution des problèmes",
+    "description": "The label of footer link with label=Risoluzione problemi linking to /docs/aiuto/risoluzione-problemi"
+  },
+  "link.item.label.Domande frequenti": {
+    "message": "Questions fréquentes",
+    "description": "The label of footer link with label=Domande frequenti linking to /docs/aiuto/faq"
+  },
+  "link.item.label.Glossario": {
+    "message": "Glossaire",
+    "description": "The label of footer link with label=Glossario linking to /docs/aiuto/glossario"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 Alessandro Sester. Documentation utilisateur Home Control.",
+    "description": "The footer copyright"
+  }
+}

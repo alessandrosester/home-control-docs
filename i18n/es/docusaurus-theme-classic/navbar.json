@@ -1,0 +1,26 @@
+{
+  "title": {
+    "message": "Home Control",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Home Control",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Wiki": {
+    "message": "Wiki",
+    "description": "Navbar item with label Wiki"
+  },
+  "item.label.Primi passi": {
+    "message": "Primeros pasos",
+    "description": "Navbar item with label Primi passi"
+  },
+  "item.label.Plugin": {
+    "message": "Plugin",
+    "description": "Navbar item with label Plugin"
+  },
+  "item.label.Android": {
+    "message": "Android",
+    "description": "Navbar item with label Android"
+  }
+}

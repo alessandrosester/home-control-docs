@@ -1,0 +1,70 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.wikiSidebar.category.Primi passi": {
+    "message": "Getting started",
+    "description": "The label for category 'Primi passi' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Primi passi.link.generated-index.description": {
+    "message": "The ecosystem, access and roles, and the first-time setup of an empty home.",
+    "description": "The generated-index page description for category 'Primi passi' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Guida utente": {
+    "message": "User guide",
+    "description": "The label for category 'Guida utente' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Guida utente.link.generated-index.description": {
+    "message": "Everyday use: main screen, gates, cameras, climate, map, notifications, assistant and automations.",
+    "description": "The generated-index page description for category 'Guida utente' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Impostazioni Web": {
+    "message": "Web settings",
+    "description": "The label for category 'Impostazioni Web' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Impostazioni Web.link.generated-index.description": {
+    "message": "General settings, plugins, areas, map, users, AI assistant and Home Control support.",
+    "description": "The generated-index page description for category 'Impostazioni Web' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Plugin e integrazioni": {
+    "message": "Plugins and integrations",
+    "description": "The label for category 'Plugin e integrazioni' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Plugin e integrazioni.link.generated-index.description": {
+    "message": "Connecting and using the plugins and services linked to Home Control.",
+    "description": "The generated-index page description for category 'Plugin e integrazioni' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.App Android": {
+    "message": "Android app",
+    "description": "The label for category 'App Android' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.App Android.link.generated-index.description": {
+    "message": "Guide to the Home Control Android app: first start-up, everyday use, settings, cameras, wall tablet, local assistant, Android Auto, permissions and diagnostics.",
+    "description": "The generated-index page description for category 'App Android' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Guida installatore": {
+    "message": "Installer guide",
+    "description": "The label for category 'Guida installatore' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Guida installatore.link.generated-index.description": {
+    "message": "Authorised installation, administration, updates and diagnostics, with no programming.",
+    "description": "The generated-index page description for category 'Guida installatore' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Sicurezza, privacy e licenza": {
+    "message": "Security, privacy and licence",
+    "description": "The label for category 'Sicurezza, privacy e licenza' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Sicurezza, privacy e licenza.link.generated-index.description": {
+    "message": "Access, PINs, permissions, images, artificial intelligence and the software terms of use.",
+    "description": "The generated-index page description for category 'Sicurezza, privacy e licenza' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Aiuto": {
+    "message": "Help",
+    "description": "The label for category 'Aiuto' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.wikiSidebar.category.Aiuto.link.generated-index.description": {
+    "message": "Troubleshooting, frequently asked questions, glossary, compatibility and features currently in preparation.",
+    "description": "The generated-index page description for category 'Aiuto' in sidebar 'wikiSidebar'"
+  }
+}
