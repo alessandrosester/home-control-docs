@@ -1,1 +1,1 @@
-# home-control-wiki
+# home-control-docs
