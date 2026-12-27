@@ -1,25 +1,49 @@
+.heroBrand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.heroBrand h1 {
+  margin: 0;
+  text-align: left;
+}
+
 .heroLogo {
-  width: 112px;
-  height: 112px;
-  border-radius: 24px;
-  margin-bottom: 1.25rem;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
 }
 
 .heroBanner {
-  padding: 4rem 0;
+  padding: 2.25rem 0;
   text-align: center;
   position: relative;
   overflow: hidden;
 }
 
 @media screen and (max-width: 996px) {
-  .heroLogo {
-  width: 112px;
-  height: 112px;
-  border-radius: 24px;
-  margin-bottom: 1.25rem;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  .heroBrand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.heroBrand h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.heroLogo {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
 }
 
 .heroBanner {

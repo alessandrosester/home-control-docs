@@ -14,10 +14,12 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
-        <img src={logo} alt="Home Control" className={styles.heroLogo} />
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
+        <div className={styles.heroBrand}>
+          <img src={logo} alt="Home Control" className={styles.heroLogo} />
+          <Heading as="h1" className="hero__title">
+            {siteConfig.title}
+          </Heading>
+        </div>
         <p className="hero__subtitle">
           <Translate id="homepage.tagline">
             La casa, i suoi dispositivi e le sue automazioni in un unico posto:
