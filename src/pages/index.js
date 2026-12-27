@@ -10,9 +10,11 @@ import styles from './index.module.css';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
+  const logo = useBaseUrl('/img/logo.png');
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
+        <img src={logo} alt="Home Control" className={styles.heroLogo} />
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>

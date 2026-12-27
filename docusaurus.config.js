@@ -5,7 +5,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'Home Control',
   tagline: 'La guida per chi vive la casa e per chi la installa',
-  favicon: 'img/favicon.svg',
+  favicon: 'img/favicon.png',
 
   url: 'https://alessandrosester.github.io',
   baseUrl: '/home-control-docs/',
@@ -60,11 +60,11 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/social-card.svg',
-      colorMode: {respectPrefersColorScheme: true},
+      image: 'img/logo.png',
+      colorMode: {defaultMode: 'dark', respectPrefersColorScheme: false},
       navbar: {
         title: 'Home Control',
-        logo: {alt: 'Home Control', src: 'img/logo.svg'},
+        logo: {alt: 'Home Control', src: 'img/logo.png'},
         items: [
           {type: 'docSidebar', sidebarId: 'wikiSidebar', position: 'left', label: 'Wiki'},
           {to: '/docs/primi-passi/panoramica', label: 'Primi passi', position: 'left'},

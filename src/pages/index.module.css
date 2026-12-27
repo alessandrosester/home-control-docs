@@ -1,3 +1,11 @@
+.heroLogo {
+  width: 112px;
+  height: 112px;
+  border-radius: 24px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
 .heroBanner {
   padding: 4rem 0;
   text-align: center;
@@ -6,7 +14,15 @@
 }
 
 @media screen and (max-width: 996px) {
-  .heroBanner {
+  .heroLogo {
+  width: 112px;
+  height: 112px;
+  border-radius: 24px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.heroBanner {
     padding: 2rem;
   }
 }
