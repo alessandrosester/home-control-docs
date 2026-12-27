@@ -10,6 +10,28 @@ Home Control brings together the connected devices in a home on a single screen:
 
 This guide is written for people who use the home every day and for the installer who sets it up. It explains what you see, what each button does and what to expect when something is unreachable. You do not need to know how the programme works internally.
 
+## HMS philosophy and integrations {#hms-philosophy}
+
+HMS stands for **Home Management System**: a modular system for the intelligent, centralised management of your home, designed to bring devices, systems, services and automations from different manufacturers together in a single environment. Home Control aims to offer a more accessible and immediate alternative to traditional home-automation platforms, while keeping flexibility, autonomy and room to grow.
+
+The philosophy rests on six fundamental principles:
+
+1. **Local First** — favour local processing and management, keeping control of the data and the system in the owner's hands.
+2. **Cloud Connected** — use external cloud services when needed, for example for push notifications, authentication or integrations that require manufacturers' infrastructure.
+3. **Privacy by Design** — limit data sharing, protect credentials and keep personal information separate from external services.
+4. **Plugin Based** — use modular integrations to connect devices and services from different companies, without tying the whole system to a single manufacturer.
+5. **AI Local First** — favour artificial intelligence running locally, turning to cloud models only as support or an alternative.
+6. **User Ownership** — leave the owner in control of their installation, users, permissions and connected devices.
+
+### Architecture in brief
+
+Home Control consists of two complementary applications:
+
+- **Home Control Web** is the management centre for the system, integrations, automations, users and configuration.
+- **Home Control Android** lets you use the system's features from a smartphone or tablet, receive notifications and interact with your home.
+
+The Android tablet can also act as a **local hub**, when supported by the installed configuration, hosting connection services, AI processing and support features.
+
 ## The philosophy: the home as a perimeter
 
 The underlying idea, summed up in the acronym HMS, is simple: **one home, one perimeter**. Devices, map, images, automations and notifications belong to that single home. Being authorised in one home does not give access to another, and every additional access arises from a precise, limited and revocable grant.

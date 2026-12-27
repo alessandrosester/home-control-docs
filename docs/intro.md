@@ -10,6 +10,28 @@ Home Control riunisce in un'unica schermata i dispositivi collegati di una casa:
 
 Questa guida è scritta per chi usa la casa ogni giorno e per l'installatore che la configura. Spiega che cosa si vede, che cosa fa ogni pulsante e che cosa aspettarsi quando qualcosa non è raggiungibile. Non serve conoscere il funzionamento interno del programma.
 
+## Filosofia HMS e integrazioni {#hms-philosophy}
+
+HMS significa **Home Management System**: un sistema modulare per la gestione intelligente e centralizzata della propria abitazione, progettato per integrare dispositivi, impianti, servizi e automazioni di produttori differenti in un unico ambiente. L'obiettivo di Home Control è offrire un'alternativa più accessibile e immediata alle piattaforme domotiche tradizionali, mantenendo flessibilità, autonomia e possibilità di espansione.
+
+La filosofia si basa su sei principi fondamentali:
+
+1. **Local First** — privilegiare l'elaborazione e la gestione locale, mantenendo il controllo dei dati e dell'impianto nelle mani del proprietario.
+2. **Cloud Connected** — utilizzare servizi cloud esterni quando necessari, per esempio per notifiche push, autenticazione o integrazioni che richiedono le infrastrutture dei produttori.
+3. **Privacy by Design** — limitare la condivisione dei dati, proteggere le credenziali e separare le informazioni personali dai servizi esterni.
+4. **Plugin Based** — utilizzare integrazioni modulari per collegare dispositivi e servizi di aziende differenti, senza vincolare l'intero sistema a un unico produttore.
+5. **AI Local First** — privilegiare l'intelligenza artificiale eseguita localmente, ricorrendo eventualmente a modelli cloud come supporto o alternativa.
+6. **User Ownership** — lasciare al proprietario il controllo della propria installazione, degli utenti, delle autorizzazioni e dei dispositivi collegati.
+
+### Architettura in breve
+
+Home Control è composto da due applicazioni complementari:
+
+- **Home Control Web** è il centro di gestione dell'impianto, delle integrazioni, delle automazioni, degli utenti e delle configurazioni.
+- **Home Control Android** permette di utilizzare le funzionalità del sistema da smartphone e tablet, ricevere notifiche e interagire con la propria abitazione.
+
+Il tablet Android può inoltre assumere il ruolo di **hub locale**, quando supportato dalla configurazione installata, ospitando servizi di collegamento, elaborazione AI e funzionalità di supporto.
+
 ## La filosofia: la casa come perimetro
 
 L'idea di fondo, riassunta nella sigla HMS, è semplice: **una casa, un perimetro**. Dispositivi, mappa, immagini, automazioni e notifiche appartengono a quella singola casa. Essere autorizzati in una casa non dà accesso a un'altra, e ogni accesso aggiuntivo nasce da una concessione precisa, limitata e revocabile.

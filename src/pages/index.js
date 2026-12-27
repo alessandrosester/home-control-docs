@@ -3,7 +3,8 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import Translate from '@docusaurus/Translate';
+import Translate, {translate} from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 import styles from './index.module.css';
 
@@ -81,6 +82,47 @@ function Features() {
   );
 }
 
+function Screenshots() {
+  const desktop = useBaseUrl('/img/dashboard-desktop.webp');
+  const mobile = useBaseUrl('/img/dashboard-mobile.webp');
+  return (
+    <section className={styles.screenshots}>
+      <div className="container">
+        <Heading as="h2" className="text--center">
+          <Translate id="homepage.screenshots.title">La casa in un'unica schermata</Translate>
+        </Heading>
+        <p className="text--center">
+          <Translate id="homepage.screenshots.text">
+            Cancelli, basculanti, telecamere, clima e antifurto: la stessa casa da computer, tablet a parete e smartphone.
+          </Translate>
+        </p>
+        <div className={styles.shotGrid}>
+          <figure className={styles.shotWide}>
+            <img
+              src={desktop}
+              alt={translate({id: 'homepage.screenshots.desktopAlt', message: 'Dashboard Home Control su schermo grande: cancelli, basculanti, telecamere, termostato e antifurto'})}
+              loading="lazy"
+            />
+            <figcaption>
+              <Translate id="homepage.screenshots.desktop">Dashboard su tablet o computer</Translate>
+            </figcaption>
+          </figure>
+          <figure className={styles.shotNarrow}>
+            <img
+              src={mobile}
+              alt={translate({id: 'homepage.screenshots.mobileAlt', message: 'Dashboard Home Control su smartphone: cancelli, basculanti e telecamere'})}
+              loading="lazy"
+            />
+            <figcaption>
+              <Translate id="homepage.screenshots.mobile">La stessa casa da smartphone</Translate>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <Layout
@@ -88,6 +130,7 @@ export default function Home() {
       description="Guida utente e installatore di Home Control">
       <HomepageHeader />
       <main>
+        <Screenshots />
         <Features />
       </main>
     </Layout>

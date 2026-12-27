@@ -387,5 +387,23 @@
   },
   "homepage.feature.privacy.text": {
     "message": "Persönliche Zugänge, PINs, widerrufbare Berechtigungen und lokale Funktionen, damit das Haus unter deiner Kontrolle bleibt."
+  },
+  "homepage.screenshots.title": {
+    "message": "Das Zuhause auf einem einzigen Bildschirm"
+  },
+  "homepage.screenshots.text": {
+    "message": "Tore, Schwingtore, Kameras, Klima und Einbruchalarm: dasselbe Zuhause von Computer, Wandtablet und Smartphone."
+  },
+  "homepage.screenshots.desktopAlt": {
+    "message": "Home Control Dashboard auf großem Bildschirm: Tore, Schwingtore, Kameras, Thermostat und Einbruchalarm"
+  },
+  "homepage.screenshots.desktop": {
+    "message": "Dashboard auf Tablet oder Computer"
+  },
+  "homepage.screenshots.mobileAlt": {
+    "message": "Home Control Dashboard auf dem Smartphone: Tore, Schwingtore und Kameras"
+  },
+  "homepage.screenshots.mobile": {
+    "message": "Dasselbe Zuhause vom Smartphone"
   }
 }

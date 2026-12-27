@@ -387,5 +387,23 @@
   },
   "homepage.feature.privacy.text": {
     "message": "Accès personnels, codes PIN, autorisations révocables et fonctions locales conçues pour garder votre maison sous votre contrôle."
+  },
+  "homepage.screenshots.title": {
+    "message": "La maison sur un seul écran"
+  },
+  "homepage.screenshots.text": {
+    "message": "Portails, portes basculantes, caméras, climat et alarme anti-intrusion : la même maison depuis l'ordinateur, la tablette murale et le smartphone."
+  },
+  "homepage.screenshots.desktopAlt": {
+    "message": "Tableau de bord Home Control sur grand écran : portails, portes basculantes, caméras, thermostat et alarme"
+  },
+  "homepage.screenshots.desktop": {
+    "message": "Tableau de bord sur tablette ou ordinateur"
+  },
+  "homepage.screenshots.mobileAlt": {
+    "message": "Tableau de bord Home Control sur smartphone : portails, portes basculantes et caméras"
+  },
+  "homepage.screenshots.mobile": {
+    "message": "La même maison depuis le smartphone"
   }
 }

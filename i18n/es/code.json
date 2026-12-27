@@ -387,5 +387,23 @@
   },
   "homepage.feature.privacy.text": {
     "message": "Accesos personales, PIN, permisos revocables y funciones locales pensadas para mantener la casa bajo tu control."
+  },
+  "homepage.screenshots.title": {
+    "message": "La casa en una sola pantalla"
+  },
+  "homepage.screenshots.text": {
+    "message": "Puertas, puertas basculantes, cámaras, clima y alarma antirrobo: la misma casa desde el ordenador, la tableta de pared y el smartphone."
+  },
+  "homepage.screenshots.desktopAlt": {
+    "message": "Panel de Home Control en pantalla grande: puertas, puertas basculantes, cámaras, termostato y alarma"
+  },
+  "homepage.screenshots.desktop": {
+    "message": "Panel en tableta u ordenador"
+  },
+  "homepage.screenshots.mobileAlt": {
+    "message": "Panel de Home Control en smartphone: puertas, puertas basculantes y cámaras"
+  },
+  "homepage.screenshots.mobile": {
+    "message": "La misma casa desde el smartphone"
   }
 }

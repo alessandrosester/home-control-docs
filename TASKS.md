@@ -8,6 +8,6 @@
 | DOC-04 | Italian wiki: user, plugins, Android, installer, help | Done |
 | DOC-05 | English, French, Spanish and German equivalents | Done |
 | DOC-06 | Production build, link and confidentiality review | Done |
-| DOC-07 | Owner review and publication authorization | Pending |
-| DOC-08 | Enable GitHub Pages (Actions source) and push deploy trigger | Pending authorization |
+| DOC-07 | Owner review and publication authorization | Done (2026-12-27: keep repository private, publish wiki only) |
+| DOC-08 | Enable GitHub Pages (Actions source) and push deploy trigger | Done (owner authorized 2026-12-27; repository stays private) |
 | DOC-09 | Weekly synchronization review, Mondays 07:00 Europe/Rome | Pending setup |

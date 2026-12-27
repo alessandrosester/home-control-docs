@@ -387,5 +387,23 @@
   },
   "homepage.feature.privacy.text": {
     "message": "Personal logins, PINs, revocable permissions and local features designed to keep your home under your control."
+  },
+  "homepage.screenshots.title": {
+    "message": "Your home on a single screen"
+  },
+  "homepage.screenshots.text": {
+    "message": "Gates, overhead doors, cameras, climate and burglar alarm: the same home from computer, wall tablet and smartphone."
+  },
+  "homepage.screenshots.desktopAlt": {
+    "message": "Home Control dashboard on a large screen: gates, overhead doors, cameras, thermostat and burglar alarm"
+  },
+  "homepage.screenshots.desktop": {
+    "message": "Dashboard on tablet or computer"
+  },
+  "homepage.screenshots.mobileAlt": {
+    "message": "Home Control dashboard on a smartphone: gates, overhead doors and cameras"
+  },
+  "homepage.screenshots.mobile": {
+    "message": "The same home from your smartphone"
   }
 }

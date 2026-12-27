@@ -25,3 +25,59 @@
   padding: 2rem 0;
   width: 100%;
 }
+
+.screenshots {
+  padding: 2.5rem 0 0.5rem;
+}
+
+.shotGrid {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.shotGrid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.shotGrid img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.shotGrid figcaption {
+  margin-top: 0.5rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.shotWide {
+  flex: 1 1 68%;
+  max-width: 860px;
+}
+
+.shotNarrow {
+  flex: 0 1 300px;
+}
+
+@media screen and (max-width: 996px) {
+  .shotGrid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .shotWide,
+  .shotNarrow {
+    max-width: 100%;
+  }
+
+  .shotNarrow {
+    max-width: 340px;
+  }
+}
