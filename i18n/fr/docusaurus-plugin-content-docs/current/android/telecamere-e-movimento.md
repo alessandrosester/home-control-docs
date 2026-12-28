@@ -45,6 +45,8 @@ Depuis le bouton **« Configurer les caméras »** s'ouvre la liste **« Notific
 | ☑ **Animaux** | Désactivé | Alerte pour les animaux. |
 | Bouton **« Zone rouge d'exclusion »** | — | Ouvre l'éditeur de la zone à ignorer (ci-dessous). Nécessite un moteur d'IA locale choisi et un modèle actif sur la tablette ; sinon, un avertissement explicatif apparaît. |
 | **Blocage des nouveaux mouvements sur le canal (secondes)** | 60 (0–3600) | Intervalle minimum entre une alerte et la suivante sur le même canal, pour ne pas recevoir de rafales de notifications. |
+
+Dans les versions d'essai internes, les seuils du détecteur local pour le jour et la nuit sont configurables séparément (par défaut **70 %** chacun) et restent indépendants des seuils cloud. Le début et la fin réels du mouvement sont distincts de l'intervalle entre notifications : l'attente entre une alerte et la suivante n'efface pas l'événement, qui reste dans l'historique.
 | ☑ **Toujours** (horaires des notifications) | Activé | Alertes à toute heure. En le désactivant, les horaires de la plage apparaissent. |
 | **De / À** (sélecteurs d'heure) | 22:00–07:00 | Plage horaire pendant laquelle les alertes sont autorisées ; les deux horaires doivent être différents. |
 | ☑ **Envoyer hors plage si l'alarme antivol est activée** | Désactivé | Exception : avec l'alarme antivol activée, les alertes partent aussi hors plage. |

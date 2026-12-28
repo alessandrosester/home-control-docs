@@ -45,6 +45,8 @@ Desde el botón **«Configurar cámaras»** se abre la lista **«Notificaciones 
 | ☑ **Animales** | Desactivado | Avisa por los animales. |
 | Botón **«Zona roja de exclusión»** | — | Abre el editor de la zona que hay que ignorar (abajo). Requiere un motor de IA local elegido y un modelo activo en la tableta; en caso contrario aparece un aviso explicativo. |
 | **Bloqueo de nuevos movimientos en el canal (segundos)** | 60 (0–3600) | Intervalo mínimo entre un aviso y el siguiente en el mismo canal, para no recibir ráfagas de notificaciones. |
+
+En las versiones de prueba internas, los umbrales del detector local para día y noche son configurables por separado (predeterminados **70 %** cada uno) y siguen siendo independientes de los umbrales en la nube. El inicio y el fin reales del movimiento son distintos del intervalo entre notificaciones: la espera entre un aviso y el siguiente no borra el evento, que permanece en el historial.
 | ☑ **Siempre** (horarios de notificaciones) | Activado | Avisos a cualquier hora. Al desactivarlo aparecen los horarios de la franja. |
 | **Desde / Hasta** (selectores de hora) | 22:00–07:00 | Franja horaria en la que los avisos están permitidos; las dos horas deben ser distintas. |
 | ☑ **Enviar fuera de la franja si la alarma antirrobo está activada** | Desactivado | Excepción: con la alarma antirrobo activada, los avisos se envían también fuera de la franja. |

@@ -27,6 +27,8 @@ En la aplicación Android, en casa se usa enseguida la red local; fuera de casa 
 
 Cada movimiento detectado se convierte en un evento con vista previa, cámara, hora, sujeto reconocido —persona, vehículo, bicicleta, animal— y resultado de la notificación. Tocar la notificación en el teléfono abre el detalle del evento, tras el desbloqueo.
 
+Los filtros del historial son compactos, para dejar más espacio a los eventos. En teléfono y tableta, las ventanas de reconocimiento y filtro y la de clasificación con los modelos gratuitos mantienen visibles la **✕** de cierre y la acción principal (por ejemplo, el análisis inmediato), mientras el contenido central se desplaza.
+
 | Control | Para qué sirve | Notas |
 |---|---|---|
 | Filtros Todo / Personas / Vehículos / Bicicletas / Animales | Muestra solo una categoría | Solo aparecen las categorías activas para la casa |
@@ -38,6 +40,8 @@ Cada movimiento detectado se convierte en un evento con vista previa, cámara, h
 | Conservación del historial | Modo y días de conservación, de 1 a 30 | Reducir los días elimina los eventos más antiguos y pide confirmación |
 
 La clasificación automática puede equivocarse: verifica la foto y el resultado antes de actuar, y no uses los eventos como única alarma de seguridad.
+
+Donde se muestran, el propietario puede ajustar los umbrales del detector local por separado para **día** y **noche** (predeterminados **70 %** cada uno): son independientes de los umbrales de los motores en la nube. Subir un umbral reduce las detecciones inciertas pero puede perder sujetos reales; bajarlo hace lo contrario. Ningún umbral garantiza una precisión determinada.
 
 ## Enseñar al sistema: Incluir y Excluir
 

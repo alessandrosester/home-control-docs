@@ -32,7 +32,6 @@ In **Einstellungen → 2D-Karte** entscheidest du, ob die Karte aktiv ist, welch
 | Bedienelement | Wirkung |
 | --- | --- |
 | Schalter **Karte aktivieren** | Zeigt oder verbirgt die Karte und ihre Schaltfläche zum Öffnen. |
-| Schalter **Hintergrund mit den Gästen teilen** | Wenn aktiv, sehen die Gäste auch das Hintergrundbild. Wenn aus, sehen sie nur die Markierungen. Das Teilen mit den delegierten Benutzern wird schrittweise eingeführt. |
 | **Bild hochladen** | Lädt den Grundriss als Hintergrund hoch (Bild, maximal 8 MB). Das Ersetzen des Bildes setzt die Positionen der Markierungen zurück, mit Bestätigung. |
 | **Schema/Raster zurücksetzen** | Kehrt zum neutralen Standardschema zurück, ohne echten Grundriss. |
 | **Vorgeschlagene Tore positionieren** | Schlägt Anfangspositionen für die Tore vor, die danach von Hand zu korrigieren sind. |
@@ -75,7 +74,7 @@ Nach einem von der Karte gegebenen Impuls wird, wenn dem Gerät eine Kamera zuge
 ## Datenschutz und Ratschläge
 
 - Ein echter Grundriss offenbart die Aufteilung des Hauses: Lade ihn nur hoch, wenn nötig, und erwäge das neutrale Schema, besonders für Demonstrationsinstallationen.
-- Teile den Hintergrund nicht ohne Grund mit den Gästen: Die Markierungen reichen aus, um die freigegebenen Befehle zu verwenden.
+- Der konfigurierte Hintergrund wird berechtigten Benutzern zusammen mit den freigegebenen Markierungen gezeigt: Wenn du Gästen den Grundriss nicht zeigen willst, verwende das neutrale Schema als Hintergrund.
 - Geräte deaktivierter Plugins oder Geräte, die einem Benutzer nicht freigegeben sind, erscheinen nicht auf seiner Karte oder sind von dort nicht steuerbar.
 - Wenn du den Hintergrund ersetzt, bereite dich darauf vor, alle Markierungen neu zu positionieren: Die alten Positionen werden zurückgesetzt.
 
@@ -84,4 +83,4 @@ Nach einem von der Karte gegebenen Impuls wird, wenn dem Gerät eine Kamera zuge
 - **Ich kann eine Markierung nicht verschieben:** Der Editor ist gesperrt; entsperre ihn mit dem Schloss.
 - **Ein Gerät ist nicht im Menü:** Es muss zuerst im Dashboard zugeordnet werden; kontrolliere [Plugins und Zuordnungen](./plugin-e-associazioni.md).
 - **Die Karte öffnet sich nicht:** Überprüfe, ob **Karte aktivieren** aktiv ist und ob du gespeichert hast.
-- **Ein Gast sieht die Markierungen, aber nicht den Hintergrund:** Das ist die gewollte Wirkung des ausgeschalteten Schalters **Hintergrund mit den Gästen teilen**.
+- **Ein Gast sieht den Hintergrund zusammen mit den Markierungen:** Das ist das vorgesehene Verhalten für berechtigte Benutzer. Um Gästen den Grundriss nicht zu zeigen, stelle das neutrale Schema als Hintergrund ein und speichere die Karte.

@@ -45,6 +45,8 @@ Erfasse nur dein Eigentum, informiere Familienmitglieder und Gäste, schütze di
 | ☑ **Tiere** | Aus | Warnt bei Tieren. |
 | Schaltfläche **«Roter Ausschlussbereich»** | — | Öffnet den Editor der zu ignorierenden Zone (unten). Erfordert eine gewählte lokale KI-Engine und ein aktives Modell auf dem Tablet; andernfalls erscheint ein erklärender Hinweis. |
 | **Sperre neuer Bewegungen auf dem Kanal (Sekunden)** | 60 (0–3600) | Mindestintervall zwischen einer Warnung und der nächsten auf demselben Kanal, um keine Benachrichtigungssalven zu erhalten. |
+
+In internen Testversionen sind die Schwellen des lokalen Detektors für Tag und Nacht getrennt einstellbar (Standard jeweils **70 %**) und bleiben unabhängig von den Cloud-Schwellen. Der echte Beginn und das echte Ende der Bewegung sind vom Intervall zwischen Benachrichtigungen zu unterscheiden: Die Wartezeit zwischen einer Warnung und der nächsten löscht das Ereignis nicht, das im Verlauf bleibt.
 | ☑ **Immer** (Benachrichtigungszeiten) | Ein | Warnungen zu jeder Uhrzeit. Wenn du es deaktivierst, erscheinen die Zeiten des Zeitfensters. |
 | **Von / Bis** (Zeitauswahl) | 22:00–07:00 | Zeitfenster, in dem die Warnungen erlaubt sind; die beiden Zeiten müssen verschieden sein. |
 | ☑ **Außerhalb des Zeitfensters senden, wenn die Alarmanlage scharf geschaltet ist** | Aus | Ausnahme: Bei scharf geschalteter Alarmanlage werden die Warnungen auch außerhalb des Zeitfensters gesendet. |

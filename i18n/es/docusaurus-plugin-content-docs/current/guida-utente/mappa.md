@@ -39,5 +39,5 @@ El fondo y las posiciones los configura el propietario o el instalador: interrup
 
 Dos advertencias prácticas:
 
-- **Privacidad:** un plano real revela la disposición de la casa. Súbelo solo si hace falta, prefiere el esquema neutro para las demostraciones y valora la casilla **Compartir fondo con los invitados**: si está desmarcada, los invitados ven los marcadores sin la imagen de fondo, cuando la compartición está disponible para la casa.
+- **Privacidad:** un plano real revela la disposición de la casa. Súbelo solo si hace falta y prefiere el esquema neutro para las demostraciones: el fondo configurado se muestra a los usuarios autorizados junto con los marcadores concedidos, así que si no quieres mostrar el plano a los invitados, usa el esquema neutro.
 - **Coherencia:** si un dispositivo se desplaza físicamente o se reasocia a otra área, actualiza también el marcador, de lo contrario el mapa miente.

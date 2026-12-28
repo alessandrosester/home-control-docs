@@ -16,7 +16,7 @@ Non. Ce n'est ni une alarme certifiée ni un service d'urgence : le système ant
 
 ### 3. Pourquoi faut-il à la fois un compte Google et un PIN ?
 
-Le compte Google vérifié établit qui vous êtes ; le PIN de la maison protège l'entrée dans cette maison. En changeant de maison, le PIN de la nouvelle maison est nécessaire.
+Le compte Google vérifié établit qui vous êtes ; le PIN de la maison protège l'entrée dans cette maison. En changeant de maison, le PIN de la nouvelle maison est nécessaire. Exception là où c'est actif : la personne qui accepte une invitation par code à usage unique (valable 7 jours) saisit d'abord le code puis confirme avec son propre compte Google, en n'entrant que dans le périmètre accordé sans le PIN du propriétaire ; le parcours famille/legacy avec PIN reste pour les accès existants et la fonction multi-utilisateur est en vérification progressive, pas disponible partout.
 
 ### 4. L'administrateur peut-il voir ma maison ?
 

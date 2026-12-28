@@ -39,5 +39,5 @@ Le fond et les positions sont définis par le propriétaire ou l'installateur : 
 
 Deux avertissements pratiques :
 
-- **Confidentialité :** un plan réel révèle la disposition de la maison. Ne le chargez que si c'est nécessaire, préférez le schéma neutre pour les démonstrations et évaluez la case **Partager le fond avec les invités** : si elle est décochée, les invités voient les repères sans l'image de fond, lorsque le partage est disponible pour la maison.
+- **Confidentialité :** un plan réel révèle la disposition de la maison. Ne le chargez que si c'est nécessaire et préférez le schéma neutre pour les démonstrations : le fond configuré est montré aux utilisateurs autorisés avec les repères accordés, donc si vous ne voulez pas montrer le plan aux invités, utilisez le schéma neutre.
 - **Cohérence :** si un appareil est déplacé physiquement ou réassocié à une autre zone, mettez aussi à jour le repère, sinon la carte ment.

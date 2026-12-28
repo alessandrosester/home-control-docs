@@ -39,5 +39,5 @@ The background and positions are set by the owner or the installer: **Enable map
 
 Two practical warnings:
 
-- **Privacy:** a real floor plan reveals the layout of the home. Upload it only if needed, prefer the neutral diagram for demonstrations and consider the **Share background with guests** tick box: if off, guests see the markers without the background image, when sharing is available for the home.
+- **Privacy:** a real floor plan reveals the layout of the home. Upload it only if needed and prefer the neutral diagram for demonstrations: the configured background is shown to authorised users together with the granted markers, so if you do not want to show the floor plan to guests, use the neutral diagram.
 - **Consistency:** if a device is moved physically or reassociated with another area, update the marker too, otherwise the map lies.

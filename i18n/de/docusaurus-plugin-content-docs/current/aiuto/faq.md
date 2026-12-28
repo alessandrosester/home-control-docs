@@ -16,7 +16,7 @@ Nein. Es ist keine zertifizierte Alarmanlage und kein Notdienst: Die Einbruchmel
 
 ### 3. Warum sind sowohl Google-Konto als auch PIN erforderlich?
 
-Das verifizierte Google-Konto stellt fest, wer du bist; die Haus-PIN schützt den Eingang in dieses Haus. Beim Wechsel des Hauses ist die PIN des neuen Hauses erforderlich.
+Das verifizierte Google-Konto stellt fest, wer du bist; die Haus-PIN schützt den Eingang in dieses Haus. Beim Wechsel des Hauses ist die PIN des neuen Hauses erforderlich. Ausnahme, wo aktiv: Wer eine Einladung mit Einmalcode (7 Tage gültig) annimmt, gibt zuerst den Code ein und bestätigt dann mit dem eigenen Google-Konto und betritt nur den freigegebenen Bereich ohne die PIN des Eigentümers; der Familien-/Legacy-Weg mit PIN bleibt für bestehende Zugriffe und die Mehrbenutzerfunktion ist in schrittweiser Prüfung, nicht überall verfügbar.
 
 ### 4. Kann der Administrator mein Haus sehen?
 

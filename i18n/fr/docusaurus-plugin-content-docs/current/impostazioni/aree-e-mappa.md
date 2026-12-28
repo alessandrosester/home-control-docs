@@ -32,7 +32,6 @@ Dans **Paramètres → Carte 2D**, vous décidez si la carte est active, quel fo
 | Contrôle | Effet |
 | --- | --- |
 | Interrupteur **Activer la carte** | Affiche ou masque la carte et son bouton d'ouverture. |
-| Interrupteur **Partager le fond avec les invités** | S'il est actif, les invités voient aussi l'image de fond. S'il est éteint, ils ne voient que les repères. Le partage avec les utilisateurs délégués est en déploiement progressif. |
 | **Charger une image** | Charge le plan comme fond (image, maximum 8 MB). Remplacer l'image remet à zéro les positions des repères, avec confirmation. |
 | **Réinitialiser le schéma/la grille** | Revient au schéma neutre par défaut, sans plan réel. |
 | **Positionner les portails suggérés** | Propose des positions initiales pour les portails, à corriger ensuite à la main. |
@@ -75,7 +74,7 @@ Après une impulsion donnée depuis la carte, si une caméra est associée à l'
 ## Confidentialité et conseils
 
 - Un plan réel révèle la disposition de la maison : ne le chargez que si nécessaire et envisagez le schéma neutre, surtout pour les installations de démonstration.
-- Ne partagez pas le fond avec les invités sans raison : les repères suffisent pour utiliser les commandes accordées.
+- Le fond configuré est montré aux utilisateurs autorisés avec les repères accordés : si vous ne voulez pas montrer le plan aux invités, utilisez le schéma neutre comme fond.
 - Les appareils de plugin désactivés ou non accordés à un utilisateur n'apparaissent pas sur sa carte ou ne sont pas commandables depuis celle-ci.
 - Si vous remplacez le fond, préparez-vous à repositionner tous les repères : les anciennes positions sont remises à zéro.
 
@@ -84,4 +83,4 @@ Après une impulsion donnée depuis la carte, si une caméra est associée à l'
 - **Je n'arrive pas à déplacer un repère :** l'éditeur est verrouillé ; déverrouillez-le avec le cadenas.
 - **Un appareil n'est pas dans le menu :** il doit d'abord être associé dans le tableau de bord ; contrôlez [Plugin et associations](./plugin-e-associazioni.md).
 - **La carte ne s'ouvre pas :** vérifiez que **Activer la carte** est actif et que vous avez enregistré.
-- **Un invité voit les repères mais pas le fond :** c'est l'effet voulu de l'interrupteur **Partager le fond avec les invités** éteint.
+- **Un invité voit le fond avec les repères :** c'est le comportement prévu pour les utilisateurs autorisés. Pour ne pas montrer le plan aux invités, définissez le schéma neutre comme fond et enregistrez la carte.

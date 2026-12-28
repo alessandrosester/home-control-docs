@@ -1,16 +1,19 @@
 ---
 title: "First launch and connecting to the home"
-description: "Connect the Android app to your home with ID and fingerprint, Google sign-in, PIN, biometrics and what happens without a network."
+description: "Connect the Android app to your home as owner or guest, Google sign-in, PIN, biometrics and what happens without a network."
 sidebar_position: 2
 ---
 
 # First launch and connecting to the home
 
-On first launch the app does not yet know which home to connect to. The connection is made only once, usually with the help of the Installer or the home administrator, who provides the **installation ID** and the **secure address (HTTPS)** of the home.
+On first launch the app does not yet know which home to connect to. In internal test versions the initial screen distinguishes two separate actions: the **owner's**, which connects their own home, and the **guest's**, which enters with an invitation code. The classic/existing route described below remains valid for connections already in use.
+
+- **Owner (internal test versions):** pastes the single **portable installation ID** provided by the administrator, then signs in with Google. In this route there is no separate URL field to fill in.
+- **Guest (internal test versions):** pastes the **invitation code** received, then confirms with their own Google account: they enter only the granted scope, without the owner's PIN, where active.
 
 ## 1. Connect with ID
 
-The initial screen shows the title "Home Control" and the **"Connect with ID"** button, which opens the connection window. If you cancel it, the screen remains available to try again.
+The initial screen shows the title "Home Control" and the **"Connect with ID"** button, which opens the connection window. If you cancel it, the screen remains available to try again. The following instructions describe the classic/existing route with ID and secure address provided by the installer or administrator.
 
 | Control | Effect |
 |---|---|
@@ -50,7 +53,7 @@ On-screen messages guide each phase: preparation, waiting for authorisation, ver
 
 ## 4. Home PIN and biometrics
 
-After Google sign-in, the dashboard asks for the **6-digit PIN** configured for the home. On launch the app covers the dashboard until the PIN screen is confirmed: no content is visible before unlocking.
+After Google sign-in, the dashboard asks for the **6-digit PIN** configured for the home. On launch the app covers the dashboard until the PIN screen is confirmed: no content is visible before unlocking. The exception, where active in internal test versions, is the guest with a code: after Google confirmation they access only the granted scope without the owner's PIN. For the owner and the classic route the PIN remains required.
 
 If you have enabled **biometric unlocking** (see [Settings](./impostazioni.md)), the Android request for fingerprint or other strong biometrics appears with the title "Unlock Home Control" and the **"Use PIN"** button as an alternative. The PIN is in any case verified by the home; if the home PIN changes, biometrics are disabled and must be re-enabled from the settings.
 

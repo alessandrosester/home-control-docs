@@ -30,6 +30,7 @@ Die Registerkarten sind sechs: **Allgemein, Datenbank, Projekte, Benutzer, Recht
 |---|---|
 | Feld **Website-Adresse** | Zeigt die endgültige Adresse der Installation an; sie kann schreibgeschützt sein |
 | Schaltfläche **Vorschau** | Zeigt in der Vorschau die Hauptadresse, die Admin-Adresse und die für den Google-Zugang zu autorisierende Herkunft an, ohne etwas zu ändern |
+| Portable Installations-ID | Eine einzige ID, die dem Eigentümer für die Android-Verbindung seines Zuhauses zu geben ist: Sie enthält die nötigen öffentlichen Routing- und Prüfdaten. Behandle sie trotzdem als Angabe, die nur dem Eigentümer zu übergeben ist, nicht zu veröffentlichen oder an andere weiterzuleiten. |
 
 Die Adresse zu ändern erfolgt nicht durch Ändern dieses Felds: Erforderlich ist das Migrationsverfahren mit dem Betreiber.
 

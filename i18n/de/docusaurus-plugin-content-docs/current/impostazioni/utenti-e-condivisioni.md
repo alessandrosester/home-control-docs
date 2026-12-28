@@ -26,11 +26,12 @@ In **Einstellungen → Unterbenutzer** verwaltet der Eigentümer Einladungen und
 | --- | --- |
 | **Neuer Unterbenutzer** | Öffnet die Erstellung einer neuen Einladung. |
 | **Aktualisieren** | Liest die Liste der Einladungen und Status erneut ein. |
-| Liste der Einladungen/Zugriffe | Zeigt, wer eingeladen wurde, und den Status jedes Zugriffs. |
+| Liste der Einladungen/Zugriffe | Zeigt, wer eingeladen wurde, und den Status jedes Zugriffs; die Zustände angenommen und abgelaufen sind auf einen Blick zu unterscheiden. Die Liste zeigt keine Zähler für Plugins oder Geräte. |
 | **Bearbeiten / Berechtigungen bearbeiten** | Öffnet den Berechtigungseditor dieser Person erneut. |
-| **Einladung senden** | Sendet die Einladung an die Person. Alternativ kann eine Familieneinladung mit 6-stelliger Familien-PIN vorgesehen sein. |
+| **Einladung senden** | Wo aktiv, sendet eine Einladung mit einem Einmalcode, der **7 Tage** gültig ist. Der bestehende Familienweg mit 6-stelliger Familien-PIN bleibt für bereits genutzte Zugriffe. |
+| E-Mail erneut senden (ausstehende Einladungen, wo aktiv) | Sendet die E-Mail mit einem Ersatzcode erneut, weiterhin 7 Tage gültig; der vorherige Code darf nicht mehr verwendet werden. |
 | **Dashboard-Vorschau** | Zeigt das Dashboard so, wie es dieser Unterbenutzer sehen würde: nützlich, um die Berechtigungen vor dem Senden zu prüfen. |
-| **Widerrufen / Zugriff widerrufen** | Nimmt dieser Person den Zugriff. Befehle, die ein Gerät vor dem Widerruf bereits angenommen hat, können möglicherweise nicht mehr zurückgenommen werden. |
+| **Widerrufen / Zugriff widerrufen** | Löscht die Einladung und die zugehörigen Freigaben: Dieselbe E-Mail-Adresse kann danach erneut eingeladen werden. Befehle, die ein Gerät vor dem Widerruf bereits angenommen hat, können möglicherweise nicht mehr zurückgenommen werden. |
 | Feld Code/Einladung nur zum Lesen | Code oder Link zum Kopieren und Aushändigen an die Person, falls die Einladungs-E-Mail nicht versendet wird. |
 | Abschnitt Anleitungen Android-App | Aufklappbare Anleitungen, um dem Unterbenutzer beim Installieren und Verwenden der App zu helfen. |
 
@@ -43,7 +44,7 @@ In **Einstellungen → Unterbenutzer** verwaltet der Eigentümer Einladungen und
 | Menü Berechtigung pro Gerät: **Verweigern** | Das Gerät ist für diese Person verborgen. Das ist die umsichtige Voreinstellung. |
 | Menü Berechtigung: **Nur lesen** | Die Person sieht den Status, kann aber nicht steuern. |
 | Menü Berechtigung: **Impuls** | Die Person kann den Impuls senden, nur wo anwendbar, zum Beispiel bei einem Tor. Gewähre ihn nur denen, die ihn wirklich brauchen. |
-| **Speichern / Berechtigungen speichern** | Wendet die gewählten Berechtigungen an. |
+| **Speichern** (Berechtigungseditor) | Wendet die im Editor gewählten Berechtigungen an. |
 
 Tipps: Beginne mit **Verweigern** für alles, füge **Nur lesen** hinzu, wo Information gebraucht wird, und **Impuls** nur für die unverzichtbaren Geräte. Prüfe das Ergebnis mit **Dashboard-Vorschau** und prüfe regelmäßig erneut, wer noch Zugriff hat.
 
@@ -51,8 +52,8 @@ Tipps: Beginne mit **Verweigern** für alles, füge **Nur lesen** hinzu, wo Info
 
 | Bedienelement | Wirkung |
 | --- | --- |
-| Feld **Einladungscode** (maximal 64 Zeichen) und **Annehmen** | Nimmt die erhaltene Einladung an, nach der Prüfung des Kontos. |
-| Auswahl des freigegebenen Zuhauses | Wählt aus, in welches eingeladene Zuhause eingetreten werden soll; dann gibt er die PIN dieses Zuhauses ein. |
+| Feld **Einladungscode** (maximal 64 Zeichen) und **Annehmen** | Wo aktiv, gibt der Gast zuerst den erhaltenen Einmalcode ein und bestätigt dann mit dem eigenen Google-Konto: Er betritt nur den freigegebenen Bereich, ohne die PIN des Eigentümers (Web und Android, wo aktiv). |
+| Auswahl des freigegebenen Zuhauses | Wählt aus, in welches eingeladene Zuhause eingetreten werden soll. Für bestehende Zugriffe über den Familien-/Legacy-Weg ist die PIN dieses Zuhauses nötig; für aktive Code-Einladungen gilt die oben beschriebene Google-Bestätigung. |
 | Zugewiesene Geräte | Nur die gewährten, nur zum Lesen oder mit Impulsbefehl je nach Berechtigungen. |
 | **Status lesen** | Für Geräte nur zum Lesen liest er den aktualisierten Status erneut ein. |
 | Persönliche Einstellungen: Design | Dunkel, Hell oder Automatisch, nur für sich selbst. |

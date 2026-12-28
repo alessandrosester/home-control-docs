@@ -1,16 +1,19 @@
 ---
 title: "Primer inicio y conexión a la casa"
-description: "Conectar la aplicación Android a tu casa con ID y huella, acceso de Google, PIN, biometría y qué ocurre sin red."
+description: "Conectar la app Android a tu casa como propietario o invitado, acceso Google, PIN, biometría y qué ocurre sin red."
 sidebar_position: 2
 ---
 
 # Primer inicio y conexión a la casa
 
-En el primer inicio, la aplicación aún no sabe a qué casa conectarse. La conexión se hace una sola vez, normalmente con la ayuda del instalador o del administrador de la casa, que facilita el **ID de instalación** y la **dirección segura (HTTPS)** de la casa.
+En el primer inicio, la aplicación aún no sabe a qué casa conectarse. En las versiones de prueba internas, la pantalla inicial distingue dos acciones separadas: la del **propietario**, que conecta su propia casa, y la del **invitado**, que entra con un código de invitación. La ruta clásica/existente descrita abajo sigue válida para las conexiones ya en uso.
+
+- **Propietario (versiones de prueba internas):** pega el único **ID de instalación portable** facilitado por el administrador y luego accede con Google. En esta ruta no hay un campo URL separado que rellenar.
+- **Invitado (versiones de prueba internas):** pega el **código de invitación** recibido y luego confirma con su propia cuenta de Google: entra solo en el ámbito concedido, sin el PIN del propietario, donde esté activo.
 
 ## 1. Conectar con ID
 
-La pantalla inicial muestra el título «Home Control» y el botón **«Conectar con ID»**, que abre la ventana de conexión. Si la cancelas, la pantalla permanece disponible para intentarlo de nuevo.
+La pantalla inicial muestra el título «Home Control» y el botón **«Conectar con ID»**, que abre la ventana de conexión. Si la cancelas, la pantalla permanece disponible para intentarlo de nuevo. Las instrucciones siguientes describen la ruta clásica/existente con ID y dirección segura facilitados por el instalador o el administrador.
 
 | Control | Efecto |
 |---|---|
@@ -50,7 +53,7 @@ Los mensajes en pantalla guían cada fase: preparación, espera de la autorizaci
 
 ## 4. PIN de la casa y biometría
 
-Tras el acceso de Google, el panel pide el **PIN de 6 dígitos** configurado para la casa. Al inicio, la aplicación cubre el panel hasta que se confirma la pantalla del PIN: ningún contenido es visible antes del desbloqueo.
+Tras el acceso de Google, el panel pide el **PIN de 6 dígitos** configurado para la casa. Al inicio, la aplicación cubre el panel hasta que se confirma la pantalla del PIN: ningún contenido es visible antes del desbloqueo. La excepción, donde está activo en las versiones de prueba internas, es el invitado con código: tras la confirmación de Google accede solo al ámbito concedido sin el PIN del propietario. Para el propietario y la ruta clásica el PIN sigue siendo necesario.
 
 Si has activado el **desbloqueo biométrico** (véase [Ajustes](./impostazioni.md)), aparece la solicitud de Android de huella u otra biometría fuerte con el título «Desbloquear Home Control» y el botón **«Usar PIN»** como alternativa. El PIN sigue siendo verificado por la casa en cualquier caso; si el PIN de la casa cambia, la biometría se desactiva y hay que reactivarla desde los ajustes.
 

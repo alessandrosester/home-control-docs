@@ -27,6 +27,8 @@ In the Android app, at home the local network is used straight away; away from h
 
 Each detected movement becomes an event with preview, camera, time, recognised subject — person, vehicle, bicycle, animal — and notification outcome. Tapping the notification on the phone opens the event detail, after unlocking.
 
+The history filters are compact, to leave more room for the events. On phones and tablets, the recognition and filter windows and the free-model classification window keep the closing **✕** and the main action (for example **"Analyze now"**) visible, while the central content scrolls.
+
 | Control | What it does | Notes |
 |---|---|---|
 | All / People / Vehicles / Bicycles / Animals filters | Shows only one category | Only categories active for the home appear |
@@ -38,6 +40,8 @@ Each detected movement becomes an event with preview, camera, time, recognised s
 | History retention | Retention mode and days, from 1 to 30 | Reducing the days deletes the oldest events and asks for confirmation |
 
 Automatic classification can be wrong: check the photo and outcome before acting, and do not use events as the sole security alarm.
+
+Where shown, the owner can adjust the local detector thresholds separately for **day** and **night** (default **70%** each): they are independent of the cloud engine thresholds. Raising a threshold reduces uncertain detections but may miss real subjects; lowering it does the opposite. No threshold guarantees a given accuracy.
 
 ## Teaching the system: Include and Exclude
 

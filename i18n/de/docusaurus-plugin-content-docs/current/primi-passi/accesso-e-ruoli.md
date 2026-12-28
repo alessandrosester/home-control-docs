@@ -9,9 +9,9 @@ sidebar_position: 2
 Ein Haus zu betreten erfordert zwei unterschiedliche Elemente: **wer du bist** und **den Schlüssel des Hauses**.
 
 1. **Google-Konto.** Legt die Identität der Person fest. Eine weitergeleitete Einladung oder eine angegebene Adresse genügen nicht.
-2. **PIN des Hauses.** Nach der Google-Anmeldung wird, bevor die Daten des Hauses zu sehen sind, die PIN verlangt. Familienmitglieder und Installateure verwenden die PIN des Hauses des Eigentümers, nicht eine von ihnen erfundene PIN.
+2. **PIN des Hauses.** Nach der Google-Anmeldung wird, bevor die Daten des Hauses zu sehen sind, die PIN verlangt. Familienmitglieder und Installateure verwenden die PIN des Hauses des Eigentümers, nicht eine von ihnen erfundene PIN. Ausnahme, wo aktiv: Wer eine Einladung mit Einmalcode annimmt, bestätigt mit dem eigenen Google-Konto und betritt nur den freigegebenen Bereich, ohne die PIN des Eigentümers (Web und Android, wo aktiv); der Familien-/Legacy-Weg mit PIN bleibt für bestehende Zugriffe.
 
-In der Android-App erfolgt die Google-Anmeldung im externen Browser des Telefons oder Tablets, dann kehrt man zur Überprüfung in die App zurück. Beim Start verdeckt die App den Bildschirm, bis die PIN bestätigt ist: Kein Inhalt ist vor der Entsperrung sichtbar. Wenn das Netzwerk fehlt, erscheint ein Bildschirm „Netzwerk nicht verfügbar“ mit der Schaltfläche **Erneut versuchen**, und die Steuerungen bleiben gesperrt, um Befehle ins Leere zu vermeiden.
+In der Android-App erfolgt die Google-Anmeldung im externen Browser des Telefons oder Tablets, dann kehrt man zur Überprüfung in die App zurück. Beim Start verdeckt die App den Bildschirm, bis die PIN bestätigt ist: Kein Inhalt ist vor der Entsperrung sichtbar. Wenn das Netzwerk fehlt, erscheint ein Bildschirm „Netzwerk nicht verfügbar“ mit der Schaltfläche **Erneut versuchen**, und die Steuerungen bleiben gesperrt, um Befehle ins Leere zu vermeiden. In internen Testversionen bestätigt ein Gast mit Code per Google ohne die PIN des Eigentümers für den freigegebenen Bereich; der klassische Weg bleibt mit PIN.
 
 ## Steuerelemente für den Zugang
 
@@ -24,7 +24,7 @@ In der Android-App erfolgt die Google-Anmeldung im externen Browser des Telefons
 | PIN verwenden | Alternative zur biometrischen Entsperrung in der App | Die Biometrie ist optional und nur auf dem Gerät; die PIN bleibt immer verfügbar und wird überprüft |
 | Erneut versuchen | Neuer Versuch, wenn Netzwerk oder Sitzung nicht antworten | Wenn die Google-Sitzung abgelaufen ist, meldet man sich zuerst erneut an |
 | Kontrollkästchen Datenschutz und Bedingungen | Kenntnisnahme und Annahme, wenn verlangt | Erforderlich, um fortzufahren; die Marketing-Einwilligung ist getrennt, optional und widerrufbar |
-| Geteilte Häuser öffnen | Wählt ein Haus, in das man eingeladen ist | Das Haus zu wechseln erfordert die PIN des neuen Hauses |
+| Geteilte Häuser öffnen | Wählt ein Haus, in das man eingeladen ist | Das Haus zu wechseln erfordert die PIN des neuen Hauses, außer für den durch eine aktive Code-Einladung freigegebenen Bereich |
 
 Praktische Regeln:
 
@@ -53,7 +53,8 @@ Die Einladung ist persönlich und begrenzt:
 
 - sie ist an das reale Google-Konto der Person gerichtet;
 - sie enthält einen genauen Plan von Geräten und Berechtigungen;
-- sie wird nur mit der Annahme der eingeladenen Person aktiv, und danach braucht es trotzdem die PIN des Hauses;
+- wo aktiv, ist die Einladung mit Einmalcode 7 Tage gültig: Der Gast gibt zuerst den Code ein, bestätigt dann mit dem eigenen Google-Konto und betritt nur den freigegebenen Bereich, ohne die PIN des Eigentümers; der Familien-/Legacy-Weg mit PIN bleibt für bestehende Zugriffe;
+- der Eigentümer kann die E-Mail mit einem Ersatzcode erneut senden (weiterhin 7 Tage gültig), die Zustände angenommen und abgelaufen unterscheiden und eine Einladung widerrufen, indem er sie samt ihren Freigaben löscht: Dieselbe E-Mail-Adresse kann danach erneut eingeladen werden. Mehrbenutzer- und Delegationsfunktionen bleiben in schrittweiser Prüfung und sind nicht überall verfügbar;
 - die Berechtigungen zu ändern erstellt eine neue Revision: Die alten Gewährungen, insbesondere die als Installateur, reaktivieren sich nicht von selbst;
 - Deaktivierung, Entfernung oder Ablauf schließen die nachfolgenden Zugänge. Ein bereits vor dem Widerruf vom Gerät angenommener Befehl könnte sich jedoch vollenden.
 
@@ -63,4 +64,4 @@ Gute Praktiken für den Eigentümer: Gewähre das nötige Minimum, zuerst das Le
 
 - Die öffentliche Registrierung neuer Häuser ist geschlossen: Man tritt in ein bestehendes Haus durch Einladung oder Konfiguration des Eigentümers ein. Die offene Registrierung ist als allgemeine Funktion **noch nicht verfügbar**.
 - Die Übertragung des Eigentums an einem Haus ist vorbereitet, aber **noch nicht verfügbar**: Identität, PIN und persönliche Einstellungen übertragen sich ohnehin nicht mit dem Haus.
-- Die Verbindung oder die Kennung eines Hauses zu kennen gewährt keinen Zugang: Es braucht ein autorisiertes Google-Konto, Zugehörigkeit zum Haus und PIN.
+- Die Verbindung oder die Kennung eines Hauses zu kennen gewährt keinen Zugang: Es braucht ein autorisiertes Google-Konto und die Zugehörigkeit zum Haus, mit PIN oder, wo aktiv, mit dem durch eine per Google bestätigte Code-Einladung freigegebenen Bereich.

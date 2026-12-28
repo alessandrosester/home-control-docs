@@ -16,7 +16,7 @@ No. No es una alarma certificada ni un servicio de emergencia: el sistema antirr
 
 ### 3. ¿Por qué hacen falta tanto la cuenta de Google como el PIN?
 
-La cuenta de Google verificada establece quién eres; el PIN de la casa protege la entrada en esa casa. Al cambiar de casa hace falta el PIN de la nueva casa.
+La cuenta de Google verificada establece quién eres; el PIN de la casa protege la entrada en esa casa. Al cambiar de casa hace falta el PIN de la nueva casa. Excepción donde está activo: quien acepta una invitación con código de un solo uso (válido 7 días) introduce primero el código y luego confirma con su propia cuenta de Google, entrando solo en el ámbito concedido sin el PIN del propietario; la ruta familiar/legacy con PIN se mantiene para los accesos existentes y la función multiusuario está en verificación gradual, no disponible en todas partes.
 
 ### 4. ¿El administrador puede ver mi casa?
 

@@ -54,11 +54,10 @@ Lo configura el **propietario** o el **instalador**; el usuario lo consulta dent
 | Control | Efecto |
 | --- | --- |
 | Interruptor **Habilitar mapa** | Muestra u oculta el mapa y el botón de apertura. |
-| Interruptor **Compartir fondo con los invitados** | Si está apagado, los invitados solo ven los marcadores, sin plano. |
 | **Cargar imagen** / **Restablecer esquema/cuadrícula** | Plano personal o esquema neutro. Sustituir el fondo pone a cero los marcadores, con confirmación. |
 | Zoom **− / +**, **Centrar**, **Leyenda**, **✕** | Navegación del mapa en consulta. |
 
-Privacidad: un plano real revela la disposición de la casa; cárgalo solo si hace falta y no lo compartas sin motivo.
+Privacidad: un plano real revela la disposición de la casa; cárgalo solo si hace falta. El fondo configurado se muestra a los usuarios autorizados junto con los marcadores concedidos: para no mostrarlo a los invitados, usa el esquema neutro.
 
 ## Batería de la tableta y enchufe de carga
 
@@ -95,4 +94,4 @@ Si la tableta se apaga, también se interrumpen el puente de cámaras, las autom
 - **Tiempo vacío:** ajusta la localidad, pulsa **Probar**, luego **Guardar**.
 - **Notificaciones retrasadas o ausentes:** comprueba categorías, autorización push, permisos del teléfono e intervalo global; prueba con **Enviar prueba**.
 - **Batería de la tableta no actualizada:** comprueba tableta encendida, aplicación activa y enchufe alcanzable; abre el historial de 24 horas.
-- **Mapa sin fondo para un invitado:** es el efecto del interruptor de compartición de fondo apagado.
+- **Un invitado ve el fondo del mapa:** está previsto para los usuarios autorizados, junto con los marcadores concedidos; para no mostrar el plano a los invitados, establece el esquema neutro como fondo.

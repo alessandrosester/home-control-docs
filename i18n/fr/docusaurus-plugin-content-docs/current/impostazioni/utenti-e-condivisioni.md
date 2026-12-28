@@ -26,11 +26,12 @@ Dans **Paramètres → Sous-utilisateurs**, le propriétaire gère les invitatio
 | --- | --- |
 | **Nouveau sous-utilisateur** | Ouvre la création d'une nouvelle invitation. |
 | **Mettre à jour** | Relit la liste des invitations et les états. |
-| Liste des invitations/accès | Affiche qui a été invité et l'état de chaque accès. |
+| Liste des invitations/accès | Affiche qui a été invité et l'état de chaque accès ; les états accepté et expiré se distinguent au premier coup d'œil. La liste n'affiche aucun compteur de plugins ou d'appareils. |
 | **Modifier / Modifier les autorisations** | Rouvre l'éditeur des autorisations de cette personne. |
-| **Envoyer l'invitation** | Envoie l'invitation à la personne. En alternative, une invitation famille avec PIN famille de 6 chiffres peut être prévue. |
+| **Envoyer l'invitation** | Là où c'est actif, envoie une invitation avec un code à usage unique valable **7 jours**. Le parcours famille existant, avec PIN famille de 6 chiffres, reste pour les accès déjà en usage. |
+| Renvoyer l'e-mail (invitations en attente, là où c'est actif) | Renvoie l'e-mail avec un code de remplacement, toujours valable 7 jours ; l'ancien code ne doit plus être utilisé. |
 | **Aperçu du tableau de bord** | Affiche le tableau de bord comme le verrait ce sous-utilisateur : utile pour vérifier les autorisations avant d'envoyer. |
-| **Révoquer / Révoquer l'accès** | Retire l'accès à cette personne. Les commandes déjà acceptées par un appareil avant la révocation pourraient ne plus pouvoir être retirées. |
+| **Révoquer / Révoquer l'accès** | Supprime l'invitation et les autorisations liées : la même adresse e-mail peut ensuite être invitée de nouveau. Les commandes déjà acceptées par un appareil avant la révocation pourraient ne plus pouvoir être retirées. |
 | Champ code/invitation en lecture seule | Code ou lien à copier et à remettre à la personne si l'e-mail d'invitation ne part pas. |
 | Section instructions application Android | Instructions extensibles pour aider le sous-utilisateur à installer et utiliser l'application. |
 
@@ -43,7 +44,7 @@ Dans **Paramètres → Sous-utilisateurs**, le propriétaire gère les invitatio
 | Menu autorisation par appareil : **Refuser** | L'appareil est masqué à cette personne. C'est le choix par défaut prudent. |
 | Menu autorisation : **Lecture seule** | La personne voit l'état mais ne peut pas commander. |
 | Menu autorisation : **Impulsion** | La personne peut envoyer l'impulsion, seulement là où c'est applicable, par exemple sur un portail. Ne l'accordez qu'à qui en a vraiment besoin. |
-| **Enregistrer / Enregistrer les autorisations** | Applique les autorisations choisies. |
+| **Enregistrer** (éditeur des autorisations) | Applique les autorisations choisies dans l'éditeur. |
 
 Conseils : partez de **Refuser** pour tout, ajoutez **Lecture seule** là où une information est nécessaire et **Impulsion** seulement pour les appareils indispensables. Contrôlez le résultat avec **Aperçu du tableau de bord** et revérifiez périodiquement qui a encore accès.
 
@@ -51,8 +52,8 @@ Conseils : partez de **Refuser** pour tout, ajoutez **Lecture seule** là où un
 
 | Contrôle | Effet |
 | --- | --- |
-| Champ **Code d'invitation** (maximum 64 caractères) et **Accepter** | Accepte l'invitation reçue, après la vérification du compte. |
-| Choix de la maison partagée | Sélectionne dans quelle maison invitée entrer ; puis saisit le PIN de cette maison. |
+| Champ **Code d'invitation** (maximum 64 caractères) et **Accepter** | Là où c'est actif, l'invité saisit d'abord le code à usage unique reçu, puis confirme avec son propre compte Google : il n'entre que dans le périmètre accordé, sans le PIN du propriétaire (Web et Android, là où c'est actif). |
+| Choix de la maison partagée | Sélectionne dans quelle maison invitée entrer. Pour les accès existants du parcours famille/legacy, le PIN de cette maison est nécessaire ; pour les invitations par code actives, la confirmation Google décrite ci-dessus s'applique. |
 | Appareils assignés | Seulement ceux accordés, en lecture seule ou avec commande à impulsion selon les autorisations. |
 | **Lire l'état** | Pour les appareils en lecture seule, relit l'état mis à jour. |
 | Paramètres personnels : thème | Sombre, Clair ou Automatique, seulement pour soi. |

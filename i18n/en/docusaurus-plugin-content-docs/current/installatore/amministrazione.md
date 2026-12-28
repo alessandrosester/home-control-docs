@@ -30,6 +30,7 @@ There are six tabs: **General, Database, Projects, Users, Legal documents, Updat
 |---|---|
 | **Site address** field | Shows the definitive address of the installation; it may be read-only |
 | **Preview** button | Shows a preview of the main address, Admin address and origin to authorise for Google sign-in, without changing anything |
+| Portable installation ID | A single ID to give the owner for connecting Android to their home: it contains the necessary public routing and verification data. Treat it anyway as data to hand over only to the owner, not to publish or forward to others. |
 
 Changing the address is not done by modifying this field: it requires the migration procedure with the operator.
 

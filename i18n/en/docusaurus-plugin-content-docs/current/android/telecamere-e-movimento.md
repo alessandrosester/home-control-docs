@@ -45,6 +45,8 @@ From the **"Configure cameras"** button the **"Motion notifications"** list open
 | ☑ **Animals** | Off | Alerts for animals. |
 | **"Red exclusion area"** button | — | Opens the editor for the zone to ignore (below). Requires a local AI engine chosen and an active model on the tablet; otherwise an explanatory warning appears. |
 | **Block new movements on the channel (seconds)** | 60 (0–3600) | Minimum interval between one alert and the next on the same channel, so as not to receive bursts of notifications. |
+
+In internal test versions, the local detector thresholds for day and night can be configured separately (default **70%** each) and remain independent of the cloud thresholds. The real start and end of the movement are distinct from the interval between notifications: the wait between one alert and the next does not delete the event, which remains in the history.
 | ☑ **Always** (notification times) | On | Alerts at every hour. Disabling it shows the time window times. |
 | **From / To** (time selectors) | 22:00–07:00 | Time window in which alerts are allowed; the two times must be different. |
 | ☑ **Send outside the window if the alarm is armed** | Off | Exception: with the alarm armed, alerts are sent even outside the window. |

@@ -65,6 +65,7 @@ OpenAI e OpenRouter sono servizi AI esterni. Si usano con un **account personale
 | --- | --- |
 | Campo riservato dati di accesso (OpenAI) | Collega il tuo account OpenAI. Lasciato vuoto, mantiene il valore già salvato, che non viene mai rimostrato. |
 | Menu **Modello base** e **Modello avanzato** (OpenAI) | Scelta dei modelli tra quelli letti dal tuo account. L'elenco non garantisce che ogni modello analizzi le foto: lo verifica il controllo reale. |
+| Menu **Modello preferito: Base/Avanzato** (OpenAI, predefinito **Base**) | Decide quale dei due modelli OpenAI qui sopra usano Automazioni e telecamere Dahua quando in **Strategia AI** il motore scelto è OpenAI. La chat usa modelli propri e non segue questa scelta. |
 | **Salva** (OpenAI) | Salva dati di accesso e modelli. |
 | **Verifica chiave** (OpenAI) | Controlla che i dati inseriti funzionino. |
 | **Aggiorna modelli** | Rilegge l'elenco dei modelli disponibili per il tuo account. |
@@ -76,6 +77,8 @@ OpenAI e OpenRouter sono servizi AI esterni. Si usano con un **account personale
 | **Chiamate a funzioni** (solo proprietario): menu modello gratuito, **Salva modello**, **Aggiorna candidati**, **Test** | Configura il modello che prepara le azioni proposte in chat. Il **Test** è dimostrativo e non esegue azioni reali. |
 
 Statistiche e soglie di decisione, dove visibili, sono strumenti per proprietario e supporto: non modificarle senza motivo.
+
+Lo stato dei modelli gratuiti distingue gli esiti reali recenti dalle prove giornaliere o manuali: Home Control non sospende più localmente un modello a tempo. Restano validi limiti e quote del fornitore e l'eventuale riserva configurata.
 
 ### Strategia AI
 

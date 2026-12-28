@@ -84,8 +84,6 @@ There is no support that can enter your home, see the cameras or read your data 
 
 | Control | Effect |
 | --- | --- |
-| **Search the documentation** | Searches for a word or a topic in the guides. |
-| Expandable sections | Open the topics with links to the help pages. |
-| **Ask the assistant** | Passes the question to the AI assistant. |
+| Link to the official documentation | Opens the official external Home Control documentation (this wiki), with user and installer guides in five languages. |
 
 The connection guides for the individual manufacturers are also found within their sections in **Settings → Services**, with numbered steps.

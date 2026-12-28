@@ -84,8 +84,6 @@ No existe un soporte que pueda entrar en tu casa, ver las cámaras o leer tus da
 
 | Control | Efecto |
 | --- | --- |
-| **Buscar en la documentación** | Busca una palabra o un tema en las guías. |
-| Secciones desplegables | Abren los temas con los enlaces a las páginas de ayuda. |
-| **Preguntar al asistente** | Pasa la pregunta al asistente de IA. |
+| Enlace a la documentación oficial | Abre la documentación oficial externa de Home Control (esta wiki), con guías para usuario e instalador en cinco idiomas. |
 
 Las guías de conexión de los fabricantes individuales también se encuentran dentro de sus secciones en **Ajustes → Servicios**, con pasos numerados.

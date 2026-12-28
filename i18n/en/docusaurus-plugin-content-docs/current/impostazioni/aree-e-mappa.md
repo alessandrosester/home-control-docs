@@ -32,7 +32,6 @@ In **Settings → 2D map** you decide whether the map is active, which backgroun
 | Control | Effect |
 | --- | --- |
 | **Enable map** switch | Shows or hides the map and its button to open it. |
-| **Share background with guests** switch | If active, guests also see the background image. If off, they see only the markers. Sharing with delegated users is being rolled out gradually. |
 | **Upload image** | Uploads the floor plan as the background (image, maximum 8 MB). Replacing the image resets the marker positions, with confirmation. |
 | **Restore diagram/grid** | Returns to the default neutral diagram, without a real floor plan. |
 | **Position suggested gates** | Suggests initial positions for the gates, to be corrected manually afterwards. |
@@ -75,7 +74,7 @@ After a pulse given from the map, if a camera is associated with the device, it 
 ## Privacy and advice
 
 - A real floor plan reveals the layout of the home: upload it only if needed and consider the neutral diagram, especially for demonstration installations.
-- Do not share the background with guests without a reason: the markers are enough to use the controls granted.
+- The configured background is shown to authorised users together with the granted markers: if you do not want to show the floor plan to guests, use the neutral diagram as the background.
 - Devices from disabled plugins or not granted to a user do not appear on their map or cannot be controlled from there.
 - If you replace the background, be prepared to reposition all the markers: the old positions are reset.
 
@@ -84,4 +83,4 @@ After a pulse given from the map, if a camera is associated with the device, it 
 - **I cannot move a marker:** the editor is locked; unlock it with the padlock.
 - **A device is not in the menu:** it must first be associated on the dashboard; check [Plugins and associations](./plugin-e-associazioni.md).
 - **The map does not open:** check that **Enable map** is active and that you have saved.
-- **A guest sees the markers but not the background:** this is the intended effect of the **Share background with guests** switch being off.
+- **A guest sees the background together with the markers:** this is the intended behaviour for authorised users. To avoid showing the floor plan to guests, set the neutral diagram as the background and save the map.

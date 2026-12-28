@@ -9,9 +9,9 @@ sidebar_position: 2
 Entrare in una casa richiede due elementi distinti: **chi sei** e **la chiave della casa**.
 
 1. **Account Google.** Stabilisce l'identità della persona. Un invito inoltrato o un indirizzo dichiarato non bastano.
-2. **PIN della casa.** Dopo l'accesso Google, prima di vedere i dati della casa viene richiesto il PIN. Familiari e installatori usano il PIN della casa del proprietario, non un PIN inventato da loro.
+2. **PIN della casa.** Dopo l'accesso Google, prima di vedere i dati della casa viene richiesto il PIN. Familiari e installatori usano il PIN della casa del proprietario, non un PIN inventato da loro. Eccezione dove attiva: chi accetta un invito con codice monouso conferma con il proprio account Google ed entra solo nell'ambito concesso, senza il PIN del proprietario (Web e Android, dove attivi); il percorso famiglia/legacy con PIN resta per gli accessi esistenti.
 
-Nell'app Android l'accesso Google avviene nel browser esterno del telefono o tablet, poi si torna nell'app per la verifica. All'avvio l'app copre la schermata finché il PIN non è confermato: nessun contenuto è visibile prima dello sblocco. Se la rete manca, compare una schermata «Rete non disponibile» con pulsante **Riprova** e i comandi restano bloccati, per evitare comandi a vuoto.
+Nell'app Android l'accesso Google avviene nel browser esterno del telefono o tablet, poi si torna nell'app per la verifica. All'avvio l'app copre la schermata finché il PIN non è confermato: nessun contenuto è visibile prima dello sblocco. Se la rete manca, compare una schermata «Rete non disponibile» con pulsante **Riprova** e i comandi restano bloccati, per evitare comandi a vuoto. Nelle versioni di prova interne, l'invitato con codice conferma con Google senza PIN del proprietario per l'ambito concesso; il percorso classico resta con PIN.
 
 ## Controlli di accesso
 
@@ -24,7 +24,7 @@ Nell'app Android l'accesso Google avviene nel browser esterno del telefono o tab
 | Usa PIN | Alternativa allo sblocco biometrico nell'app | La biometria è opzionale e solo sul dispositivo; il PIN resta sempre disponibile e viene verificato |
 | Riprova | Nuovo tentativo quando rete o sessione non rispondono | Se la sessione Google è scaduta, prima si accede di nuovo |
 | Caselle privacy e condizioni | Presa visione e accettazione, quando richieste | Obbligatorie per proseguire; il consenso marketing è separato, facoltativo e revocabile |
-| Apri case condivise | Sceglie una casa in cui si è invitati | Cambiare casa richiede il PIN della nuova casa |
+| Apri case condivise | Sceglie una casa in cui si è invitati | Cambiare casa richiede il PIN della nuova casa, salvo l'ambito concesso da un invito con codice attivo |
 
 Regole pratiche:
 
@@ -53,7 +53,8 @@ L'invito è personale e limitato:
 
 - è rivolto all'account Google reale della persona;
 - contiene un piano preciso di dispositivi e permessi;
-- si attiva solo con l'accettazione della persona invitata, e dopo serve comunque il PIN della casa;
+- dove attivo, l'invito con codice monouso è valido 7 giorni: l'invitato inserisce prima il codice, poi conferma con il proprio account Google ed entra solo nell'ambito concesso, senza il PIN del proprietario; il percorso famiglia/legacy con PIN resta per gli accessi esistenti;
+- il proprietario può reinviare l'email con un codice sostitutivo (sempre 7 giorni di validità), distinguere gli stati accettato e scaduto, e revocare un invito eliminandolo con le sue concessioni: la stessa email può poi essere invitata di nuovo. Le funzioni multiutente e di delega restano in verifica graduale e non sono disponibili ovunque;
 - modificare i permessi crea una nuova revisione: le vecchie concessioni, in particolare quelle da installatore, non si riattivano da sole;
 - disattivazione, rimozione o scadenza chiudono gli accessi successivi. Un comando già accettato dal dispositivo prima della revoca potrebbe però completarsi.
 
@@ -63,4 +64,4 @@ Buone pratiche per il proprietario: concedi il minimo necessario, prima la lettu
 
 - La registrazione pubblica di nuove case è chiusa: si entra in una casa esistente per invito o configurazione del proprietario. La registrazione aperta è **non ancora disponibile** come funzione generale.
 - Il trasferimento di proprietà di una casa è predisposto ma **non ancora disponibile**: identità, PIN e preferenze personali non si trasferiscono comunque con la casa.
-- Conoscere il collegamento o l'identificativo di una casa non concede accesso: servono account Google autorizzato, appartenenza alla casa e PIN.
+- Conoscere il collegamento o l'identificativo di una casa non concede accesso: servono account Google autorizzato e appartenenza alla casa, con PIN oppure, dove attivo, con l'ambito concesso da un invito con codice confermato via Google.

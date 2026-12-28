@@ -54,11 +54,10 @@ Configura il **proprietario** o l'**installatore**; l'utente la consulta entro i
 | Controllo | Effetto |
 | --- | --- |
 | Interruttore **Abilita mappa** | Mostra o nasconde mappa e pulsante di apertura. |
-| Interruttore **Condividi sfondo con gli ospiti** | Se spento, gli ospiti vedono solo i segnaposto, senza planimetria. |
 | **Carica immagine** / **Ripristina schema/griglia** | Planimetria personale oppure schema neutro. Sostituire lo sfondo azzera i segnaposto, con conferma. |
 | Zoom **− / +**, **Centra**, **Legenda**, **✕** | Navigazione della mappa in consultazione. |
 
-Privacy: una planimetria reale rivela la disposizione della casa; caricala solo se serve e non condividerla senza motivo.
+Privacy: una planimetria reale rivela la disposizione della casa; caricala solo se serve. Lo sfondo configurato è mostrato agli utenti autorizzati insieme ai segnaposto concessi: per non mostrarlo agli invitati, usa lo schema neutro.
 
 ## Batteria del tablet e presa di ricarica
 
@@ -95,4 +94,4 @@ Se il tablet si spegne, si interrompono anche ponte telecamere, automazioni prog
 - **Meteo vuoto:** imposta la località, premi **Prova**, poi **Salva**.
 - **Notifiche in ritardo o assenti:** controlla categorie, autorizzazione push, permessi del telefono e intervallo globale; prova con **Invia prova**.
 - **Batteria tablet non aggiornata:** verifica tablet acceso, app attiva e presa raggiungibile; apri lo storico 24 ore.
-- **Mappa senza sfondo per un ospite:** è l'effetto dell'interruttore di condivisione sfondo spento.
+- **Un ospite vede lo sfondo della mappa:** è previsto per gli utenti autorizzati, insieme ai segnaposto concessi; per non mostrare la planimetria agli invitati, imposta lo schema neutro come sfondo.

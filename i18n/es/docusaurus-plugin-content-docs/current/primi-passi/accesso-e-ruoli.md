@@ -9,9 +9,9 @@ sidebar_position: 2
 Entrar en una casa requiere dos elementos distintos: **quién eres** y **la llave de la casa**.
 
 1. **Cuenta Google.** Establece la identidad de la persona. Una invitación reenviada o una dirección declarada no bastan.
-2. **PIN de la casa.** Después del acceso Google, antes de ver los datos de la casa se solicita el PIN. Familiares e instaladores usan el PIN de la casa del propietario, no un PIN inventado por ellos.
+2. **PIN de la casa.** Después del acceso Google, antes de ver los datos de la casa se solicita el PIN. Familiares e instaladores usan el PIN de la casa del propietario, no un PIN inventado por ellos. Excepción donde está activo: quien acepta una invitación con código de un solo uso confirma con su propia cuenta de Google y entra solo en el ámbito concedido, sin el PIN del propietario (Web y Android, donde estén activos); la ruta familiar/legacy con PIN se mantiene para los accesos existentes.
 
-En la aplicación Android, el acceso Google se realiza en el navegador externo del teléfono o la tablet, y después se vuelve a la aplicación para la verificación. Al iniciar, la aplicación cubre la pantalla hasta que el PIN se confirma: ningún contenido es visible antes del desbloqueo. Si falta la red, aparece una pantalla «Red no disponible» con el botón **Reintentar** y los controles permanecen bloqueados, para evitar comandos en vacío.
+En la aplicación Android, el acceso Google se realiza en el navegador externo del teléfono o la tablet, y después se vuelve a la aplicación para la verificación. Al iniciar, la aplicación cubre la pantalla hasta que el PIN se confirma: ningún contenido es visible antes del desbloqueo. Si falta la red, aparece una pantalla «Red no disponible» con el botón **Reintentar** y los controles permanecen bloqueados, para evitar comandos en vacío. En las versiones de prueba internas, el invitado con código confirma con Google sin el PIN del propietario para el ámbito concedido; la ruta clásica sigue con PIN.
 
 ## Controles de acceso
 
@@ -24,7 +24,7 @@ En la aplicación Android, el acceso Google se realiza en el navegador externo d
 | Usar PIN | Alternativa al desbloqueo biométrico en la aplicación | La biometría es opcional y solo en el dispositivo; el PIN siempre está disponible y se verifica |
 | Reintentar | Nuevo intento cuando la red o la sesión no responden | Si la sesión Google ha caducado, primero se accede de nuevo |
 | Casillas de privacidad y condiciones | Lectura y aceptación, cuando se solicitan | Obligatorias para continuar; el consentimiento de marketing es separado, opcional y revocable |
-| Abrir casas compartidas | Elige una casa en la que se está invitado | Cambiar de casa requiere el PIN de la nueva casa |
+| Abrir casas compartidas | Elige una casa en la que se está invitado | Cambiar de casa requiere el PIN de la nueva casa, salvo el ámbito concedido por una invitación con código activa |
 
 Reglas prácticas:
 
@@ -53,7 +53,8 @@ La invitación es personal y limitada:
 
 - está dirigida a la cuenta Google real de la persona;
 - contiene un plan preciso de dispositivos y permisos;
-- se activa solo con la aceptación de la persona invitada, y después hace falta de todos modos el PIN de la casa;
+- donde está activa, la invitación con código de un solo uso es válida 7 días: el invitado introduce primero el código, luego confirma con su propia cuenta de Google y entra solo en el ámbito concedido, sin el PIN del propietario; la ruta familiar/legacy con PIN se mantiene para los accesos existentes;
+- el propietario puede reenviar el correo con un código sustitutivo (siempre 7 días de validez), distinguir los estados aceptado y caducado, y revocar una invitación eliminándola con sus concesiones: el mismo correo puede volver a ser invitado después. Las funciones multiusuario y de delegación siguen en verificación gradual y no están disponibles en todas partes;
 - modificar los permisos crea una nueva revisión: las antiguas concesiones, en particular las de instalador, no se reactivan por sí solas;
 - la desactivación, la eliminación o la caducidad cierran los accesos posteriores. Un comando ya aceptado por el dispositivo antes de la revocación podría, sin embargo, completarse.
 
@@ -63,4 +64,4 @@ Buenas prácticas para el propietario: concede lo mínimo necesario, primero la 
 
 - El registro público de nuevas casas está cerrado: se entra en una casa existente por invitación o configuración del propietario. El registro abierto **todavía no está disponible** como función general.
 - La transferencia de propiedad de una casa está preparada pero **todavía no está disponible**: identidad, PIN y preferencias personales no se transfieren de todos modos con la casa.
-- Conocer el enlace o el identificador de una casa no concede acceso: hacen falta una cuenta Google autorizada, la pertenencia a la casa y el PIN.
+- Conocer el enlace o el identificador de una casa no concede acceso: hacen falta una cuenta Google autorizada y la pertenencia a la casa, con PIN o, donde esté activo, con el ámbito concedido por una invitación con código confirmada vía Google.

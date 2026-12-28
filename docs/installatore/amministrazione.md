@@ -30,6 +30,7 @@ Le schede sono sei: **Generale, Database, Progetti, Utenti, Documenti legali, Ag
 |---|---|
 | Campo **Indirizzo del sito** | Mostra l'indirizzo definitivo dell'installazione; può essere di sola lettura |
 | Pulsante **Anteprima** | Mostra in anteprima indirizzo principale, indirizzo Admin e origine da autorizzare per l'accesso Google, senza cambiare nulla |
+| ID di installazione portatile | Un unico ID da fornire al proprietario per il collegamento Android della sua casa: contiene i dati pubblici di instradamento e verifica necessari. Trattalo comunque come un dato da consegnare solo al proprietario, non da pubblicare o inoltrare ad altri. |
 
 Cambiare indirizzo non si fa modificando questo campo: richiede la procedura di migrazione con l'operatore.
 

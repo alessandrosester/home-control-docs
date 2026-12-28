@@ -39,5 +39,5 @@ Sfondo e posizioni li imposta il proprietario o l'installatore: interruttore **A
 
 Due avvertenze pratiche:
 
-- **Privacy:** una planimetria reale rivela la disposizione della casa. Caricala solo se serve, preferisci lo schema neutro per le dimostrazioni e valuta la casella **Condividi sfondo con gli ospiti**: se spenta, gli invitati vedono i segnaposto senza l'immagine di sfondo, quando la condivisione è disponibile per la casa.
+- **Privacy:** una planimetria reale rivela la disposizione della casa. Caricala solo se serve e preferisci lo schema neutro per le dimostrazioni: lo sfondo configurato è mostrato agli utenti autorizzati insieme ai segnaposto concessi, quindi se non vuoi mostrare la planimetria agli invitati usa lo schema neutro.
 - **Coerenza:** se un dispositivo viene spostato fisicamente o riassociato a un'altra area, aggiorna anche il segnaposto, altrimenti la mappa mente.

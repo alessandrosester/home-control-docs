@@ -30,6 +30,7 @@ Las pestañas son seis: **General, Base de datos, Proyectos, Usuarios, Documento
 |---|---|
 | Campo **Dirección del sitio** | Muestra la dirección definitiva de la instalación; puede ser de solo lectura |
 | Botón **Vista previa** | Muestra en vista previa la dirección principal, la dirección de Admin y el origen que hay que autorizar para el acceso de Google, sin cambiar nada |
+| ID de instalación portable | Un único ID para facilitar al propietario para la conexión Android de su casa: contiene los datos públicos de enrutamiento y verificación necesarios. Trátalo de todos modos como un dato para entregar solo al propietario, no para publicar ni reenviar a otros. |
 
 Cambiar la dirección no se hace modificando este campo: requiere el procedimiento de migración con el operador.
 

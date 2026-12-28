@@ -27,6 +27,8 @@ Dans l'application Android, à la maison, on utilise immédiatement le réseau l
 
 Chaque mouvement détecté devient un événement avec aperçu, caméra, horaire, sujet reconnu — personne, véhicule, bicyclette, animal — et résultat de la notification. Toucher la notification sur le téléphone ouvre le détail de l'événement, après le déverrouillage.
 
+Les filtres de l'historique sont compacts, pour laisser plus de place aux événements. Sur téléphone et tablette, les fenêtres de reconnaissance et de filtre et celle de classification avec les modèles gratuits gardent visibles le **✕** de fermeture et l'action principale (par exemple l'analyse immédiate), tandis que le contenu central défile.
+
 | Contrôle | À quoi il sert | Remarques |
 |---|---|---|
 | Filtres Tout / Personnes / Véhicules / Bicyclettes / Animaux | Affiche seulement une catégorie | Seules les catégories actives pour la maison apparaissent |
@@ -38,6 +40,8 @@ Chaque mouvement détecté devient un événement avec aperçu, caméra, horaire
 | Conservation de l'historique | Mode et jours de conservation, de 1 à 30 | Réduire les jours supprime les événements les plus anciens et demande une confirmation |
 
 La classification automatique peut se tromper : vérifiez la photo et le résultat avant d'agir, et n'utilisez pas les événements comme seule alarme de sécurité.
+
+Là où ils sont affichés, le propriétaire peut régler les seuils du détecteur local séparément pour le **jour** et la **nuit** (par défaut **70 %** chacun) : ils sont indépendants des seuils des moteurs cloud. Relever un seuil réduit les détections incertaines mais peut manquer des sujets réels ; l'abaisser fait l'inverse. Aucun seuil ne garantit une précision déterminée.
 
 ## Apprendre au système : Inclure et Exclure
 

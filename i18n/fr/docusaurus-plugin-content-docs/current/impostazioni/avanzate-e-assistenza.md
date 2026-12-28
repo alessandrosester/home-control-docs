@@ -84,8 +84,6 @@ Il n'existe pas d'assistance qui puisse entrer dans votre maison, voir les camé
 
 | Contrôle | Effet |
 | --- | --- |
-| **Rechercher dans la documentation** | Recherche un mot ou un sujet dans les guides. |
-| Sections extensibles | Ouvrent les sujets avec les liens vers les pages d'aide. |
-| **Demander à l'assistant** | Transmet la question à l'assistant IA. |
+| Lien vers la documentation officielle | Ouvre la documentation officielle externe de Home Control (ce wiki), avec des guides pour l'utilisateur et l'installateur en cinq langues. |
 
 Les guides de connexion des différents fabricants se trouvent aussi dans leurs sections dans **Paramètres → Services**, avec des étapes numérotées.

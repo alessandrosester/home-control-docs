@@ -26,11 +26,12 @@ In **Impostazioni → Sub-utenti** il proprietario gestisce inviti e permessi.
 | --- | --- |
 | **Nuovo sub-utente** | Apre la creazione di un nuovo invito. |
 | **Aggiorna** | Rilegge elenco inviti e stati. |
-| Elenco inviti/accessi | Mostra chi è stato invitato e lo stato di ciascun accesso. |
+| Elenco inviti/accessi | Mostra chi è stato invitato e lo stato di ciascun accesso; gli stati accettato e scaduto si distinguono a colpo d'occhio. L'elenco non mostra contatori di plugin o dispositivi. |
 | **Modifica / Modifica permessi** | Riapre l'editor dei permessi di quella persona. |
-| **Invia invito** | Invia l'invito alla persona. In alternativa può essere previsto un invito famiglia con PIN famiglia a 6 cifre. |
+| **Invia invito** | Dove attivo, invia un invito con codice monouso valido **7 giorni**. Il percorso famiglia esistente, con PIN famiglia a 6 cifre, resta per gli accessi già in uso. |
+| **Re-invia mail** (inviti in attesa, dove attivo) | Reinvia l'email con un codice sostitutivo, sempre valido 7 giorni; il codice precedente non va più usato. |
 | **Anteprima dashboard** | Mostra la dashboard come la vedrebbe quel sub-utente: utile per verificare i permessi prima di inviare. |
-| **Revoca / Revoca accesso** | Toglie l'accesso a quella persona. I comandi già accettati da un dispositivo prima della revoca potrebbero non essere più ritirabili. |
+| **Revoca / Revoca accesso** | Elimina l'invito e le concessioni collegate: la stessa email può poi essere invitata di nuovo. I comandi già accettati da un dispositivo prima della revoca potrebbero non essere più ritirabili. |
 | Campo codice/invito in sola lettura | Codice o collegamento da copiare e consegnare alla persona se l'email di invito non parte. |
 | Sezione istruzioni app Android | Istruzioni espandibili per aiutare il sub-utente a installare e usare l'app. |
 
@@ -43,7 +44,7 @@ In **Impostazioni → Sub-utenti** il proprietario gestisce inviti e permessi.
 | Menu permesso per dispositivo: **Nega** | Il dispositivo è nascosto a quella persona. È la scelta predefinita prudente. |
 | Menu permesso: **Sola lettura** | La persona vede lo stato ma non può comandare. |
 | Menu permesso: **Impulso** | La persona può inviare l'impulso, solo dove applicabile, per esempio su un cancello. Concedilo solo a chi ne ha davvero bisogno. |
-| **Salva / Salva permessi** | Applica i permessi scelti. |
+| **Salva** (editor dei permessi) | Applica i permessi scelti nell'editor. |
 
 Consigli: parti da **Nega** per tutto, aggiungi **Sola lettura** dove serve informazione e **Impulso** solo per i dispositivi indispensabili. Controlla il risultato con **Anteprima dashboard** e ricontrolla periodicamente chi ha ancora accesso.
 
@@ -51,8 +52,8 @@ Consigli: parti da **Nega** per tutto, aggiungi **Sola lettura** dove serve info
 
 | Controllo | Effetto |
 | --- | --- |
-| Campo **Codice invito** (massimo 64 caratteri) e **Accetta** | Accetta l'invito ricevuto, dopo la verifica dell'account. |
-| Scelta della casa condivisa | Seleziona a quale casa invitata entrare; poi inserisce il PIN di quella casa. |
+| Campo **Codice invito** (massimo 64 caratteri) e **Accetta** | Dove attivo, l'invitato inserisce prima il codice monouso ricevuto, poi conferma con il proprio account Google: entra solo nell'ambito concesso, senza il PIN del proprietario (Web e Android, dove attivi). |
+| Scelta della casa condivisa | Seleziona a quale casa invitata entrare. Per gli accessi esistenti del percorso famiglia/legacy serve il PIN di quella casa; per gli inviti con codice attivi vale la conferma Google descritta sopra. |
 | Dispositivi assegnati | Solo quelli concessi, in sola lettura o con comando a impulso secondo i permessi. |
 | **Leggi stato** | Per i dispositivi in sola lettura, rilegge lo stato aggiornato. |
 | Impostazioni personali: tema | Scuro, Chiaro o Automatico, solo per sé. |

@@ -5,11 +5,22 @@ software version increase.
 
 ## Unreleased
 
+- Weekly synchronization 2026-12-28 (Web up to 1.7.35, Android up to 1.3.14
+  internal testing): preferred OpenAI model choice, free-model status
+  wording, single-use code invitations with resend/revocation and Google
+  confirmation where active, Android owner/guest first launch with portable
+  installation ID, portable installation ID in Admin, removal of the map
+  background sharing toggle, external official documentation link, compact
+  history filters and dialog behaviour on phones/tablets, local detector
+  day/night thresholds, and motion start/end distinct from the notification
+  interval. Updated in all five locales; build and confidentiality review
+  passed. Not yet committed or pushed by this run.
+
 - Initial Docusaurus wiki: product philosophy, first steps, Web user guide,
   settings, plugins and integrations, Android guide, installer guide,
   security, privacy, licensing, troubleshooting, FAQ, glossary and
   compatibility.
 - Five locales configured (Italian primary, English, French, Spanish,
   German) with local search.
-- Manual GitHub Pages deployment workflow prepared; publication pending
-  owner authorization.
+- Manual GitHub Pages deployment workflow prepared; wiki published on
+  2026-12-27 after owner authorization.

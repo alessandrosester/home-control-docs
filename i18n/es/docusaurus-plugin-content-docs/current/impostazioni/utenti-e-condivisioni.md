@@ -26,11 +26,12 @@ En **Ajustes → Subusuarios** el propietario gestiona invitaciones y permisos.
 | --- | --- |
 | **Nuevo subusuario** | Abre la creación de una nueva invitación. |
 | **Actualizar** | Vuelve a leer la lista de invitaciones y estados. |
-| Lista de invitaciones/accesos | Muestra quién ha sido invitado y el estado de cada acceso. |
+| Lista de invitaciones/accesos | Muestra quién ha sido invitado y el estado de cada acceso; los estados aceptado y caducado se distinguen de un vistazo. La lista no muestra contadores de plugins ni de dispositivos. |
 | **Editar / Editar permisos** | Reabre el editor de permisos de esa persona. |
-| **Enviar invitación** | Envía la invitación a la persona. Como alternativa puede estar prevista una invitación familiar con PIN familiar de 6 dígitos. |
+| **Enviar invitación** | Donde está activo, envía una invitación con código de un solo uso válido durante **7 días**. La ruta familiar existente, con PIN familiar de 6 dígitos, se mantiene para los accesos ya en uso. |
+| Reenviar el correo (invitaciones pendientes, donde está activo) | Reenvía el correo con un código sustitutivo, siempre válido 7 días; el código anterior ya no debe usarse. |
 | **Vista previa del panel** | Muestra el panel como lo vería ese subusuario: útil para comprobar los permisos antes de enviar. |
-| **Revocar / Revocar acceso** | Quita el acceso a esa persona. Los comandos ya aceptados por un dispositivo antes de la revocación podrían no poder retirarse. |
+| **Revocar / Revocar acceso** | Elimina la invitación y las concesiones vinculadas: el mismo correo puede volver a ser invitado después. Los comandos ya aceptados por un dispositivo antes de la revocación podrían no poder retirarse. |
 | Campo código/invitación en solo lectura | Código o enlace para copiar y entregar a la persona si el correo de invitación no se envía. |
 | Sección instrucciones aplicación Android | Instrucciones desplegables para ayudar al subusuario a instalar y usar la aplicación. |
 
@@ -43,7 +44,7 @@ En **Ajustes → Subusuarios** el propietario gestiona invitaciones y permisos.
 | Menú permiso por dispositivo: **Denegar** | El dispositivo está oculto para esa persona. Es la opción predeterminada prudente. |
 | Menú permiso: **Solo lectura** | La persona ve el estado, pero no puede controlarlo. |
 | Menú permiso: **Impulso** | La persona puede enviar el impulso, solo donde sea aplicable, por ejemplo en una puerta. Concédelo solo a quien realmente lo necesite. |
-| **Guardar / Guardar permisos** | Aplica los permisos elegidos. |
+| **Guardar** (editor de permisos) | Aplica los permisos elegidos en el editor. |
 
 Consejos: parte de **Denegar** para todo, añade **Solo lectura** donde se necesite información e **Impulso** solo para los dispositivos indispensables. Comprueba el resultado con **Vista previa del panel** y vuelve a comprobar periódicamente quién sigue teniendo acceso.
 
@@ -51,8 +52,8 @@ Consejos: parte de **Denegar** para todo, añade **Solo lectura** donde se neces
 
 | Control | Efecto |
 | --- | --- |
-| Campo **Código de invitación** (máximo 64 caracteres) y **Aceptar** | Acepta la invitación recibida, tras la verificación de la cuenta. |
-| Elección de la casa compartida | Selecciona a qué casa invitada entrar; luego introduce el PIN de esa casa. |
+| Campo **Código de invitación** (máximo 64 caracteres) y **Aceptar** | Donde está activo, el invitado introduce primero el código de un solo uso recibido y luego confirma con su propia cuenta de Google: entra solo en el ámbito concedido, sin el PIN del propietario (Web y Android, donde estén activos). |
+| Elección de la casa compartida | Selecciona a qué casa invitada entrar. Para los accesos existentes de la ruta familiar/legacy hace falta el PIN de esa casa; para las invitaciones con código activas vale la confirmación de Google descrita arriba. |
 | Dispositivos asignados | Solo los concedidos, en solo lectura o con comando de impulso según los permisos. |
 | **Leer estado** | Para los dispositivos en solo lectura, vuelve a leer el estado actualizado. |
 | Ajustes personales: tema | Oscuro, Claro o Automático, solo para sí mismo. |

@@ -27,6 +27,8 @@ In der Android-App wird zu Hause sofort das lokale Netzwerk verwendet; außerhal
 
 Jede erkannte Bewegung wird zu einem Ereignis mit Vorschau, Kamera, Uhrzeit, erkanntem Subjekt — Person, Fahrzeug, Fahrrad, Tier — und Ergebnis der Benachrichtigung. Das Tippen auf die Benachrichtigung auf dem Telefon öffnet nach dem Entsperren die Ereignisdetails.
 
+Die Filter des Verlaufs sind kompakt, um mehr Platz für die Ereignisse zu lassen. Auf Telefon und Tablet halten die Fenster für Erkennung und Filter sowie das Fenster zur Klassifizierung mit den kostenlosen Modellen das schließende **✕** und die Hauptaktion (zum Beispiel die sofortige Analyse) sichtbar, während der mittlere Inhalt scrollt.
+
 | Bedienelement | Wozu es dient | Hinweise |
 |---|---|---|
 | Filter Alles / Personen / Fahrzeuge / Fahrräder / Tiere | Zeigt nur eine Kategorie | Es erscheinen nur die für das Haus aktiven Kategorien |
@@ -38,6 +40,8 @@ Jede erkannte Bewegung wird zu einem Ereignis mit Vorschau, Kamera, Uhrzeit, erk
 | Aufbewahrung des Verlaufs | Modus und Aufbewahrungstage, von 1 bis 30 | Das Verringern der Tage löscht die älteren Ereignisse und fragt nach Bestätigung |
 
 Die automatische Klassifizierung kann sich irren: Überprüfe Foto und Ergebnis, bevor du handelst, und verwende die Ereignisse nicht als einzigen Sicherheitsalarm.
+
+Wo sie angezeigt werden, kann der Eigentümer die Schwellen des lokalen Detektors getrennt für **Tag** und **Nacht** einstellen (Standard jeweils **70 %**): Sie sind unabhängig von den Schwellen der Cloud-Engines. Eine Schwelle zu erhöhen verringert unsichere Erkennungen, kann aber echte Subjekte verpassen; sie zu senken bewirkt das Gegenteil. Keine Schwelle garantiert eine bestimmte Genauigkeit.
 
 ## Dem System beibringen: Einschließen und Ausschließen
 

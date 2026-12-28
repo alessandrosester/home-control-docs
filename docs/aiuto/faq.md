@@ -16,7 +16,7 @@ No. Non è un allarme certificato né un servizio di emergenza: l'antifurto è i
 
 ### 3. Perché servono sia account Google sia PIN?
 
-L'account Google verificato stabilisce chi sei; il PIN della casa protegge l'ingresso in quella casa. Cambiando casa serve il PIN della nuova casa.
+L'account Google verificato stabilisce chi sei; il PIN della casa protegge l'ingresso in quella casa. Cambiando casa serve il PIN della nuova casa. Eccezione dove attiva: chi accetta un invito con codice monouso (valido 7 giorni) inserisce prima il codice e poi conferma con il proprio account Google, entrando solo nell'ambito concesso senza il PIN del proprietario; il percorso famiglia/legacy con PIN resta per gli accessi esistenti e la funzione multiutente è in verifica graduale, non disponibile ovunque.
 
 ### 4. L'amministratore può vedere la mia casa?
 

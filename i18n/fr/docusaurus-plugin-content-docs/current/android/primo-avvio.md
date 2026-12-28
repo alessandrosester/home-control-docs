@@ -1,16 +1,19 @@
 ---
 title: "Premier démarrage et connexion à la maison"
-description: "Connecter l'application Android à sa maison avec ID et empreinte, accès Google, code PIN, biométrie et ce qui se passe sans réseau."
+description: "Connecter l'application Android à sa maison comme propriétaire ou invité, accès Google, PIN, biométrie et ce qui se passe sans réseau."
 sidebar_position: 2
 ---
 
 # Premier démarrage et connexion à la maison
 
-Au premier démarrage, l'application ne sait pas encore à quelle maison se connecter. La connexion se fait une seule fois, généralement avec l'aide de l'installateur ou de l'administrateur de la maison, qui fournit l'**ID d'installation** et l'**adresse sécurisée (HTTPS)** de la maison.
+Au premier démarrage, l'application ne sait pas encore à quelle maison se connecter. Dans les versions d'essai internes, l'écran initial distingue deux actions séparées : celle du **propriétaire**, qui connecte sa propre maison, et celle de l'**invité**, qui entre avec un code d'invitation. Le parcours classique/existant décrit ci-dessous reste valable pour les connexions déjà en usage.
+
+- **Propriétaire (versions d'essai internes) :** colle l'unique **ID d'installation portable** fourni par l'administrateur, puis se connecte avec Google. Dans ce parcours, il n'y a pas de champ URL séparé à remplir.
+- **Invité (versions d'essai internes) :** colle le **code d'invitation** reçu, puis confirme avec son propre compte Google : il n'entre que dans le périmètre accordé, sans le PIN du propriétaire, là où c'est actif.
 
 ## 1. Se connecter avec l'ID
 
-L'écran initial affiche le titre « Home Control » et le bouton **« Se connecter avec l'ID »**, qui ouvre la fenêtre de connexion. Si vous l'annulez, l'écran reste disponible pour réessayer.
+L'écran initial affiche le titre « Home Control » et le bouton **« Se connecter avec l'ID »**, qui ouvre la fenêtre de connexion. Si vous l'annulez, l'écran reste disponible pour réessayer. Les instructions suivantes décrivent le parcours classique/existant avec ID et adresse sécurisée fournis par l'installateur ou l'administrateur.
 
 | Contrôle | Effet |
 |---|---|
@@ -50,7 +53,7 @@ Les messages à l'écran guident chaque phase : préparation, attente de l'autor
 
 ## 4. Code PIN de la maison et biométrie
 
-Après l'accès Google, le tableau de bord demande le **code PIN à 6 chiffres** configuré pour la maison. Au démarrage, l'application couvre le tableau de bord jusqu'à ce que l'écran du code PIN soit confirmé : aucun contenu n'est visible avant le déverrouillage.
+Après l'accès Google, le tableau de bord demande le **code PIN à 6 chiffres** configuré pour la maison. Au démarrage, l'application couvre le tableau de bord jusqu'à ce que l'écran du code PIN soit confirmé : aucun contenu n'est visible avant le déverrouillage. L'exception, là où c'est actif dans les versions d'essai internes, est l'invité muni d'un code : après la confirmation Google, il n'accède qu'au périmètre accordé sans le PIN du propriétaire. Pour le propriétaire et le parcours classique, le PIN reste requis.
 
 Si vous avez activé le **déverrouillage biométrique** (voir [Réglages](./impostazioni.md)), la demande Android d'empreinte ou d'autre biométrie forte apparaît avec le titre « Déverrouiller Home Control » et le bouton **« Utiliser le code PIN »** comme alternative. Le code PIN reste en tout cas vérifié par la maison ; si le code PIN de la maison change, la biométrie se désactive et doit être réactivée depuis les réglages.
 

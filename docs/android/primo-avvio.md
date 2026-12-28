@@ -1,16 +1,19 @@
 ---
 title: "Primo avvio e collegamento alla casa"
-description: "Collegare l'app Android alla propria casa con ID e impronta, accesso Google, PIN, biometria e cosa succede senza rete."
+description: "Collegare l'app Android alla propria casa come proprietario o invitato, accesso Google, PIN, biometria e cosa succede senza rete."
 sidebar_position: 2
 ---
 
 # Primo avvio e collegamento alla casa
 
-Al primo avvio l'app non sa ancora a quale casa collegarsi. Il collegamento si fa una volta sola, di solito con l'aiuto dell'installatore o dell'amministratore della casa, che fornisce **ID di installazione** e **indirizzo sicuro (HTTPS)** della casa.
+Al primo avvio l'app non sa ancora a quale casa collegarsi. Nelle versioni di prova interne la schermata iniziale distingue due azioni separate: quella del **proprietario**, che collega la propria casa, e quella dell'**invitato**, che entra con un codice di invito. Il percorso classico/esistente descritto sotto resta valido per i collegamenti già in uso.
+
+- **Proprietario (versioni di prova interne):** incolla l'unico **ID di installazione portatile** fornito dall'amministratore, poi accede con Google. In questo percorso non c'è un campo URL separato da compilare.
+- **Invitato (versioni di prova interne):** incolla il **codice invito** ricevuto, poi conferma con il proprio account Google: entra solo nell'ambito concesso, senza il PIN del proprietario, dove attivo.
 
 ## 1. Collega con ID
 
-La schermata iniziale mostra il titolo "Home Control" e il pulsante **«Collega con ID»**, che apre la finestra di collegamento. Se la annulli, la schermata resta disponibile per riprovare.
+La schermata iniziale mostra il titolo "Home Control" e il pulsante **«Collega con ID»**, che apre la finestra di collegamento. Se la annulli, la schermata resta disponibile per riprovare. Le istruzioni seguenti descrivono il percorso classico/esistente con ID e indirizzo sicuro forniti dall'installatore o dall'amministratore.
 
 | Controllo | Effetto |
 |---|---|
@@ -50,7 +53,7 @@ I messaggi a schermo guidano ogni fase: preparazione, attesa dell'autorizzazione
 
 ## 4. PIN della casa e biometria
 
-Dopo l'accesso Google, la dashboard chiede il **PIN a 6 cifre** configurato per la casa. All'avvio l'app copre la dashboard finché la schermata PIN non è confermata: nessun contenuto è visibile prima dello sblocco.
+Dopo l'accesso Google, la dashboard chiede il **PIN a 6 cifre** configurato per la casa. All'avvio l'app copre la dashboard finché la schermata PIN non è confermata: nessun contenuto è visibile prima dello sblocco. Fa eccezione, dove attivo nelle versioni di prova interne, l'invitato con codice: dopo la conferma Google accede solo all'ambito concesso senza il PIN del proprietario. Per proprietario e percorso classico il PIN resta richiesto.
 
 Se hai attivato lo **sblocco biometrico** (vedi [Impostazioni](./impostazioni.md)), compare la richiesta Android di impronta o altra biometria forte con titolo «Sblocca Home Control» e pulsante **«Usa PIN»** come alternativa. Il PIN resta comunque verificato dalla casa; se il PIN della casa cambia, la biometria si disattiva e va riattivata dalle impostazioni.
 

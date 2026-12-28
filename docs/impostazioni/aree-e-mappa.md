@@ -32,7 +32,6 @@ In **Impostazioni → Mappa 2D** decidi se la mappa è attiva, quale sfondo usar
 | Controllo | Effetto |
 | --- | --- |
 | Interruttore **Abilita mappa** | Mostra o nasconde la mappa e il suo pulsante di apertura. |
-| Interruttore **Condividi sfondo con gli ospiti** | Se attivo, gli ospiti vedono anche l'immagine di sfondo. Se spento, vedono solo i segnaposto. La condivisione con gli utenti delegati è in rilascio graduale. |
 | **Carica immagine** | Carica la planimetria come sfondo (immagine, massimo 8 MB). Sostituire l'immagine azzera le posizioni dei segnaposto, con conferma. |
 | **Ripristina schema/griglia** | Torna allo schema neutro predefinito, senza planimetria reale. |
 | **Posiziona cancelli suggeriti** | Propone posizioni iniziali per i cancelli, da correggere poi a mano. |
@@ -75,7 +74,7 @@ Dopo un impulso dato dalla mappa, se al dispositivo è associata una telecamera,
 ## Privacy e consigli
 
 - Una planimetria reale rivela la disposizione della casa: caricala solo se serve e valuta lo schema neutro, soprattutto per installazioni dimostrative.
-- Non condividere lo sfondo con gli ospiti senza un motivo: i segnaposto bastano per usare i comandi concessi.
+- Lo sfondo configurato è mostrato agli utenti autorizzati insieme ai segnaposto concessi: se non vuoi mostrare la planimetria agli invitati, usa lo schema neutro come sfondo.
 - Dispositivi di plugin disattivati o non concessi a un utente non compaiono sulla sua mappa o non sono comandabili da lì.
 - Se sostituisci lo sfondo, preparati a riposizionare tutti i segnaposto: le vecchie posizioni vengono azzerate.
 
@@ -84,4 +83,4 @@ Dopo un impulso dato dalla mappa, se al dispositivo è associata una telecamera,
 - **Non riesco a spostare un segnaposto:** l'editor è bloccato; sbloccalo con il lucchetto.
 - **Un dispositivo non è nel menu:** deve prima essere associato in dashboard; controlla [Plugin e associazioni](./plugin-e-associazioni.md).
 - **La mappa non si apre:** verifica che **Abilita mappa** sia attivo e di aver salvato.
-- **Un ospite vede i segnaposto ma non lo sfondo:** è l'effetto voluto dell'interruttore **Condividi sfondo con gli ospiti** spento.
+- **Un ospite vede lo sfondo insieme ai segnaposto:** è il comportamento previsto per gli utenti autorizzati. Per non mostrare la planimetria agli invitati, imposta lo schema neutro come sfondo e salva la mappa.

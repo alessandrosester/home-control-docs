@@ -84,8 +84,6 @@ Non esiste un supporto che possa entrare nella tua casa, vedere le telecamere o 
 
 | Controllo | Effetto |
 | --- | --- |
-| **Cerca nella documentazione** | Cerca una parola o un argomento nelle guide. |
-| Sezioni espandibili | Aprono gli argomenti con i collegamenti alle pagine di aiuto. |
-| **Chiedi all'assistente** | Passa la domanda all'assistente AI. |
+| Collegamento alla documentazione ufficiale | Apre la documentazione ufficiale esterna di Home Control (questa wiki), con guide per utente e installatore in cinque lingue. |
 
 Le guide di collegamento dei singoli produttori si trovano anche dentro le loro sezioni in **Impostazioni → Servizi**, con passi numerati.

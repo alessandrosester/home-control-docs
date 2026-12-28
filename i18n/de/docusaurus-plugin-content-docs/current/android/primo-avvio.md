@@ -1,16 +1,19 @@
 ---
 title: "Erster Start und Verbindung zum Haus"
-description: "Die Android-App mit ID und Fingerabdruck mit dem eigenen Haus verbinden, Google-Anmeldung, PIN, Biometrie und was ohne Netzwerk geschieht."
+description: "Die Android-App als Eigentümer oder Gast mit dem eigenen Zuhause verbinden, Google-Anmeldung, PIN, Biometrie und was ohne Netz geschieht."
 sidebar_position: 2
 ---
 
 # Erster Start und Verbindung zum Haus
 
-Beim ersten Start weiß die App noch nicht, mit welchem Haus sie sich verbinden soll. Die Verbindung wird nur einmal eingerichtet, in der Regel mit Hilfe des Installateurs oder des Administrators des Hauses, der **Installations-ID** und **sichere Adresse (HTTPS)** des Hauses bereitstellt.
+Beim ersten Start weiß die App noch nicht, mit welchem Haus sie sich verbinden soll. In internen Testversionen unterscheidet der Startbildschirm zwei getrennte Aktionen: die des **Eigentümers**, der sein eigenes Zuhause verbindet, und die des **Gastes**, der mit einem Einladungscode eintritt. Der unten beschriebene klassische/bestehende Weg bleibt für bereits genutzte Verbindungen gültig.
+
+- **Eigentümer (interne Testversionen):** fügt die einzige **portable Installations-ID** ein, die der Administrator bereitstellt, und meldet sich dann mit Google an. Auf diesem Weg gibt es kein separates URL-Feld auszufüllen.
+- **Gast (interne Testversionen):** fügt den erhaltenen **Einladungscode** ein und bestätigt dann mit dem eigenen Google-Konto: Er betritt nur den freigegebenen Bereich, ohne die PIN des Eigentümers, wo aktiv.
 
 ## 1. Mit ID verbinden
 
-Der Startbildschirm zeigt den Titel „Home Control“ und die Schaltfläche **«Mit ID verbinden»**, die das Verbindungsfenster öffnet. Wenn du es abbrichst, bleibt der Bildschirm verfügbar, um es erneut zu versuchen.
+Der Startbildschirm zeigt den Titel „Home Control“ und die Schaltfläche **«Mit ID verbinden»**, die das Verbindungsfenster öffnet. Wenn du es abbrichst, bleibt der Bildschirm verfügbar, um es erneut zu versuchen. Die folgenden Anleitungen beschreiben den klassischen/bestehenden Weg mit ID und sicherer Adresse, die Installateur oder Administrator bereitstellen.
 
 | Steuerelement | Wirkung |
 |---|---|
@@ -50,7 +53,7 @@ Die Meldungen auf dem Bildschirm führen durch jede Phase: Vorbereitung, Warten 
 
 ## 4. Haus-PIN und Biometrie
 
-Nach der Google-Anmeldung verlangt das Dashboard die für das Haus konfigurierte **6-stellige PIN**. Beim Start verdeckt die App das Dashboard, bis der PIN-Bildschirm bestätigt ist: Vor dem Entsperren ist kein Inhalt sichtbar.
+Nach der Google-Anmeldung verlangt das Dashboard die für das Haus konfigurierte **6-stellige PIN**. Beim Start verdeckt die App das Dashboard, bis der PIN-Bildschirm bestätigt ist: Vor dem Entsperren ist kein Inhalt sichtbar. Die Ausnahme ist, wo in internen Testversionen aktiv, der Gast mit Code: Nach der Google-Bestätigung greift er nur auf den freigegebenen Bereich zu, ohne die PIN des Eigentümers. Für den Eigentümer und den klassischen Weg bleibt die PIN erforderlich.
 
 Wenn du die **biometrische Entsperrung** aktiviert hast (siehe [Einstellungen](./impostazioni.md)), erscheint die Android-Anfrage für Fingerabdruck oder eine andere starke Biometrie mit dem Titel „Home Control entsperren“ und der Schaltfläche **«PIN verwenden»** als Alternative. Die PIN wird in jedem Fall vom Haus überprüft; wenn sich die Haus-PIN ändert, deaktiviert sich die Biometrie und muss in den Einstellungen erneut aktiviert werden.
 

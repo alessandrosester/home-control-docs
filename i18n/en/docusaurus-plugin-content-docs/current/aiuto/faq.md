@@ -16,7 +16,7 @@ No. It is not a certified alarm nor an emergency service: the burglar alarm is r
 
 ### 3. Why are both a Google account and a PIN needed?
 
-The verified Google account establishes who you are; the home PIN protects entry to that home. When you change home, the new home's PIN is needed.
+The verified Google account establishes who you are; the home PIN protects entry to that home. When you change home, the new home's PIN is needed. Exception where active: someone accepting a single-use code invitation (valid 7 days) first enters the code and then confirms with their own Google account, entering only the granted scope without the owner's PIN; the family/legacy PIN route remains for existing accesses and the multi-user feature is in gradual verification, not available everywhere.
 
 ### 4. Can the administrator see my home?
 

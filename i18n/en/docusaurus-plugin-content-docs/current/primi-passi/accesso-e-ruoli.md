@@ -9,9 +9,9 @@ sidebar_position: 2
 Entering a home requires two distinct elements: **who you are** and **the key to the home**.
 
 1. **Google account.** It establishes the person's identity. A forwarded invitation or a stated address are not enough.
-2. **Home PIN.** After Google sign-in, before seeing the home data, the PIN is requested. Family members and installers use the owner's home PIN, not a PIN invented by them.
+2. **Home PIN.** After Google sign-in, before seeing the home data, the PIN is requested. Family members and installers use the owner's home PIN, not a PIN invented by them. Exception where active: someone accepting a single-use code invitation confirms with their own Google account and enters only the granted scope, without the owner's PIN (Web and Android, where active); the family/legacy PIN route remains for existing accesses.
 
-In the Android app, Google sign-in takes place in the phone or tablet's external browser, then you return to the app for verification. On start-up the app covers the screen until the PIN is confirmed: no content is visible before unlocking. If the network is missing, a "Network not available" screen appears with a **Retry** button and the controls remain locked, to avoid empty commands.
+In the Android app, Google sign-in takes place in the phone or tablet's external browser, then you return to the app for verification. On start-up the app covers the screen until the PIN is confirmed: no content is visible before unlocking. If the network is missing, a "Network not available" screen appears with a **Retry** button and the controls remain locked, to avoid empty commands. In internal test versions, a guest with a code confirms with Google without the owner's PIN for the granted scope; the classic route still uses the PIN.
 
 ## Access controls
 
@@ -24,7 +24,7 @@ In the Android app, Google sign-in takes place in the phone or tablet's external
 | Use PIN | Alternative to biometric unlocking in the app | Biometrics are optional and only on the device; the PIN always remains available and is verified |
 | Retry | New attempt when the network or session do not respond | If the Google session has expired, sign in again first |
 | Privacy and terms tick boxes | Acknowledgement and acceptance, when requested | Mandatory to continue; marketing consent is separate, optional and revocable |
-| Open shared homes | Chooses a home you are invited to | Changing home requires the new home's PIN |
+| Open shared homes | Chooses a home you are invited to | Changing home requires the new home's PIN, except for the scope granted by an active code invitation |
 
 Practical rules:
 
@@ -53,7 +53,8 @@ The invitation is personal and limited:
 
 - it is addressed to the person's real Google account;
 - it contains a precise plan of devices and permissions;
-- it is activated only with the invited person's acceptance, and afterwards the home PIN is still needed;
+- where active, the single-use code invitation is valid for 7 days: the guest first enters the code, then confirms with their own Google account and enters only the granted scope, without the owner's PIN; the family/legacy PIN route remains for existing accesses;
+- the owner can resend the email with a replacement code (still 7 days' validity), tell the accepted and expired states apart, and revoke an invitation by deleting it together with its grants: the same email can then be invited again. Multi-user and delegation features remain in gradual verification and are not available everywhere;
 - changing the permissions creates a new revision: old grants, in particular installer grants, do not reactivate on their own;
 - disabling, removal or expiry close subsequent accesses. A command already accepted by the device before revocation could however complete.
 
@@ -63,4 +64,4 @@ Good practice for the owner: grant the minimum necessary, reading first and then
 
 - Public registration of new homes is closed: you enter an existing home by invitation or by the owner's configuration. Open registration is **not yet available** as a general function.
 - Transfer of ownership of a home is prepared but **not yet available**: identity, PIN and personal preferences are not transferred with the home in any case.
-- Knowing a home's link or identifier does not grant access: an authorised Google account, membership of the home and the PIN are needed.
+- Knowing a home's link or identifier does not grant access: an authorised Google account and membership of the home are needed, with the PIN or, where active, with the scope granted by a code invitation confirmed via Google.

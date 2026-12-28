@@ -54,11 +54,10 @@ The **owner** or the **installer** configures it; the user consults it within th
 | Control | Effect |
 | --- | --- |
 | **Enable map** switch | Shows or hides the map and opening button. |
-| **Share background with guests** switch | If off, guests see only the markers, without a floor plan. |
 | **Upload image** / **Restore diagram/grid** | Personal floor plan or neutral diagram. Replacing the background resets the markers, with confirmation. |
 | Zoom **− / +**, **Centre**, **Legend**, **✕** | Map navigation while consulting it. |
 
-Privacy: a real floor plan reveals the layout of the home; upload it only if needed and do not share it without reason.
+Privacy: a real floor plan reveals the layout of the home; upload it only if needed. The configured background is shown to authorised users together with the granted markers: to avoid showing it to guests, use the neutral diagram.
 
 ## Tablet battery and charging socket
 
@@ -95,4 +94,4 @@ If the tablet switches off, the camera bridge, scheduled automations and local a
 - **Empty weather:** set the location, press **Test**, then **Save**.
 - **Delayed or absent notifications:** check categories, push authorisation, telephone permissions and global interval; test with **Send test**.
 - **Tablet battery not updated:** check the tablet is on, the app is active and the socket is reachable; open the 24-hour history.
-- **Map without background for a guest:** this is the effect of the background sharing switch being off.
+- **A guest sees the map background:** this is intended for authorised users, together with the granted markers; to avoid showing the floor plan to guests, set the neutral diagram as the background.

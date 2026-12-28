@@ -32,7 +32,6 @@ En **Ajustes → Mapa 2D** decides si el mapa está activo, qué fondo usar y d�
 | Control | Efecto |
 | --- | --- |
 | Interruptor **Activar mapa** | Muestra u oculta el mapa y su botón de apertura. |
-| Interruptor **Compartir fondo con los invitados** | Si está activo, los invitados ven también la imagen de fondo. Si está apagado, ven solo los marcadores. El uso compartido con los usuarios delegados está en despliegue gradual. |
 | **Subir imagen** | Sube el plano como fondo (imagen, máximo 8 MB). Sustituir la imagen pone a cero las posiciones de los marcadores, con confirmación. |
 | **Restablecer esquema/cuadrícula** | Vuelve al esquema neutro predeterminado, sin plano real. |
 | **Colocar puertas sugeridas** | Propone posiciones iniciales para las puertas, que luego se corrigen a mano. |
@@ -75,7 +74,7 @@ Tras un impulso dado desde el mapa, si al dispositivo hay asociada una cámara, 
 ## Privacidad y consejos
 
 - Un plano real revela la disposición de la casa: súbelo solo si es necesario y valora el esquema neutro, sobre todo para instalaciones de demostración.
-- No compartas el fondo con los invitados sin un motivo: los marcadores bastan para usar los comandos concedidos.
+- El fondo configurado se muestra a los usuarios autorizados junto con los marcadores concedidos: si no quieres mostrar el plano a los invitados, usa el esquema neutro como fondo.
 - Los dispositivos de complementos desactivados o no concedidos a un usuario no aparecen en su mapa o no se pueden controlar desde allí.
 - Si sustituyes el fondo, prepárate para recolocar todos los marcadores: las posiciones antiguas se ponen a cero.
 
@@ -84,4 +83,4 @@ Tras un impulso dado desde el mapa, si al dispositivo hay asociada una cámara, 
 - **No consigo mover un marcador:** el editor está bloqueado; desbloquéalo con el candado.
 - **Un dispositivo no está en el menú:** primero debe estar asociado en el panel; comprueba [Complementos y asociaciones](./plugin-e-associazioni.md).
 - **El mapa no se abre:** comprueba que **Activar mapa** esté activo y que hayas guardado.
-- **Un invitado ve los marcadores pero no el fondo:** es el efecto deseado del interruptor **Compartir fondo con los invitados** apagado.
+- **Un invitado ve el fondo junto con los marcadores:** es el comportamiento previsto para los usuarios autorizados. Para no mostrar el plano a los invitados, establece el esquema neutro como fondo y guarda el mapa.

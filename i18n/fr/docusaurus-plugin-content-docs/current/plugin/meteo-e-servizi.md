@@ -54,11 +54,10 @@ Configure le **propriétaire** ou l'**installateur** ; l'utilisateur la consulte
 | Commande | Effet |
 | --- | --- |
 | Interrupteur **Activer la carte** | Affiche ou masque la carte et le bouton d'ouverture. |
-| Interrupteur **Partager l'arrière-plan avec les invités** | S'il est éteint, les invités ne voient que les repères, sans plan. |
 | **Charger une image** / **Rétablir le schéma/la grille** | Plan personnel ou schéma neutre. Remplacer l'arrière-plan réinitialise les repères, avec confirmation. |
 | Zoom **− / +**, **Centrer**, **Légende**, **✕** | Navigation de la carte en consultation. |
 
-Confidentialité : un plan réel révèle la disposition de la maison ; chargez-le uniquement si nécessaire et ne le partagez pas sans raison.
+Confidentialité : un plan réel révèle la disposition de la maison ; chargez-le uniquement si nécessaire. Le fond configuré est montré aux utilisateurs autorisés avec les repères accordés : pour ne pas le montrer aux invités, utilisez le schéma neutro.
 
 ## Batterie de la tablette et prise de recharge
 
@@ -95,4 +94,4 @@ Si la tablette s'éteint, le pont caméras, les automatisations programmées et 
 - **Météo vide :** définissez la localité, appuyez sur **Tester**, puis **Enregistrer**.
 - **Notifications en retard ou absentes :** vérifiez les catégories, l'autorisation push, les autorisations du téléphone et l'intervalle global ; essayez avec **Envoyer un test**.
 - **Batterie de la tablette non mise à jour :** vérifiez la tablette allumée, l'application active et la prise accessible ; ouvrez l'historique 24 heures.
-- **Carte sans arrière-plan pour un invité :** c'est l'effet de l'interrupteur de partage de l'arrière-plan éteint.
+- **Un invité voit le fond de la carte :** c'est prévu pour les utilisateurs autorisés, avec les repères accordés ; pour ne pas montrer le plan aux invités, définissez le schéma neutre comme fond.

@@ -39,5 +39,5 @@ Hintergrund und Positionen stellt der Eigentümer oder der Installateur ein: Sch
 
 Zwei praktische Warnungen:
 
-- **Datenschutz:** Ein realer Grundriss verrät die Aufteilung des Hauses. Lade ihn nur hoch, wenn es nötig ist, bevorzuge das neutrale Schema für Vorführungen und prüfe das Kontrollkästchen **Hintergrund mit Gästen teilen**: Ist es aus, sehen die Gäste die Markierungen ohne Hintergrundbild, wenn die Freigabe für das Haus verfügbar ist.
+- **Datenschutz:** Ein realer Grundriss verrät die Aufteilung des Hauses. Lade ihn nur hoch, wenn es nötig ist, und bevorzuge das neutrale Schema für Vorführungen: Der konfigurierte Hintergrund wird berechtigten Benutzern zusammen mit den freigegebenen Markierungen gezeigt; wenn du Gästen den Grundriss nicht zeigen willst, verwende also das neutrale Schema.
 - **Stimmigkeit:** Wird ein Gerät physisch verschoben oder einem anderen Bereich neu zugeordnet, aktualisiere auch die Markierung, sonst lügt die Karte.

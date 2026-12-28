@@ -26,11 +26,12 @@ In **Settings → Sub-users** the owner manages invitations and permissions.
 | --- | --- |
 | **New sub-user** | Opens the creation of a new invitation. |
 | **Refresh** | Re-reads the list of invitations and statuses. |
-| List of invitations/accesses | Shows who has been invited and the status of each access. |
+| List of invitations/accesses | Shows who has been invited and the status of each access; the accepted and expired states are easy to tell apart. The list shows no plugin or device counters. |
 | **Edit / Edit permissions** | Reopens the permissions editor for that person. |
-| **Send invitation** | Sends the invitation to the person. Alternatively, a family invitation with a 6-digit family PIN may be provided. |
+| **Send invitation** | Where active, sends an invitation with a single-use code valid for **7 days**. The existing family route, with a 6-digit family PIN, remains for accesses already in use. |
+| Resend email (pending invitations, where active) | Resends the email with a replacement code, still valid for 7 days; the previous code must no longer be used. |
 | **Dashboard preview** | Shows the dashboard as that sub-user would see it: useful for checking permissions before sending. |
-| **Revoke / Revoke access** | Removes access from that person. Commands already accepted by a device before revocation might no longer be withdrawable. |
+| **Revoke / Revoke access** | Deletes the invitation and the related grants: the same email can then be invited again. Commands already accepted by a device before revocation might no longer be withdrawable. |
 | Read-only code/invitation field | Code or link to copy and give to the person if the invitation email does not go out. |
 | Android app instructions section | Expandable instructions to help the sub-user install and use the app. |
 
@@ -43,7 +44,7 @@ In **Settings → Sub-users** the owner manages invitations and permissions.
 | Permission menu per device: **Deny** | The device is hidden from that person. This is the prudent default choice. |
 | Permission menu: **Read-only** | The person sees the status but cannot issue commands. |
 | Permission menu: **Pulse** | The person can send the pulse, only where applicable, for example on a gate. Grant it only to those who really need it. |
-| **Save / Save permissions** | Applies the chosen permissions. |
+| **Save** (permission editor) | Applies the permissions chosen in the editor. |
 
 Advice: start from **Deny** for everything, add **Read-only** where information is needed and **Pulse** only for essential devices. Check the result with **Dashboard preview** and periodically re-check who still has access.
 
@@ -51,8 +52,8 @@ Advice: start from **Deny** for everything, add **Read-only** where information 
 
 | Control | Effect |
 | --- | --- |
-| **Invitation code** field (maximum 64 characters) and **Accept** | Accepts the invitation received, after account verification. |
-| Choice of the shared home | Selects which invited home to enter; then enters that home's PIN. |
+| **Invitation code** field (maximum 64 characters) and **Accept** | Where active, the guest first enters the single-use code received, then confirms with their own Google account: they enter only the granted scope, without the owner's PIN (Web and Android, where active). |
+| Choice of the shared home | Selects which invited home to enter. For existing accesses on the family/legacy route, that home's PIN is needed; for active code invitations, the Google confirmation described above applies. |
 | Assigned devices | Only those granted, read-only or with pulse command according to the permissions. |
 | **Read status** | For read-only devices, re-reads the updated status. |
 | Personal settings: theme | Dark, Light or Automatic, only for themselves. |

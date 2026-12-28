@@ -65,6 +65,7 @@ OpenAI and OpenRouter are external AI services. They are used with a **personal 
 | --- | --- |
 | Confidential access details field (OpenAI) | Connects your OpenAI account. If left empty, it keeps the value already saved, which is never shown again. |
 | **Base model** and **Advanced model** menus (OpenAI) | Choice of models from those read from your account. The list does not guarantee that every model analyses photos: the actual check verifies this. |
+| **Preferred model: Base/Advanced** menu (OpenAI, default **Base**) | Decides which of the two OpenAI models above Automations and Dahua cameras use when **AI strategy** selects OpenAI as the engine. Chat uses its own models and does not follow this choice. |
 | **Save** (OpenAI) | Saves the access details and models. |
 | **Verify key** (OpenAI) | Checks that the details entered work. |
 | **Update models** | Re-reads the list of models available for your account. |
@@ -76,6 +77,8 @@ OpenAI and OpenRouter are external AI services. They are used with a **personal 
 | **Function calls** (owner only): free model menu, **Save model**, **Update candidates**, **Test** | Configures the model that prepares the actions proposed in the chat. The **Test** is for demonstration and does not perform real actions. |
 
 Statistics and decision thresholds, where visible, are tools for the owner and support: do not change them without reason.
+
+The free-model status distinguishes recent real outcomes from daily or manual tests: Home Control no longer suspends a model locally for a period of time. Provider limits and quotas and any configured fallback still apply.
 
 ### AI strategy
 

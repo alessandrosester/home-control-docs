@@ -27,6 +27,8 @@ Nell'app Android, in casa si usa subito la rete locale; fuori casa può subentra
 
 Ogni movimento rilevato diventa un evento con anteprima, telecamera, orario, soggetto riconosciuto — persona, veicolo, bicicletta, animale — ed esito della notifica. Toccare la notifica sul telefono apre il dettaglio dell'evento, dopo lo sblocco.
 
+I filtri dello storico sono compatti, per lasciare più spazio agli eventi. Su telefono e tablet, le finestre di riconoscimento e filtro e quella di classificazione con i modelli gratuiti mantengono visibili la **✕** di chiusura e l'azione principale (per esempio **«Analizza ora»**), mentre il contenuto centrale scorre.
+
 | Controllo | A cosa serve | Note |
 |---|---|---|
 | Filtri Tutto / Persone / Veicoli / Biciclette / Animali | Mostra solo una categoria | Compaiono solo le categorie attive per la casa |
@@ -38,6 +40,8 @@ Ogni movimento rilevato diventa un evento con anteprima, telecamera, orario, sog
 | Conservazione storico | Modalità e giorni di conservazione, da 1 a 30 | Ridurre i giorni elimina gli eventi più vecchi e chiede conferma |
 
 La classificazione automatica può sbagliare: verifica foto ed esito prima di agire, e non usare gli eventi come unico allarme di sicurezza.
+
+Dove mostrati, il proprietario può regolare le soglie del rilevatore locale separatamente per **giorno** e **notte** (predefinite **70%** ciascuna): sono indipendenti dalle soglie dei motori cloud. Alzare una soglia riduce i rilevamenti incerti ma può perdere soggetti reali; abbassarla fa il contrario. Nessuna soglia garantisce una precisione determinata.
 
 ## Insegnare al sistema: Includi ed Escludi
 

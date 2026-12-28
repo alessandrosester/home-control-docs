@@ -30,6 +30,7 @@ Les onglets sont au nombre de six : **Général, Base de données, Projets, Util
 |---|---|
 | Champ **Adresse du site** | Affiche l'adresse définitive de l'installation ; elle peut être en lecture seule |
 | Bouton **Aperçu** | Affiche en aperçu l'adresse principale, l'adresse Admin et l'origine à autoriser pour l'accès Google, sans rien changer |
+| ID d'installation portable | Un ID unique à fournir au propriétaire pour la connexion Android de sa maison : il contient les données publiques d'acheminement et de vérification nécessaires. Traitez-le tout de même comme une donnée à remettre uniquement au propriétaire, à ne pas publier ni transférer à d'autres. |
 
 Changer d'adresse ne se fait pas en modifiant ce champ : cela exige la procédure de migration avec l'opérateur.
 

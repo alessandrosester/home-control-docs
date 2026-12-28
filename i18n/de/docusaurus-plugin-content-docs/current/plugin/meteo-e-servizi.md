@@ -54,11 +54,10 @@ Konfiguriert vom **Eigentümer** oder **Installateur**; der Benutzer sieht sie i
 | Bedienelement | Wirkung |
 | --- | --- |
 | Schalter **Karte aktivieren** | Zeigt oder verbirgt Karte und Schaltfläche zum Öffnen. |
-| Schalter **Hintergrund mit Gästen teilen** | Wenn ausgeschaltet, sehen Gäste nur die Markierungen, ohne Grundriss. |
 | **Bild hochladen** / **Schema/Raster wiederherstellen** | Persönlicher Grundriss oder neutrales Schema. Das Ersetzen des Hintergrunds setzt die Markierungen zurück, mit Bestätigung. |
 | Zoom **− / +**, **Zentrieren**, **Legende**, **✕** | Navigation auf der Karte beim Ansehen. |
 
-Datenschutz: Ein echter Grundriss verrät die Aufteilung des Zuhauses; laden Sie ihn nur hoch, wenn nötig, und teilen Sie ihn nicht ohne Grund.
+Datenschutz: Ein echter Grundriss verrät die Aufteilung des Zuhauses; laden Sie ihn nur hoch, wenn nötig. Der konfigurierte Hintergrund wird berechtigten Benutzern zusammen mit den freigegebenen Markierungen gezeigt: Um ihn Gästen nicht zu zeigen, verwenden Sie das neutrale Schema.
 
 ## Akku des Tablets und Ladesteckdose
 
@@ -95,4 +94,4 @@ Wenn sich das Tablet ausschaltet, stoppen auch die Kamera-Brücke, geplante Auto
 - **Leeres Wetter:** Stellen Sie den Ort ein, drücken Sie **Testen**, dann **Speichern**.
 - **Benachrichtigungen verspätet oder fehlend:** Prüfen Sie Kategorien, Push-Autorisierung, Berechtigungen des Telefons und globales Intervall; testen Sie mit **Test senden**.
 - **Akku des Tablets nicht aktualisiert:** Prüfen Sie, ob das Tablet eingeschaltet, die App aktiv und die Steckdose erreichbar ist; öffnen Sie den 24-Stunden-Verlauf.
-- **Karte ohne Hintergrund für einen Gast:** Das ist die Wirkung des ausgeschalteten Schalters zur Freigabe des Hintergrunds.
+- **Ein Gast sieht den Kartenhintergrund:** Das ist für berechtigte Benutzer vorgesehen, zusammen mit den freigegebenen Markierungen; um Gästen den Grundriss nicht zu zeigen, stelle das neutrale Schema als Hintergrund ein.

@@ -45,6 +45,8 @@ Dal pulsante **«Configura telecamere»** si apre l'elenco **«Notifiche movimen
 | ☑ **Animali** | Spento | Avvisa per gli animali. |
 | Pulsante **«Area rossa di esclusione»** | — | Apre l'editor della zona da ignorare (sotto). Richiede motore AI locale scelto e modello attivo sul tablet; altrimenti compare un avviso esplicativo. |
 | **Blocco nuovi movimenti sul canale (secondi)** | 60 (0–3600) | Intervallo minimo tra un avviso e il successivo sullo stesso canale, per non ricevere raffiche di notifiche. |
+
+Nelle versioni di prova interne, le soglie del rilevatore locale per giorno e notte sono configurabili separatamente (predefinite **70%** ciascuna) e restano indipendenti dalle soglie cloud. L'inizio e la fine reali del movimento sono distinti dall'intervallo tra notifiche: l'attesa tra un avviso e il successivo non cancella l'evento, che resta nello storico.
 | ☑ **Sempre** (orari notifiche) | Acceso | Avvisi a ogni ora. Disattivandolo compaiono gli orari di fascia. |
 | **Dalle / Alle** (selettori ora) | 22:00–07:00 | Fascia oraria in cui gli avvisi sono consentiti; i due orari devono essere diversi. |
 | ☑ **Invia fuori fascia se l'antifurto è inserito** | Spento | Eccezione: con antifurto inserito gli avvisi partono anche fuori fascia. |

@@ -84,8 +84,6 @@ Es gibt keinen Support, der in dein Haus eintreten, die Kameras sehen oder deine
 
 | Bedienelement | Wirkung |
 | --- | --- |
-| **In der Dokumentation suchen** | Sucht ein Wort oder ein Thema in den Anleitungen. |
-| Aufklappbare Bereiche | Öffnen die Themen mit den Links zu den Hilfeseiten. |
-| **Den Assistenten fragen** | Übergibt die Frage an den AI-Assistenten. |
+| Link zur offiziellen Dokumentation | Öffnet die offizielle externe Home-Control-Dokumentation (dieses Wiki) mit Anleitungen für Benutzer und Installateure in fünf Sprachen. |
 
 Die Anleitungen zur Verbindung der einzelnen Hersteller befinden sich auch in ihren Bereichen in **Einstellungen → Dienste**, mit nummerierten Schritten.
