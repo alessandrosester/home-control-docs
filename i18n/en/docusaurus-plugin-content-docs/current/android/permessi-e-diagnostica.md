@@ -10,6 +10,11 @@ sidebar_position: 9
 
 The app asks for few permissions, only when a function requires them. No location, contacts, SMS or permanent gallery permission is requested: photos, videos, models and reports pass through the Android file pickers, one at a time, chosen by you.
 
+
+:::important On installation
+For reliable notifications, as soon as you install the app enable the **notification permission**, set battery use to **Unrestricted** (remove battery optimisation/restrictions for Home Control) and allow **background use**: Android Settings › Apps › Home Control › Notifications / Battery. Without these permissions Android may delay or suspend alerts.
+:::
+
 | Permission | When it is requested | Why it is needed / if you deny it |
 |---|---|---|
 | **Internet** | Always (system) | Dashboard, notifications, remote cameras, model downloads. Without a network the app shows the "Network not available" screen. |

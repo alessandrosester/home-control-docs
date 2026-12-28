@@ -10,6 +10,11 @@ sidebar_position: 9
 
 L'app chiede pochi permessi, solo quando una funzione li richiede. Nessun permesso di posizione, contatti, SMS o galleria permanente risulta richiesto: foto, video, modelli e rapporti passano dai selettori file Android, uno alla volta, scelti da te.
 
+
+:::important All'installazione
+Per ricevere le notifiche in modo affidabile, appena installi l'app attiva il **permesso notifiche**, imposta la batteria su **Senza restrizioni** (togli ottimizzazione/limitazione batteria per Home Control) e consenti l'**uso in background**: Impostazioni Android › App › Home Control › Notifiche / Batteria. Senza queste autorizzazioni Android può ritardare o sospendere gli avvisi.
+:::
+
 | Permesso | Quando viene chiesto | Perché serve / se lo neghi |
 |---|---|---|
 | **Internet** | Sempre (di sistema) | Dashboard, notifiche, telecamere da remoto, download modelli. Senza rete l'app mostra la schermata "Rete non disponibile". |

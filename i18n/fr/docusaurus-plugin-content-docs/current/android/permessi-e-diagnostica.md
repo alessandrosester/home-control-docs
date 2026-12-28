@@ -10,6 +10,11 @@ sidebar_position: 9
 
 L'application demande peu d'autorisations, uniquement lorsqu'une fonction les nécessite. Aucune autorisation de position, de contacts, de SMS ou de galerie permanente n'apparaît comme demandée : les photos, vidéos, modèles et rapports passent par les sélecteurs de fichiers Android, un à la fois, choisis par vous.
 
+
+:::important À l'installation
+Pour recevoir les notifications de façon fiable, dès l'installation activez l'**autorisation notifications**, réglez la batterie sur **Sans restriction** (retirez l'optimisation/limitation de batterie pour Home Control) et autorisez l'**utilisation en arrière-plan** : Paramètres Android › Applications › Home Control › Notifications / Batterie. Sans ces autorisations, Android peut retarder ou suspendre les alertes.
+:::
+
 | Autorisation | Quand elle est demandée | Pourquoi elle sert / si vous la refusez |
 |---|---|---|
 | **Internet** | Toujours (système) | Tableau de bord, notifications, caméras à distance, téléchargement de modèles. Sans réseau, l'application affiche l'écran « Réseau non disponible ». |

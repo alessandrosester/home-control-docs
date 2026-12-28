@@ -10,6 +10,11 @@ sidebar_position: 9
 
 La app pide pocos permisos, solo cuando una función los requiere. No se requiere ningún permiso de ubicación, contactos, SMS o galería permanente: las fotos, los vídeos, los modelos y los informes pasan por los selectores de archivos de Android, de uno en uno, elegidos por ti.
 
+
+:::important Al instalar
+Para recibir las notificaciones de forma fiable, en cuanto instales la app activa el **permiso de notificaciones**, ajusta la batería a **Sin restricciones** (quita la optimización/limitación de batería para Home Control) y permite el **uso en segundo plano**: Ajustes de Android › Aplicaciones › Home Control › Notificaciones / Batería. Sin estos permisos, Android puede retrasar o suspender los avisos.
+:::
+
 | Permiso | Cuándo se pide | Por qué es necesario / si lo deniegas |
 |---|---|---|
 | **Internet** | Siempre (del sistema) | Panel principal, notificaciones, cámaras a distancia, descarga de modelos. Sin red, la app muestra la pantalla «Red no disponible». |

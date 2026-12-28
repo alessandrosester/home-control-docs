@@ -10,6 +10,11 @@ sidebar_position: 9
 
 Die App fragt nur wenige Berechtigungen an, nur wenn eine Funktion sie erfordert. Keine Berechtigung für Standort, Kontakte, SMS oder dauerhafte Galerie wird angefragt: Fotos, Videos, Modelle und Berichte laufen über die Android-Dateiauswahlen, eine nach der anderen, von dir ausgewählt.
 
+
+:::important Bei der Installation
+Für zuverlässige Benachrichtigungen aktiviere gleich nach der Installation die **Benachrichtigungsberechtigung**, stelle den Akku auf **Uneingeschränkt** (Akkuoptimierung/-beschränkung für Home Control entfernen) und erlaube die **Nutzung im Hintergrund**: Android-Einstellungen › Apps › Home Control › Benachrichtigungen / Akku. Ohne diese Berechtigungen kann Android Hinweise verzögern oder aussetzen.
+:::
+
 | Berechtigung | Wann sie angefragt wird | Warum sie nötig ist / wenn du sie ablehnst |
 |---|---|---|
 | **Internet** | Immer (System) | Dashboard, Benachrichtigungen, Kameras aus der Ferne, Modell-Downloads. Ohne Netzwerk zeigt die App den Bildschirm „Netzwerk nicht verfügbar“. |
