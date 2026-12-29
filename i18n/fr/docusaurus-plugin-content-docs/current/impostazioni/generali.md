@@ -68,7 +68,7 @@ Ici, vous contrôlez quels appareils peuvent rester autorisés pour votre compte
 
 ### Notifications
 
-Les notifications sont personnelles : chaque utilisateur choisit ses propres catégories et autorise son propre téléphone.
+Les préférences concernent le compte et l’appareil utilisés. Vérifiez séparément le téléphone et la tablette. Sans plugin autorisé, vous ne recevez aucune alerte opérationnelle. Les catégories dépendent des plugins autorisés.
 
 | Contrôle | Effet |
 | --- | --- |
@@ -83,9 +83,7 @@ Les notifications sont personnelles : chaque utilisateur choisit ses propres cat
 | **Réessayer** | Recharge les préférences si le chargement a échoué. |
 | **Activer les notifications** | Autorise les notifications push sur cet appareil. Le téléphone peut demander une confirmation supplémentaire. |
 | **Désactiver** | Cesse d'envoyer des notifications push à cet appareil. L'historique reste consultable. |
-| **Envoyer un test** | Envoie une notification de test pour vérifier qu'elle arrive. |
-| **Test** sur un appareil enregistré | Envoie le test uniquement à cet appareil. |
-| **Révoquer** sur un appareil enregistré | Cet appareil ne recevra plus de notifications push. |
+| Propriétaire ·  **Envoyer un test** | Envoie une notification de test pour vérifier qu'elle arrive. |
 
 La livraison n'est pas garantie en temps réel : le réseau, l'économie d'énergie et les autorisations du téléphone peuvent la retarder. Les notifications ne remplacent pas une alarme.
 

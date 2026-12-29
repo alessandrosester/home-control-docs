@@ -7,12 +7,12 @@ sidebar_position: 8
 # Android Auto
 
 :::info
-Android Auto è disponibile solo **se attivo per la tua casa/dispositivo** e per i dispositivi che hai autorizzato. Se non vedi la sezione in app o in auto, la funzione non è attiva per te: chiedi all'amministratore della casa.
+Home Control Web 1.7.38 · Android 1.3.16 Per un subutente Android Auto segue automaticamente i plugin autorizzati. Non serve un secondo interruttore. Se il proprietario revoca un plugin, i relativi comandi non sono più disponibili.
 :::
 
 Con Android Auto puoi dare un impulso a cancelli e basculanti autorizzati dallo schermo dell'auto, senza prendere in mano il telefono. L'autorizzazione si concede dal telefono, è limitata ai dispositivi scelti, ha una scadenza e si può revocare in qualsiasi momento.
 
-## Autorizzare dal telefono
+## Proprietario
 
 La sezione **Android Auto · IoT** si trova in [Impostazioni](./impostazioni.md) › Generali (compare con il plugin prese attivo per la casa). Lo stato è scritto in chiaro: autorizzazione salvata con la durata concessa, non autorizzato, oppure autorizzazione precedente in attesa di verifica con l'account corrente.
 
@@ -31,7 +31,6 @@ Regole importanti:
 - Fai autorizzazione e revoca **a veicolo fermo**, mai in marcia.
 - Autorizza solo i dispositivi necessari.
 
-Se la tua casa è **condivisa/delegata** e la funzione è attiva per te, l'autorizzazione aperta dal lato Web funziona in modo simile ma con durata fissa di **90 giorni** e PIN di 4 o 6 cifre, con conferma esplicita.
 
 ## In auto
 

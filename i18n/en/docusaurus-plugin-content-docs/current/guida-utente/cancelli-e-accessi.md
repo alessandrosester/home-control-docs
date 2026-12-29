@@ -19,7 +19,6 @@ A pulse moves a real access point. Before operating it remotely, make sure that 
 | Round button with name and icon | Sends a pulse to that gate or up-and-over door | It is disabled during sending and if the status is not reliable; a second pulse is not queued |
 | ✕ Close on the preview | Closes the enlarged camera after the pulse | The preview has a countdown and closes by itself |
 | Small box (sensor, if present) | Shows Open/Closed/Unknown contact, brightness, battery and tilt | Read-only, maximum one sensor in the Gates area; warns if the reading is old |
-| Read status | Re-reads the status for read-only devices | For guests without permission to operate |
 
 If a camera is associated with the device, after a confirmed pulse that camera is enlarged in the Cameras panel for the time chosen by the owner — from 5 to 60 seconds — so you can see the access point move. It is a visual aid, not proof of closure.
 
@@ -37,9 +36,9 @@ For a scheduled check at set times, there is visual checking via cameras, descri
 
 ## Permissions and use by others
 
-- The owner decides, for each guest and each access point, between deny, read-only and pulse. Grant pulse only to those who really need it.
+- Enable only the plugins needed. For example, with Gates on and Garage doors off, the person can operate the gates but cannot open the garage. A plugin disabled for the home stays unavailable. Review permissions after migration and when adding devices to a plugin.
 - The installer operates access points only if expressly granted permission to do so.
-- Use from the car is being verified and **not yet available** as a general function: do not rely on it to enter the home.
+- For sub-users, Android Auto follows plugin permissions automatically. No separate switch is required. When the owner revokes a plugin its commands become unavailable.
 
 ## If the command does not start
 

@@ -7,12 +7,12 @@ sidebar_position: 8
 # Android Auto
 
 :::info
-Android Auto ist nur verfügbar, **wenn es für dein Haus/Gerät aktiv ist** und für die Geräte, die du autorisiert hast. Wenn du den Bereich in der App oder im Auto nicht siehst, ist die Funktion für dich nicht aktiv: Frage den Administrator des Hauses.
+Home Control Web 1.7.38 · Android 1.3.16 Für Unterbenutzer übernimmt Android Auto automatisch die Plugin-Rechte. Es gibt keinen zusätzlichen Schalter. Entzieht der Eigentümer eine Freigabe, entfallen die zugehörigen Befehle.
 :::
 
 Mit Android Auto kannst du autorisierten Toren und Schwingtoren über den Bildschirm des Autos einen Impuls geben, ohne das Telefon in die Hand zu nehmen. Die Autorisierung wird vom Telefon erteilt, ist auf die gewählten Geräte beschränkt, hat ein Ablaufdatum und kann jederzeit widerrufen werden.
 
-## Vom Telefon autorisieren
+## Eigentümer
 
 Der Bereich **Android Auto · IoT** befindet sich in [Einstellungen](./impostazioni.md) › Allgemein (er erscheint, wenn das Steckdosen-Plugin für das Haus aktiv ist). Der Status ist im Klartext angegeben: gespeicherte Autorisierung mit der gewährten Laufzeit, nicht autorisiert oder vorherige Autorisierung, die auf Prüfung mit dem aktuellen Konto wartet.
 
@@ -31,7 +31,6 @@ Wichtige Regeln:
 - Führe Autorisierung und Widerruf **bei stehendem Fahrzeug** aus, niemals während der Fahrt.
 - Autorisiere nur die notwendigen Geräte.
 
-Wenn dein Haus **geteilt/delegiert** ist und die Funktion für dich aktiv ist, funktioniert die von der Web-Seite geöffnete Autorisierung ähnlich, aber mit fester Laufzeit von **90 Tagen** und PIN mit 4 oder 6 Ziffern, mit ausdrücklicher Bestätigung.
 
 ## Im Auto
 

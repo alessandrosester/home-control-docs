@@ -16,15 +16,15 @@ Nein. Es ist keine zertifizierte Alarmanlage und kein Notdienst: Die Einbruchmel
 
 ### 3. Warum sind sowohl Google-Konto als auch PIN erforderlich?
 
-Das verifizierte Google-Konto stellt fest, wer du bist; die Haus-PIN schützt den Eingang in dieses Haus. Beim Wechsel des Hauses ist die PIN des neuen Hauses erforderlich. Ausnahme, wo aktiv: Wer eine Einladung mit Einmalcode (7 Tage gültig) annimmt, gibt zuerst den Code ein und bestätigt dann mit dem eigenen Google-Konto und betritt nur den freigegebenen Bereich ohne die PIN des Eigentümers; der Familien-/Legacy-Weg mit PIN bleibt für bestehende Zugriffe und die Mehrbenutzerfunktion ist in schrittweiser Prüfung, nicht überall verfügbar.
+Melden Sie sich mit dem Google-Konto der zugelassenen Gmail-Adresse an und geben Sie die Haus-PIN ein. Fragen Sie den Eigentümer vertraulich danach. Wählen Sie bei mehreren Häusern vor der PIN-Eingabe das richtige Haus aus.
 
 ### 4. Kann der Administrator mein Haus sehen?
 
 Nein. Der Administrator der Installation verwaltet Projekte, Registrierung, Dokumente und Aktualisierungen mit minimalen administrativen Daten: Er betritt die Häuser nicht, sieht sich keine Kameras an und steuert keine Geräte ohne eine Rolle in diesem Haus.
 
-### 5. Was kann ein eingeladenes Familienmitglied tun?
+### 5. Unterbenutzer
 
-Nur das, was ihm gewährt wurde: zugewiesene Geräte sehen und, wenn vorgesehen, genaue Befehle senden. Es ändert keine technischen Einstellungen, lädt keine anderen ein und verliert den Zugriff bei Ablauf, Deaktivierung oder Entfernung.
+Das Dashboard zeigt freigegebene Plugins mit verfügbaren Geräten oder Funktionen. Prüfen Sie bei leerem Dashboard Ihr Konto und bitten Sie den Eigentümer, die Plugins zu prüfen. Sprache, Design und Benachrichtigungen können Sie selbst anpassen. Der Eigentümer verwaltet die Hauskonfiguration.
 
 ### 6. Was kann der Installateur tun?
 

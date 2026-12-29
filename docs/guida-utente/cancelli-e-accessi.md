@@ -19,7 +19,6 @@ Un impulso muove un accesso reale. Prima di comandare da lontano, assicurati che
 | Pulsante rotondo con nome e icona | Invia un impulso a quel cancello o basculante | Si disabilita durante l'invio e se lo stato non è affidabile; un secondo impulso non viene accodato |
 | ✕ Chiudi sull'anteprima | Chiude la telecamera ingrandita dopo l'impulso | L'anteprima ha un conto alla rovescia e si chiude da sola |
 | Box piccolo (sensore, se presente) | Mostra contatto Aperto/Chiuso/Non noto, luminosità, batteria e inclinazione | Sola lettura, massimo un sensore nell'area Cancelli; segnala se la lettura è vecchia |
-| Leggi stato | Rilegge lo stato per i dispositivi in sola lettura | Per gli invitati senza permesso di comando |
 
 Se al dispositivo è associata una telecamera, dopo un impulso confermato quella telecamera viene ingrandita nel riquadro Telecamere per il tempo scelto dal proprietario — da 5 a 60 secondi — così puoi vedere l'accesso muoversi. È un aiuto visivo, non una prova di chiusura.
 
@@ -37,9 +36,9 @@ Per un controllo programmato a orari prestabiliti esiste la verifica visiva tram
 
 ## Permessi e uso da parte di altri
 
-- Il proprietario decide, per ogni invitato e ogni accesso, tra nega, sola lettura e impulso. Concedi l'impulso solo a chi ne ha davvero bisogno.
+- Abilita solo i plugin necessari. Per esempio, con Cancelli attivo e Basculanti spento, la persona può usare i cancelli ma non aprire il garage. Un plugin disattivato nella casa resta indisponibile. Controlla i permessi dopo la migrazione e quando aggiungi dispositivi a un plugin.
 - L'installatore comanda gli accessi solo se gli è stato espressamente concesso.
-- L'uso dall'auto è in verifica e **non ancora disponibile** come funzione generale: non farci affidamento per entrare in casa.
+- Per un subutente Android Auto segue automaticamente i plugin autorizzati. Non serve un secondo interruttore. Se il proprietario revoca un plugin, i relativi comandi non sono più disponibili.
 
 ## Se il comando non parte
 

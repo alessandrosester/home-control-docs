@@ -20,7 +20,7 @@ Avant les onglets peut apparaître un écran juridique obligatoire, lorsque vous
 | Case marketing | Facultative et séparée : elle ne conditionne pas l'utilisation essentielle |
 | Bouton **Continuer** | Enregistre les choix et, s'ils sont complets, ouvre le panneau |
 
-Les onglets sont au nombre de six : **Général, Base de données, Projets, Utilisateurs, Documents juridiques, Mises à jour**. Certaines rubriques n'apparaissent que lorsque la fonction correspondante est active dans l'installation : l'inscription publique, les délégations généralisées et d'autres fonctions fermées ou en cours de vérification ne doivent pas être promises comme disponibles.
+La **Liste noire** indique les connexions Google refusées. Pour débloquer un compte, consultez [Accès et rôles](../primi-passi/accesso-e-ruoli.md).
 
 ## Onglet Général
 
@@ -78,24 +78,19 @@ Testez toujours avant de mettre à jour, gardez à portée de main les paramètr
 
 ### Préparation et inscription
 
-L'inscription de nouveaux projets est **fermée par défaut** et, dans de nombreuses installations, elle reste fermée ou contrôlée tant que la distribution n'est pas annoncée. Ne la présentez pas comme disponible si l'interrupteur n'est pas actif.
+L’inscription publique est fermée. Le propriétaire ajoute les membres du foyer dans les paramètres.
 
 | Contrôle | Effet |
 |---|---|
 | Bouton **Préparer la structure des projets** | Visible uniquement lorsqu'il est nécessaire sur une installation existante : il prépare de manière additive la structure pour plusieurs projets, en préservant les données ; il n'ouvre pas l'inscription et ne transfère pas la propriété |
 | Boutons **Annuler** / **Appliquer** dans la confirmation | Annulent ou appliquent la préparation |
-| Texte d'état de l'inscription | Dit si l'inscription est ouverte ou fermée |
-| Interrupteur **Autoriser l'inscription publique** | Ouvre ou ferme les nouveaux projets sur cette installation ; il reste désactivé tant que les documents juridiques requis ne sont pas publiés. En l'éteignant, les projets existants ne sont pas supprimés |
 
-Chaque nouvel inscrit, lorsque l'inscription est active, reçoit une maison vide et séparée, sans appareils ni contenus copiés d'autres, et ne devient pas administrateur.
-
-### Mode et adresses autorisées
+### Adresses autorisées
 
 Cette partie n'apparaît que lorsque la politique des adresses autorisées est présente.
 
 | Contrôle | Effet |
 |---|---|
-| Menu **Mode** | Choisit entre **Inscription ouverte** et **Adresses autorisées uniquement** |
 | Champ **E-mail** | Adresse Google à autoriser ; obligatoire |
 | Champ **Échéance** | Date au-delà de laquelle l'autorisation n'est plus valable ; obligatoire |
 | Champ **Fuseau horaire** | Fuseau avec lequel interpréter l'échéance ; obligatoire |
@@ -154,7 +149,7 @@ Il gère les documents **locaux** de l'installation. Les documents officiels de 
 | Bouton **Enregistrer le brouillon** | Enregistre sans publier |
 | Bouton **Publier** | Rend courante la nouvelle version ; les versions précédentes et les acceptations historiques restent immuables |
 
-Une confidentialité et des conditions complètes et publiées sont nécessaires avant d'ouvrir l'inscription ; le marketing reste facultatif pour l'utilisateur. Une modification substantielle peut exiger une nouvelle prise de connaissance ou acceptation. Si les modèles ne décrivent pas correctement l'installation, arrêtez-vous et faites-les relire par un professionnel.
+Le consentement marketing reste facultatif.
 
 ### Preuves d'acceptation
 

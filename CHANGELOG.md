@@ -5,6 +5,12 @@ software version increase.
 
 ## Unreleased
 
+- Documented denied Google sign-ins and operator unblocking in all five locales. Removed obsolete code-based access guidance from the sign-in page.
+
+- Integrated the Android installation guidance for notifications and background activity in all five languages. Long permission names now wrap in tables on phones.
+
+- Prepared the five-language update for Gmail membership, house PIN access, plugin switches, Android setup, biometrics, notifications, Android Auto and troubleshooting. Publication is pending product acceptance.
+
 - Weekly synchronization 2026-12-28 (Web up to 1.7.35, Android up to 1.3.14
   internal testing): preferred OpenAI model choice, free-model status
   wording, single-use code invitations with resend/revocation and Google

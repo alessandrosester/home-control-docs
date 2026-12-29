@@ -16,15 +16,15 @@ Non. Ce n'est ni une alarme certifiée ni un service d'urgence : le système ant
 
 ### 3. Pourquoi faut-il à la fois un compte Google et un PIN ?
 
-Le compte Google vérifié établit qui vous êtes ; le PIN de la maison protège l'entrée dans cette maison. En changeant de maison, le PIN de la nouvelle maison est nécessaire. Exception là où c'est actif : la personne qui accepte une invitation par code à usage unique (valable 7 jours) saisit d'abord le code puis confirme avec son propre compte Google, en n'entrant que dans le périmètre accordé sans le PIN du propriétaire ; le parcours famille/legacy avec PIN reste pour les accès existants et la fonction multi-utilisateur est en vérification progressive, pas disponible partout.
+Connectez-vous avec le compte Google correspondant à l’adresse Gmail autorisée et saisissez le PIN du logement. Demandez-le en privé au propriétaire. Si vous avez accès à plusieurs logements, sélectionnez le bon avant de saisir le PIN.
 
 ### 4. L'administrateur peut-il voir ma maison ?
 
 Non. L'administrateur de l'installation gère les projets, l'inscription, les documents et les mises à jour avec des données administratives minimales : il n'entre pas dans les maisons, ne regarde pas les caméras et ne commande pas les appareils sans un rôle dans cette maison.
 
-### 5. Que peut faire un membre de la famille invité ?
+### 5. Sous-utilisateur
 
-Uniquement ce qui lui a été accordé : voir les appareils attribués et, si c'est prévu, envoyer des commandes précises. Il ne modifie pas les paramètres techniques, n'invite pas d'autres personnes et perd l'accès à l'expiration, à la désactivation ou au retrait.
+Le tableau de bord affiche les plugins autorisés avec des appareils ou fonctions disponibles. S’il est vide, vérifiez votre compte et demandez au propriétaire de vérifier les plugins. Vous pouvez ajuster votre langue, votre thème et vos notifications. Le propriétaire gère la configuration du logement.
 
 ### 6. Que peut faire l'installateur ?
 

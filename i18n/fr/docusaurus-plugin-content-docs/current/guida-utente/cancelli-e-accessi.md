@@ -19,7 +19,6 @@ Une impulsion déplace un accès réel. Avant de commander à distance, assurez-
 | Bouton rond avec nom et icône | Envoie une impulsion à ce portail ou à cette porte basculante | Il se désactive pendant l'envoi et si l'état n'est pas fiable ; une deuxième impulsion n'est pas mise en file d'attente |
 | ✕ Fermer sur l'aperçu | Ferme la caméra agrandie après l'impulsion | L'aperçu a un compte à rebours et se ferme tout seul |
 | Petit boîtier (capteur, s'il est présent) | Affiche le contact Ouvert/Fermé/Inconnu, la luminosité, la batterie et l'inclinaison | Lecture seule, un capteur maximum dans la zone Portails ; signale si la lecture est ancienne |
-| Lire l'état | Relit l'état pour les appareils en lecture seule | Pour les invités sans autorisation de commande |
 
 Si une caméra est associée à l'appareil, après une impulsion confirmée, cette caméra est agrandie dans le cadre Caméras pendant le temps choisi par le propriétaire — de 5 à 60 secondes — afin que vous puissiez voir l'accès se déplacer. C'est une aide visuelle, pas une preuve de fermeture.
 
@@ -37,9 +36,9 @@ Pour un contrôle programmé à des horaires prédéfinis, il existe la vérific
 
 ## Autorisations et utilisation par d'autres personnes
 
-- Le propriétaire décide, pour chaque invité et chaque accès, entre refuser, lecture seule et impulsion. N'accordez l'impulsion qu'à ceux qui en ont vraiment besoin.
+- Activez uniquement les plugins nécessaires. Par exemple, avec les portails activés et les portes de garage désactivées, la personne peut actionner les portails sans ouvrir le garage. Un plugin désactivé pour le logement reste indisponible. Vérifiez les droits après la migration et lors de l’ajout d’appareils à un plugin.
 - L'installateur ne commande les accès que si cela lui a été expressément accordé.
-- L'utilisation depuis la voiture est en cours de vérification et **pas encore disponible** comme fonction générale : ne comptez pas dessus pour entrer chez vous.
+- Pour les sous-utilisateurs, Android Auto suit automatiquement les droits des plugins. Aucun interrupteur supplémentaire n’est nécessaire. Si le propriétaire retire un plugin, ses commandes deviennent indisponibles.
 
 ## Si la commande ne part pas
 

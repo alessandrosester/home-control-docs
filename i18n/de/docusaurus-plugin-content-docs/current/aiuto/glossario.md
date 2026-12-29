@@ -11,8 +11,8 @@ sidebar_position: 3
 | **Installation** | Die gesamte Home Control-Umgebung, die von einem Administrator verwaltet wird: Projekte, Registrierung, lokale Dokumente und Aktualisierungen. Sie ist von den einzelnen Häusern getrennt |
 | **Haus / Projekt** | Eine einzelne Wohnung mit eigenen Geräten, eigener Karte, eigenen Integrationen, Bildern und Benachrichtigungen. Der Zugriff auf ein Haus gewährt keinen Zugriff auf andere |
 | **Projektkennung** | Stabile Nummer, die ein Haus erkennt. Sie ist kein Passwort und gewährt keinen Zugriff |
-| **Eigentümer** | Für ein Haus verantwortliche Person: Befehle, Konfiguration, Einladungen und Entfernungen im eigenen Haus |
-| **Familienmitglied / Gast** | Person mit begrenztem Zugriff auf vom Eigentümer gewährte Geräte und Aktionen; sie ist kein zweiter Eigentümer |
+| **Eigentümer** | Konfiguration und Benutzerverwaltung |
+| **Unterbenutzer** | Freigegebene Plugins und persönliche Einstellungen |
 | **Installateur** | Für ein einziges Haus autorisierter Techniker, mit reduzierter und maskierter Ansicht und wenigen erlaubten Parametern |
 | **Administrator** | Wer die gesamte Installation über das Admin-Bedienfeld verwaltet, ohne impliziten Zugriff auf die Häuser |
 | **Bereich** | Anpassbare Gruppe des Dashboards, zum Beispiel Tore, Schwingtore, Thermostat, Kameras, Einbruchmeldeanlage, Lichter, Andere Geräte, Uhr und Wetter. Home Control organisiert nach Bereichen, nicht nach Räumen |

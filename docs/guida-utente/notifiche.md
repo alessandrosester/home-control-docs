@@ -23,15 +23,14 @@ In **Generali → Notifiche** ogni persona sceglie le proprie categorie:
 | Aggiornamenti | Avvisi di aggiornamento, quando previsti | |
 | Riprova | Ricarica le preferenze dopo un errore | |
 
-Per gli invitati le categorie di movimento sono nelle impostazioni personali della casa condivisa.
+Le preferenze riguardano l’account e il dispositivo in uso. Verifica separatamente telefono e tablet. Senza plugin autorizzati non ricevi avvisi operativi. Le categorie disponibili dipendono dai plugin concessi.
 
 ## Notifiche su questo dispositivo
 
 | Controllo | A cosa serve | Note |
 |---|---|---|
 | Attiva notifiche | Autorizza questo telefono o tablet a ricevere avvisi | Android chiede il permesso: senza, nessun avviso visibile |
-| Invia prova | Invia una notifica di prova | L'esito riporta invii riusciti o dispositivi non più validi |
-| Prova / Revoca per dispositivo | Prova o rimuove un singolo dispositivo registrato | Revoca subito telefono perso, ceduto o non più usato |
+| Proprietario ·  Invia prova | Invia una notifica di prova | L'esito riporta invii riusciti o dispositivi non più validi |
 | Disattiva | Spegne le notifiche su questo dispositivo | Storico e schermata principale restano consultabili |
 
 Sul telefono, ogni tipo di avviso ha un **canale** separato nelle impostazioni Android dell'app — automazioni, movimento telecamere, batteria tablet — con suono e importanza regolabili uno per uno. Le notifiche di movimento possono includere una foto di anteprima: valuta se mostrarla a schermo bloccato. Toccando la notifica si apre il dettaglio dell'evento, dopo lo sblocco con PIN o biometria.
@@ -55,8 +54,8 @@ Le email riguardano soprattutto i controlli programmati: per ogni orario si sceg
 Controlla in quest'ordine:
 
 1. **Permesso Android:** nelle impostazioni del telefono, le notifiche dell'app sono consentite e il canale non è silenziato?
-2. **Categoria attiva:** in **Generali → Notifiche** la categoria è accesa per il tuo account?
-3. **Dispositivo registrato:** questo telefono compare tra i dispositivi e la **Prova** arriva?
+2. Le preferenze riguardano l’account e il dispositivo in uso. Verifica separatamente telefono e tablet. Senza plugin autorizzati non ricevi avvisi operativi. Le categorie disponibili dipendono dai plugin concessi.
+3. Controlla che le notifiche siano attive su questo dispositivo.
 4. **Fasce e intervalli:** l'evento era fuori fascia oraria o dentro l'intervallo minimo? Lo storico lo dichiara.
 5. **Rete e batteria:** telefono con Internet, app non bloccata dal risparmio energetico; tablet di casa acceso e sulla rete domestica per eventi e controlli programmati.
 6. **Sessione e ruolo:** accesso Google valido e permessi ancora attivi per quella casa.

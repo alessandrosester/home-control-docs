@@ -68,7 +68,7 @@ Aquí controlas qué dispositivos pueden seguir autorizados para tu cuenta. Es u
 
 ### Notificaciones
 
-Las notificaciones son personales: cada usuario elige sus categorías y autoriza su teléfono.
+Las preferencias corresponden a la cuenta y al dispositivo actuales. Comprueba el teléfono y la tableta por separado. Sin plugins autorizados no recibes avisos operativos. Las categorías dependen de los plugins autorizados.
 
 | Control | Efecto |
 | --- | --- |
@@ -83,9 +83,7 @@ Las notificaciones son personales: cada usuario elige sus categorías y autoriza
 | **Reintentar** | Recarga las preferencias si la carga ha fallado. |
 | **Activar notificaciones** | Autoriza las notificaciones push en este dispositivo. El teléfono puede pedir una confirmación adicional. |
 | **Desactivar** | Deja de enviar notificaciones push a este dispositivo. El historial sigue pudiendo consultarse. |
-| **Enviar prueba** | Envía una notificación de prueba para comprobar que llega. |
-| **Prueba** en un dispositivo registrado | Envía la prueba solo a ese dispositivo. |
-| **Revocar** en un dispositivo registrado | Ese dispositivo ya no recibirá notificaciones push. |
+| Propietario ·  **Enviar prueba** | Envía una notificación de prueba para comprobar que llega. |
 
 La entrega no está garantizada en tiempo real: la red, el ahorro de energía y los permisos del teléfono pueden retrasarla. Las notificaciones no sustituyen a una alarma.
 

@@ -16,7 +16,7 @@ No es una alarma certificada, un servicio de emergencia, un sistema contra incen
 |---|---|
 | Cuenta de Google verificada | Establece quién es la persona; una invitación reenviada o una dirección declarada no bastan |
 | PIN de la casa | Después del acceso con Google, antes de ver los datos de la casa; para familiares e instaladores vale el PIN de la casa del propietario |
-| Pertenencia y permisos | Invitaciones personales, para dispositivos y acciones precisos: denegado, solo lectura o impulso |
+| Pertenencia y permisos | Plugins autorizados y preferencias personales |
 | Confirmaciones para acciones sensibles | Concesiones, eliminaciones y operaciones delicadas pueden requerir PIN y una nueva verificación reciente de Google |
 | Sesión Admin separada | La administración de la instalación es distinta del área de la casa y no concede acceso a las casas |
 | Conexión de la app verificada | La app de Android compara la huella de conexión proporcionada por el administrador antes de confiar en una sede |
@@ -34,16 +34,16 @@ Cambiar de casa invalida la prueba de PIN anterior. Si una casa se revoca, se vu
 
 ## Permisos mínimos y revocables
 
-Cada acceso adicional nace de una invitación o de una concesión precisa y puede desactivarse o eliminarse. En caso de duda sobre pertenencia, rol, caducidad o autorización, la operación se rechaza.
+Accede con la cuenta de Google correspondiente a la dirección de Gmail autorizada e introduce el PIN de la vivienda. Pídeselo al propietario en privado. Si tienes acceso a varias viviendas, elige la correcta antes de introducir el PIN.
 
 | Rol | Puede | No puede |
 |---|---|---|
-| Propietario de la casa | Controlar y configurar su propia casa, invitar y eliminar personas | Ver otras casas ni administrar toda la instalación, si no es también administrador |
-| Familiar invitado | Usar solo los dispositivos y acciones concedidos | Modificar ajustes técnicos, invitar a otros, ver lo que no tiene asignado |
+| Propietario de la casa | Configuración y gestión de usuarios | Ver otras casas ni administrar toda la instalación, si no es también administrador |
+| Subusuario | Plugins autorizados y preferencias personales | Configuración y gestión de usuarios |
 | Instalador de la casa | Vista técnica reducida y enmascarada de una sola casa, pocos parámetros permitidos, diagnóstico dentro del perímetro | Administrar la plataforma, gestionar usuarios, leer credenciales en claro, ver otras casas |
 | Administrador de la instalación | Proyectos, registro, documentos locales, actualizaciones, usuarios en forma administrativa | Entrar en las casas, mirar cámaras ni controlar dispositivos sin un rol en esa casa |
 
-Buenas prácticas para el propietario: invita solo la dirección de Google real de la persona; concede primero la lectura y luego los posibles controles; para puertas/portones y actuadores sensibles concede el control solo a quien realmente lo necesita; autoriza al instalador por el tiempo y la casa necesarios y elimina el acceso al terminar el trabajo; vuelve a revisar periódicamente miembros e instaladores. La revocación impide los accesos posteriores, pero un control ya aceptado por el dispositivo antes de la revocación podría no poder retirarse.
+Activa solo los plugins necesarios. Por ejemplo, con las puertas de acceso activadas y las de garaje desactivadas, la persona puede accionar las primeras sin abrir el garaje. Un plugin desactivado para la vivienda sigue sin estar disponible. Revisa los permisos tras la migración y al añadir dispositivos a un plugin.
 
 No existe un rol de soporte con acceso a las casas: existe un correo de soporte local configurable y, si hace falta, un instalador autorizado por el propietario para una casa específica.
 
@@ -78,4 +78,3 @@ La lectura de la privacidad y la aceptación de las condiciones están separadas
 - PIN, contraseñas, códigos de un solo uso y credenciales de los fabricantes o del grabador;
 - claves de protección, copias de seguridad y exportaciones completas de usuarios o pruebas de aceptación;
 - imágenes, grabaciones e informes de diagnóstico en lugares públicos: incluso limpios de secretos, pueden contener horarios, nombres e historiales;
-- el acceso a la casa con personas no autorizadas, aunque sea «solo por un momento»: crea una invitación limitada y revocable.

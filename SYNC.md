@@ -3,6 +3,18 @@
 Weekly documentation synchronization record. Internal metadata only: do not
 copy internal product details into the wiki.
 
+## Sign-in denials 2026-12-29
+
+Updated the access and roles page in all five languages. The local build and 15 responsive checks passed. Publication remains pending.
+
+## Android permissions update 2026-12-29
+
+Integrated documentation main `af4a9d426e8ce24e3334bca5b39186f74a254eae` with the multi-user draft. Retained all five localized instructions for notifications, unrestricted battery usage and background access. Long table entries now wrap on phones. The five-language build and 30 local browser checks passed on the Android permissions and membership pages. Publication is pending coordinated acceptance.
+
+## Multi-user development review 2026-12-28
+
+The local Web and Android development branches supersede ordinary invitation and per-device permission instructions. Reviewed 13 pages per language. Local npm ci and npm run build passed for all five locales. The build contained identical page paths across locales and 46 indexed articles per locale. The membership page was present in each search index and passed 15 browser viewport checks. A scan found no packaged application files or matching secret patterns. The build warned about the absent optional blog directory. Publication and final review against released builds remain pending.
+
 ## Review 2026-12-28
 
 - Review date: 2026-12-28

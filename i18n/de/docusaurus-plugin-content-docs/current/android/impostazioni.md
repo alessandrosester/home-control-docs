@@ -8,6 +8,16 @@ sidebar_position: 4
 
 Sie werden mit dem **langen Drücken der Taste Lautstärke +** vom Dashboard aus geöffnet (gegebenenfalls mit vorheriger Entsperrung, wenn der geschützte Bildschirmschoner aktiv ist).
 
+:::note
+Home Control Web 1.7.38 · Android 1.3.16
+:::
+
+Das Dashboard zeigt freigegebene Plugins mit verfügbaren Geräten oder Funktionen. Prüfen Sie bei leerem Dashboard Ihr Konto und bitten Sie den Eigentümer, die Plugins zu prüfen. Sprache, Design und Benachrichtigungen können Sie selbst anpassen. Der Eigentümer verwaltet die Hauskonfiguration.
+
+In den App-Einstellungen können Sie die biometrische Entsperrung für dieses Konto, Haus und Gerät aktivieren. Android akzeptiert die auf dem Gerät hinterlegten biometrischen Merkmale. Verwenden Sie bei gemeinsam genutzten Telefonen die PIN, wenn andere Personen Fingerabdrücke hinterlegt haben. Nach Änderungen an PIN oder Fingerabdrücken kann eine erneute Aktivierung erforderlich sein.
+
+## Eigentümer
+
 Die obere Leiste ist fest: Sie zeigt den Namen der App mit der installierten Version und zwei Schaltflächen.
 
 | Schaltfläche | Wirkung |

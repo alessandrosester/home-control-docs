@@ -54,3 +54,7 @@ Rules for maintaining the Home Control Wiki in this repository.
   `THIRD-PARTY-NOTICES.md` current when dependencies change.
 - The wiki licensing page explains the software license faithfully and must
   not imply additional rights.
+
+## Household access
+
+Document ordinary Gmail membership separately from installer grants and ownership transfers. Check the actual owner controls, account-specific settings and Android behavior in all five languages. Do not reinstate invitation-code instructions for ordinary household members.

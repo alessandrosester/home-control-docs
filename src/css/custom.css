@@ -90,3 +90,12 @@
   background: #000000;
   color: #ffffff;
 }
+
+/* Keep long localized permission names within the phone viewport. */
+@media (max-width: 600px) {
+  .markdown th,
+  .markdown td {
+    overflow-wrap: anywhere;
+    padding: 0.5rem;
+  }
+}

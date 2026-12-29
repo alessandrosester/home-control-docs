@@ -23,15 +23,14 @@ En **Generales → Notificaciones**, cada persona elige sus propias categorías:
 | Actualizaciones | Avisos de actualización, cuando estén previstos | |
 | Reintentar | Recarga las preferencias después de un error | |
 
-Para los invitados, las categorías de movimiento están en los ajustes personales de la casa compartida.
+Las preferencias corresponden a la cuenta y al dispositivo actuales. Comprueba el teléfono y la tableta por separado. Sin plugins autorizados no recibes avisos operativos. Las categorías dependen de los plugins autorizados.
 
 ## Notificaciones en este dispositivo
 
 | Control | Para qué sirve | Notas |
 |---|---|---|
 | Activar notificaciones | Autoriza a este teléfono o tableta a recibir avisos | Android pide el permiso: sin él, ningún aviso visible |
-| Enviar prueba | Envía una notificación de prueba | El resultado indica envíos correctos o dispositivos ya no válidos |
-| Prueba / Revocar por dispositivo | Prueba o elimina un único dispositivo registrado | Revoca enseguida un teléfono perdido, cedido o ya no usado |
+| Propietario ·  Enviar prueba | Envía una notificación de prueba | El resultado indica envíos correctos o dispositivos ya no válidos |
 | Desactivar | Apaga las notificaciones en este dispositivo | El historial y la pantalla principal siguen pudiendo consultarse |
 
 En el teléfono, cada tipo de aviso tiene un **canal** separado en los ajustes de Android de la aplicación —automatizaciones, movimiento de cámaras, batería de la tableta— con sonido e importancia regulables uno por uno. Las notificaciones de movimiento pueden incluir una foto de vista previa: valora si mostrarla en la pantalla bloqueada. Tocando la notificación se abre el detalle del evento, tras el desbloqueo con PIN o biometría.
@@ -55,8 +54,8 @@ Los correos electrónicos se refieren sobre todo a los controles programados: pa
 Comprueba en este orden:
 
 1. **Permiso de Android:** en los ajustes del teléfono, ¿las notificaciones de la aplicación están permitidas y el canal no está silenciado?
-2. **Categoría activa:** en **Generales → Notificaciones**, ¿la categoría está encendida para tu cuenta?
-3. **Dispositivo registrado:** ¿este teléfono aparece entre los dispositivos y llega la **Prueba**?
+2. Las preferencias corresponden a la cuenta y al dispositivo actuales. Comprueba el teléfono y la tableta por separado. Sin plugins autorizados no recibes avisos operativos. Las categorías dependen de los plugins autorizados.
+3. Comprueba que las notificaciones estén activadas en este dispositivo.
 4. **Franjas e intervalos:** ¿el evento estaba fuera de la franja horaria o dentro del intervalo mínimo? El historial lo declara.
 5. **Red y batería:** teléfono con Internet, aplicación no bloqueada por el ahorro de energía; tableta de casa encendida y en la red doméstica para eventos y controles programados.
 6. **Sesión y rol:** acceso de Google válido y permisos todavía activos para esa casa.

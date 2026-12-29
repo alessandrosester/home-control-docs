@@ -7,12 +7,12 @@ sidebar_position: 8
 # Android Auto
 
 :::info
-Android Auto is only available **if enabled for your home/device** and for the devices you have authorised. If you do not see the section in the app or in the car, the function is not enabled for you: ask the home administrator.
+Home Control Web 1.7.38 · Android 1.3.16 For sub-users, Android Auto follows plugin permissions automatically. No separate switch is required. When the owner revokes a plugin its commands become unavailable.
 :::
 
 With Android Auto you can pulse authorised gates and overhead doors from the car screen, without picking up your phone. Authorisation is granted from the phone, is limited to the chosen devices, has an expiry and can be revoked at any time.
 
-## Authorising from the phone
+## Owner
 
 The **Android Auto · IoT** section is in [Settings](./impostazioni.md) › General (it appears with the plugs plugin enabled for the home). The status is written plainly: authorisation saved with the granted duration, not authorised, or previous authorisation awaiting verification with the current account.
 
@@ -31,7 +31,6 @@ Important rules:
 - Authorise and revoke **with the vehicle stationary**, never while moving.
 - Only authorise the necessary devices.
 
-If your home is **shared/delegated** and the function is enabled for you, authorisation opened from the Web side works similarly but with a fixed duration of **90 days** and a 4- or 6-digit PIN, with explicit confirmation.
 
 ## In the car
 

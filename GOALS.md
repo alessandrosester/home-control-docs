@@ -23,3 +23,7 @@ aligned with the actual Web and Android product.
 - Distributing Home Control software or application packages.
 - Developer documentation of internal implementation.
 - Activating payments, subscriptions or commercial features.
+
+## Household access
+
+Keep the five localized guides aligned with the single Google and house PIN flow, owner plugin controls, personal device preferences and the separate installer role. Release the revised instructions with the corresponding applications.

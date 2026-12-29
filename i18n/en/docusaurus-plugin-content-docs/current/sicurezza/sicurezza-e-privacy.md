@@ -16,7 +16,7 @@ It is not a certified alarm, an emergency service, a fire system or a safety-cri
 |---|---|
 | Verified Google account | Establishes who the person is; a forwarded invitation or a declared address is not enough |
 | Home PIN | After Google sign-in, before seeing the home's data; for family members and installers the owner's home PIN applies |
-| Membership and permissions | Personal invitations, for precise devices and actions: denied, read-only or pulse |
+| Membership and permissions | Authorized plugins and personal preferences |
 | Confirmations for sensitive actions | Grants, removals and delicate operations may require a PIN and a recent new Google verification |
 | Separate Admin session | Administration of the installation is distinct from the home area and does not grant access to homes |
 | Verified app connection | The Android app compares the connection fingerprint provided by the administrator before trusting a site |
@@ -34,16 +34,16 @@ Changing home invalidates the previous PIN proof. If a home is revoked, you retu
 
 ## Minimal, revocable permissions
 
-Every additional access arises from an invitation or a precise grant and can be disabled or removed. In case of doubt about membership, role, expiry or authorisation, the operation is refused.
+Sign in with the Google account matching the authorized Gmail address and enter the home PIN. Ask the owner for the PIN privately. If you have access to several homes, select the correct one before entering its PIN.
 
 | Role | Can | Cannot |
 |---|---|---|
-| Home owner | Control and configure their own home, invite and remove people | See other homes or administer the whole installation, unless they are also an administrator |
-| Invited family member | Use only the devices and actions granted | Modify technical settings, invite others, see what is not assigned to them |
+| Home owner | Configuration and user management | See other homes or administer the whole installation, unless they are also an administrator |
+| Sub-user | Authorized plugins and personal preferences | Configuration and user management |
 | Home installer | Reduced, masked technical view of a single home, few permitted parameters, diagnostics within the perimeter | Administer the platform, manage users, read credentials in plain text, see other homes |
 | Installation administrator | Projects, registration, local documents, updates, users in administrative form | Enter homes, watch cameras or control devices without a role in that home |
 
-Good practice for the owner: invite only the person's real Google address; grant reading first and then any commands; for gates and sensitive actuators grant the command only to those who really need it; authorise the installer for the time and the home needed and remove access when the work is finished; periodically recheck members and installers. Revocation prevents subsequent access, but a command already accepted by the device before the revocation may not be retractable.
+Enable only the plugins needed. For example, with Gates on and Garage doors off, the person can operate the gates but cannot open the garage. A plugin disabled for the home stays unavailable. Review permissions after migration and when adding devices to a plugin.
 
 There is no support role with access to homes: there is a configurable local support email and, if needed, an installer authorised by the owner for a specific home.
 
@@ -78,4 +78,3 @@ Acknowledgement of the privacy policy and acceptance of the terms are separate f
 - PINs, passwords, one-time codes and manufacturer or recorder credentials;
 - protection keys, backups and complete exports of users or proof of acceptance;
 - images, recordings and diagnostic reports in public places: even cleaned of secrets, they may contain times, names and histories;
-- access to the home with unauthorised people, even "just for a moment": create a limited, revocable invitation.

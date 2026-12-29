@@ -68,7 +68,7 @@ Hier kontrollierst du, welche Geräte für dein Konto berechtigt bleiben können
 
 ### Benachrichtigungen
 
-Die Benachrichtigungen sind persönlich: Jeder Benutzer wählt seine eigenen Kategorien und berechtigt sein eigenes Telefon.
+Die Einstellungen gelten für das aktuelle Konto und Gerät. Prüfen Sie Telefon und Tablet getrennt. Ohne freigegebene Plugins erhalten Sie keine Betriebsmeldungen. Die Kategorien hängen von den freigegebenen Plugins ab.
 
 | Bedienelement | Wirkung |
 | --- | --- |
@@ -83,9 +83,7 @@ Die Benachrichtigungen sind persönlich: Jeder Benutzer wählt seine eigenen Kat
 | **Erneut versuchen** | Lädt die Vorlieben erneut, wenn das Laden fehlgeschlagen ist. |
 | **Benachrichtigungen aktivieren** | Berechtigt Push-Benachrichtigungen auf diesem Gerät. Das Telefon kann eine weitere Bestätigung verlangen. |
 | **Deaktivieren** | Hört auf, Push-Benachrichtigungen an dieses Gerät zu senden. Der Verlauf bleibt einsehbar. |
-| **Test senden** | Sendet eine Testbenachrichtigung, um zu überprüfen, ob sie ankommt. |
-| **Test** bei einem registrierten Gerät | Sendet den Test nur an dieses Gerät. |
-| **Widerrufen** bei einem registrierten Gerät | Dieses Gerät wird keine Push-Benachrichtigungen mehr erhalten. |
+| Eigentümer ·  **Test senden** | Sendet eine Testbenachrichtigung, um zu überprüfen, ob sie ankommt. |
 
 Die Zustellung ist nicht in Echtzeit garantiert: Netzwerk, Energiesparen und Berechtigungen des Telefons können sie verzögern. Die Benachrichtigungen ersetzen keinen Alarm.
 

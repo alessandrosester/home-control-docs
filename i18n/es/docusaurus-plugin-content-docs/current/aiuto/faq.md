@@ -16,15 +16,15 @@ No. No es una alarma certificada ni un servicio de emergencia: el sistema antirr
 
 ### 3. ¿Por qué hacen falta tanto la cuenta de Google como el PIN?
 
-La cuenta de Google verificada establece quién eres; el PIN de la casa protege la entrada en esa casa. Al cambiar de casa hace falta el PIN de la nueva casa. Excepción donde está activo: quien acepta una invitación con código de un solo uso (válido 7 días) introduce primero el código y luego confirma con su propia cuenta de Google, entrando solo en el ámbito concedido sin el PIN del propietario; la ruta familiar/legacy con PIN se mantiene para los accesos existentes y la función multiusuario está en verificación gradual, no disponible en todas partes.
+Accede con la cuenta de Google correspondiente a la dirección de Gmail autorizada e introduce el PIN de la vivienda. Pídeselo al propietario en privado. Si tienes acceso a varias viviendas, elige la correcta antes de introducir el PIN.
 
 ### 4. ¿El administrador puede ver mi casa?
 
 No. El administrador de la instalación gestiona proyectos, registro, documentos y actualizaciones con datos administrativos mínimos: no entra en las casas, no mira cámaras ni controla dispositivos sin un rol en esa casa.
 
-### 5. ¿Qué puede hacer un familiar invitado?
+### 5. Subusuario
 
-Solo lo que se le ha concedido: ver los dispositivos asignados y, si está previsto, enviar controles precisos. No modifica ajustes técnicos, no invita a otros y pierde el acceso al caducar, desactivarse o ser eliminado.
+El panel muestra los plugins autorizados con dispositivos o funciones disponibles. Si está vacío, verifica tu cuenta y pide al propietario que revise los plugins. Puedes cambiar el idioma, el tema y las notificaciones personales. El propietario gestiona la configuración de la vivienda.
 
 ### 6. ¿Qué puede hacer el instalador?
 

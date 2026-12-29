@@ -8,6 +8,16 @@ sidebar_position: 4
 
 They open with a **long press of the Volume + button** from the dashboard (with unlocking first, if the protected screensaver is active).
 
+:::note
+Home Control Web 1.7.38 · Android 1.3.16
+:::
+
+The dashboard shows authorized plugins with available devices or features. If it is empty, check your account and ask the owner to check the plugins. You can change your language, theme and notification preferences. The owner manages the home configuration.
+
+In app settings you can enable biometric unlock for this account, home and device. Android accepts biometrics enrolled on the device. On a shared phone, use the PIN if others have enrolled fingerprints. A new PIN or changed fingerprints may require re-enrollment.
+
+## Owner
+
 The top bar is fixed: it shows the app name with the installed version and two buttons.
 
 | Button | Effect |

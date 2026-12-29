@@ -68,7 +68,7 @@ Here you check which devices can remain authorised for your account. This is an 
 
 ### Notifications
 
-Notifications are personal: each user chooses their own categories and authorises their own phone.
+Preferences apply to the current account and device. Check the phone and tablet separately. Without authorized plugins you receive no operational alerts. Available categories depend on plugin permissions.
 
 | Control | Effect |
 | --- | --- |
@@ -83,9 +83,7 @@ Notifications are personal: each user chooses their own categories and authorise
 | **Retry** | Reloads the preferences if loading failed. |
 | **Enable notifications** | Authorises push notifications on this device. The phone may ask for further confirmation. |
 | **Disable** | Stops sending push notifications to this device. The history remains available to view. |
-| **Send test** | Sends a test notification to check that it arrives. |
-| **Test** on a registered device | Sends the test only to that device. |
-| **Revoke** on a registered device | That device will no longer receive push notifications. |
+| Owner ·  **Send test** | Sends a test notification to check that it arrives. |
 
 Delivery is not guaranteed in real time: network, power saving and phone permissions can delay it. Notifications do not replace an alarm.
 

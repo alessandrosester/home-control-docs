@@ -8,6 +8,16 @@ sidebar_position: 4
 
 Se abren con la **pulsación prolongada del botón Volumen +** desde el panel (con el eventual desbloqueo previo, si el salvapantallas protegido está activo).
 
+:::note
+Home Control Web 1.7.38 · Android 1.3.16
+:::
+
+El panel muestra los plugins autorizados con dispositivos o funciones disponibles. Si está vacío, verifica tu cuenta y pide al propietario que revise los plugins. Puedes cambiar el idioma, el tema y las notificaciones personales. El propietario gestiona la configuración de la vivienda.
+
+En los ajustes de la aplicación puedes activar el desbloqueo biométrico para esta cuenta, vivienda y dispositivo. Android acepta la biometría registrada en el dispositivo. Si otras personas han registrado huellas en un teléfono compartido, usa el PIN. Los cambios de PIN o de huellas pueden requerir una nueva activación.
+
+## Propietario
+
 La barra superior es fija: muestra el nombre de la aplicación con la versión instalada y dos botones.
 
 | Botón | Efecto |

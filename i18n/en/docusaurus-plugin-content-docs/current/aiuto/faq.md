@@ -16,15 +16,15 @@ No. It is not a certified alarm nor an emergency service: the burglar alarm is r
 
 ### 3. Why are both a Google account and a PIN needed?
 
-The verified Google account establishes who you are; the home PIN protects entry to that home. When you change home, the new home's PIN is needed. Exception where active: someone accepting a single-use code invitation (valid 7 days) first enters the code and then confirms with their own Google account, entering only the granted scope without the owner's PIN; the family/legacy PIN route remains for existing accesses and the multi-user feature is in gradual verification, not available everywhere.
+Sign in with the Google account matching the authorized Gmail address and enter the home PIN. Ask the owner for the PIN privately. If you have access to several homes, select the correct one before entering its PIN.
 
 ### 4. Can the administrator see my home?
 
 No. The installation administrator manages projects, registration, documents and updates with minimal administrative data: they do not enter homes, do not watch cameras and do not control devices without a role in that home.
 
-### 5. What can an invited family member do?
+### 5. Sub-user
 
-Only what has been granted to them: see assigned devices and, if provided for, send precise commands. They do not modify technical settings, do not invite others and lose access on expiry, deactivation or removal.
+The dashboard shows authorized plugins with available devices or features. If it is empty, check your account and ask the owner to check the plugins. You can change your language, theme and notification preferences. The owner manages the home configuration.
 
 ### 6. What can the installer do?
 

@@ -18,8 +18,8 @@ Lavora per esclusione, dal più semplice al più specifico, e annota ora e sinto
 |---|---|
 | Schermata di rete non disponibile | Verifica Wi-Fi o dati mobili del dispositivo; attendi la riconnessione automatica e usa **Riprova**. I comandi restano bloccati finché la rete non torna, per evitare comandi a vuoto |
 | Accesso Google non completa | Usa lo stesso account autorizzato; nell'app Android la richiesta di autorizzazione scade dopo pochi minuti, quindi ripeti dal pulsante di accesso nel browser esterno |
-| PIN rifiutato | Controlla di essere nella casa giusta: cambiando casa serve il PIN di quella casa. Per un invitato vale il PIN della casa del proprietario |
-| Casa non più visibile | L'invito può essere scaduto, disattivato o rimosso: chiedi al proprietario, non cercare accessi alternativi |
+| PIN rifiutato | Accedi con l’account Google corrispondente al Gmail autorizzato e inserisci il PIN della casa. Chiedi il PIN al proprietario in privato. Se hai accesso a più case, seleziona quella giusta prima di inserire il PIN. |
+| Casa non più visibile | La dashboard mostra solo i plugin autorizzati con dispositivi o funzioni disponibili. Se è vuota, verifica l’account e chiedi al proprietario di controllare i plugin. Puoi cambiare lingua, tema e notifiche personali. La configurazione della casa resta al proprietario. |
 | Collegamento app da confermare | Confronta l'impronta di collegamento mostrata dall'app con quella fornita dall'amministratore prima di confermare; mai collegarsi a indirizzi ricevuti da sconosciuti |
 
 ### Plugin e dispositivi offline

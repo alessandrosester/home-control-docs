@@ -18,8 +18,8 @@ Trabaja por exclusión, de lo más sencillo a lo más específico, y anota la ho
 |---|---|
 | Pantalla de red no disponible | Verifica el Wi-Fi o los datos móviles del dispositivo; espera la reconexión automática y usa **Reintentar**. Los comandos permanecen bloqueados hasta que la red vuelva, para evitar comandos en vacío |
 | El acceso de Google no se completa | Usa la misma cuenta autorizada; en la app de Android la solicitud de autorización caduca después de pocos minutos, así que repítela desde el botón de acceso en el navegador externo |
-| PIN rechazado | Comprueba que estás en la casa correcta: al cambiar de casa hace falta el PIN de esa casa. Para un invitado vale el PIN de la casa del propietario |
-| Casa ya no visible | La invitación puede haber vencido, estar desactivada o haber sido eliminada: pregunta al propietario, no busques accesos alternativos |
+| PIN rechazado | Accede con la cuenta de Google correspondiente a la dirección de Gmail autorizada e introduce el PIN de la vivienda. Pídeselo al propietario en privado. Si tienes acceso a varias viviendas, elige la correcta antes de introducir el PIN. |
+| Casa ya no visible | El panel muestra los plugins autorizados con dispositivos o funciones disponibles. Si está vacío, verifica tu cuenta y pide al propietario que revise los plugins. Puedes cambiar el idioma, el tema y las notificaciones personales. El propietario gestiona la configuración de la vivienda. |
 | Conexión de la app por confirmar | Compara la huella de conexión mostrada por la app con la proporcionada por el administrador antes de confirmar; nunca te conectes a direcciones recibidas de desconocidos |
 
 ### Plugin y dispositivos sin conexión

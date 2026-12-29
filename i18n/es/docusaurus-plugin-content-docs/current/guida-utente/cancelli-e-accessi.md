@@ -19,7 +19,6 @@ Un impulso mueve un acceso real. Antes de accionar a distancia, asegúrate de qu
 | Botón redondo con nombre e icono | Envía un impulso a esa cancela o puerta basculante | Se desactiva durante el envío y si el estado no es fiable; un segundo impulso no se pone en cola |
 | ✕ Cerrar en la vista previa | Cierra la cámara ampliada después del impulso | La vista previa tiene una cuenta atrás y se cierra sola |
 | Garaje pequeño (sensor, si está presente) | Muestra contacto Abierto/Cerrado/Desconocido, luminosidad, batería e inclinación | Solo lectura, máximo un sensor en el área Cancelas; señala si la lectura es antigua |
-| Leer estado | Vuelve a leer el estado para los dispositivos en solo lectura | Para los invitados sin permiso de accionamiento |
 
 Si al dispositivo está asociada una cámara, después de un impulso confirmado esa cámara se amplía en el recuadro Cámaras durante el tiempo elegido por el propietario —de 5 a 60 segundos—, así puedes ver cómo se mueve el acceso. Es una ayuda visual, no una prueba de cierre.
 
@@ -37,9 +36,9 @@ Para un control programado a horarios preestablecidos existe la verificación vi
 
 ## Permisos y uso por parte de otros
 
-- El propietario decide, para cada invitado y cada acceso, entre denegar, solo lectura e impulso. Concede el impulso solo a quien realmente lo necesite.
+- Activa solo los plugins necesarios. Por ejemplo, con las puertas de acceso activadas y las de garaje desactivadas, la persona puede accionar las primeras sin abrir el garaje. Un plugin desactivado para la vivienda sigue sin estar disponible. Revisa los permisos tras la migración y al añadir dispositivos a un plugin.
 - El instalador acciona los accesos solo si se le ha concedido expresamente.
-- El uso desde el coche está en verificación y **todavía no está disponible** como función general: no confíes en él para entrar en casa.
+- Para los subusuarios, Android Auto sigue automáticamente los permisos de los plugins. No hace falta otro interruptor. Si el propietario revoca un plugin, sus comandos dejan de estar disponibles.
 
 ## Si el comando no parte
 

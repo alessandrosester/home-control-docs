@@ -7,12 +7,12 @@ sidebar_position: 8
 # Android Auto
 
 :::info
-Android Auto n'est disponible que **si c'est actif pour votre maison/appareil** et pour les appareils que vous avez autorisés. Si vous ne voyez pas la section dans l'application ou en voiture, la fonction n'est pas active pour vous : demandez à l'administrateur de la maison.
+Home Control Web 1.7.38 · Android 1.3.16 Pour les sous-utilisateurs, Android Auto suit automatiquement les droits des plugins. Aucun interrupteur supplémentaire n’est nécessaire. Si le propriétaire retire un plugin, ses commandes deviennent indisponibles.
 :::
 
 Avec Android Auto, vous pouvez donner une impulsion aux portails et aux portes basculantes autorisés depuis l'écran de la voiture, sans prendre le téléphone en main. L'autorisation se donne depuis le téléphone, elle est limitée aux appareils choisis, elle a une expiration et peut être révoquée à tout moment.
 
-## Autoriser depuis le téléphone
+## Propriétaire
 
 La section **Android Auto · IoT** se trouve dans [Paramètres](./impostazioni.md) › Général (elle apparaît avec le plugin prises actif pour la maison). L'état est écrit en clair : autorisation enregistrée avec la durée accordée, non autorisé, ou autorisation précédente en attente de vérification avec le compte actuel.
 
@@ -31,7 +31,6 @@ Règles importantes :
 - Faites l'autorisation et la révocation **véhicule arrêté**, jamais en roulant.
 - N'autorisez que les appareils nécessaires.
 
-Si votre maison est **partagée/déléguée** et que la fonction est active pour vous, l'autorisation ouverte du côté Web fonctionne de façon similaire mais avec une durée fixe de **90 jours** et un PIN de 4 ou 6 chiffres, avec confirmation explicite.
 
 ## En voiture
 

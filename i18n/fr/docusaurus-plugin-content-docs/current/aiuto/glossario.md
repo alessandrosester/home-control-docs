@@ -11,8 +11,8 @@ sidebar_position: 3
 | **Installation** | L'ensemble de l'environnement Home Control géré par un administrateur : projets, inscription, documents locaux et mises à jour. Elle est distincte des maisons individuelles |
 | **Maison / projet** | Une habitation unique avec ses propres appareils, carte, intégrations, images et notifications. L'accès à une maison ne donne pas accès aux autres |
 | **Identifiant du projet** | Numéro stable qui reconnaît une maison. Ce n'est pas un mot de passe et il n'accorde pas l'accès |
-| **Propriétaire** | Personne responsable d'une maison : commandes, configuration, invitations et retraits dans sa propre maison |
-| **Membre de la famille / invité** | Personne ayant un accès limité aux appareils et aux actions accordés par le propriétaire ; ce n'est pas un second propriétaire |
+| **Propriétaire** | Configuration et gestion des utilisateurs |
+| **Sous-utilisateur** | Plugins autorisés et préférences personnelles |
 | **Installateur** | Technicien autorisé pour une seule maison, avec une vue réduite et masquée et quelques paramètres autorisés |
 | **Administrateur** | Personne qui gère l'ensemble de l'installation depuis le panneau Admin, sans accès implicite aux maisons |
 | **Zone** | Groupe personnalisable du tableau de bord, par exemple Portails, Portes basculantes, Thermostat, Caméras, Système antivol, Lumières, Autres appareils, Horloge et météo. Home Control organise par zones, et non par pièces |

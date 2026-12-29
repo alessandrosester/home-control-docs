@@ -68,7 +68,7 @@ Qui controlli quali dispositivi possono restare autorizzati per il tuo account. 
 
 ### Notifiche
 
-Le notifiche sono personali: ogni utente sceglie le proprie categorie e autorizza il proprio telefono.
+Le preferenze riguardano l’account e il dispositivo in uso. Verifica separatamente telefono e tablet. Senza plugin autorizzati non ricevi avvisi operativi. Le categorie disponibili dipendono dai plugin concessi.
 
 | Controllo | Effetto |
 | --- | --- |
@@ -83,9 +83,7 @@ Le notifiche sono personali: ogni utente sceglie le proprie categorie e autorizz
 | **Riprova** | Ricarica le preferenze se il caricamento è fallito. |
 | **Attiva notifiche** | Autorizza le notifiche push su questo dispositivo. Il telefono può chiedere un'ulteriore conferma. |
 | **Disattiva** | Smette di inviare notifiche push a questo dispositivo. Lo storico resta consultabile. |
-| **Invia prova** | Invia una notifica di prova per verificare che arrivi. |
-| **Prova** su un dispositivo registrato | Invia la prova solo a quel dispositivo. |
-| **Revoca** su un dispositivo registrato | Quel dispositivo non riceverà più notifiche push. |
+| Proprietario ·  **Invia prova** | Invia una notifica di prova per verificare che arrivi. |
 
 La consegna non è garantita in tempo reale: rete, risparmio energetico e permessi del telefono possono ritardarla. Le notifiche non sostituiscono un allarme.
 

@@ -1,69 +1,36 @@
 ---
 title: "Utilisateurs et partages"
-description: "Inviter des membres de la famille et des installateurs avec des autorisations par appareil, gérer les maisons et comprendre les limites des fonctions en préparation."
+description: "Accès au logement avec Gmail et un code PIN"
 sidebar_position: 4
 ---
 
 # Utilisateurs et partages
 
-Home Control distingue trois rôles dans la maison :
-
-- **Propriétaire** : configure la maison, connecte les fabricants, invite d'autres personnes et décide des autorisations.
-- **Installateur autorisé** : accède à la configuration technique accordée pour cette maison, sans devenir propriétaire.
-- **Utilisateur invité (sous-utilisateur)** : ne voit et n'utilise que les appareils et les actions accordés, plus ses propres paramètres personnels.
-
-Une invitation est comme une clé limitée : n'accordez que le nécessaire et révoquez-la lorsqu'elle ne sert plus. L'accès à une maison ne donne pas accès à d'autres maisons.
-
 :::note
-Les fonctions multi-utilisateurs et de délégation sont en préparation et en vérification et peuvent ne pas être disponibles dans chaque installation. Cette page décrit le comportement prévu là où la fonction est active ; ne la tenez pas pour disponible tant qu'elle n'est pas annoncée.
+Home Control Web 1.7.38 · Android 1.3.16
 :::
 
-## Sous-utilisateurs (propriétaire uniquement)
+## Propriétaire
 
-Dans **Paramètres → Sous-utilisateurs**, le propriétaire gère les invitations et les autorisations.
+Le propriétaire ouvre **Paramètres → Sous-utilisateurs**, saisit l’adresse Gmail de la personne et touche **Ajouter**. La ligne apparaît immédiatement. Home Control n’envoie ni courriel ni code.
 
-| Contrôle | Effet |
-| --- | --- |
-| **Nouveau sous-utilisateur** | Ouvre la création d'une nouvelle invitation. |
-| **Mettre à jour** | Relit la liste des invitations et les états. |
-| Liste des invitations/accès | Affiche qui a été invité et l'état de chaque accès ; les états accepté et expiré se distinguent au premier coup d'œil. La liste n'affiche aucun compteur de plugins ou d'appareils. |
-| **Modifier / Modifier les autorisations** | Rouvre l'éditeur des autorisations de cette personne. |
-| **Envoyer l'invitation** | Là où c'est actif, envoie une invitation avec un code à usage unique valable **7 jours**. Le parcours famille existant, avec PIN famille de 6 chiffres, reste pour les accès déjà en usage. |
-| Renvoyer l'e-mail (invitations en attente, là où c'est actif) | Renvoie l'e-mail avec un code de remplacement, toujours valable 7 jours ; l'ancien code ne doit plus être utilisé. |
-| **Aperçu du tableau de bord** | Affiche le tableau de bord comme le verrait ce sous-utilisateur : utile pour vérifier les autorisations avant d'envoyer. |
-| **Révoquer / Révoquer l'accès** | Supprime l'invitation et les autorisations liées : la même adresse e-mail peut ensuite être invitée de nouveau. Les commandes déjà acceptées par un appareil avant la révocation pourraient ne plus pouvoir être retirées. |
-| Champ code/invitation en lecture seule | Code ou lien à copier et à remettre à la personne si l'e-mail d'invitation ne part pas. |
-| Section instructions application Android | Instructions extensibles pour aider le sous-utilisateur à installer et utiliser l'application. |
+Ouvrez **Plugins** sur la ligne Gmail. Tous les interrupteurs sont désactivés au départ. Chaque modification est enregistrée immédiatement. En cas d’erreur, rouvrez la fenêtre et vérifiez l’état enregistré.
 
-### Éditeur des autorisations
+Activez uniquement les plugins nécessaires. Par exemple, avec les portails activés et les portes de garage désactivées, la personne peut actionner les portails sans ouvrir le garage. Un plugin désactivé pour le logement reste indisponible. Vérifiez les droits après la migration et lors de l’ajout d’appareils à un plugin.
 
-| Contrôle | Effet |
-| --- | --- |
-| Champ **E-mail** (maximum 254 caractères) | Adresse Google de la personne invitée. Après la création, il reste bloqué : pour changer de personne, une nouvelle invitation est nécessaire. |
-| Interrupteurs par service (Shelly, Tuya, Dahua, Combivox, VeSync) | Affichent ou masquent les appareils de ce service dans l'éditeur, pour en définir les autorisations. |
-| Menu autorisation par appareil : **Refuser** | L'appareil est masqué à cette personne. C'est le choix par défaut prudent. |
-| Menu autorisation : **Lecture seule** | La personne voit l'état mais ne peut pas commander. |
-| Menu autorisation : **Impulsion** | La personne peut envoyer l'impulsion, seulement là où c'est applicable, par exemple sur un portail. Ne l'accordez qu'à qui en a vraiment besoin. |
-| **Enregistrer** (éditeur des autorisations) | Applique les autorisations choisies dans l'éditeur. |
+**Supprimer** demande confirmation et révoque l’accès au logement. Si vous ajoutez à nouveau la même adresse, tous les plugins sont désactivés. Une commande déjà reçue par un appareil peut aboutir.
 
-Conseils : partez de **Refuser** pour tout, ajoutez **Lecture seule** là où une information est nécessaire et **Impulsion** seulement pour les appareils indispensables. Contrôlez le résultat avec **Aperçu du tableau de bord** et revérifiez périodiquement qui a encore accès.
+## Sous-utilisateur
 
-## Ce que voit l'utilisateur invité
+Connectez-vous avec le compte Google correspondant à l’adresse Gmail autorisée et saisissez le PIN du logement. Demandez-le en privé au propriétaire. Si vous avez accès à plusieurs logements, sélectionnez le bon avant de saisir le PIN.
 
-| Contrôle | Effet |
-| --- | --- |
-| Champ **Code d'invitation** (maximum 64 caractères) et **Accepter** | Là où c'est actif, l'invité saisit d'abord le code à usage unique reçu, puis confirme avec son propre compte Google : il n'entre que dans le périmètre accordé, sans le PIN du propriétaire (Web et Android, là où c'est actif). |
-| Choix de la maison partagée | Sélectionne dans quelle maison invitée entrer. Pour les accès existants du parcours famille/legacy, le PIN de cette maison est nécessaire ; pour les invitations par code actives, la confirmation Google décrite ci-dessus s'applique. |
-| Appareils assignés | Seulement ceux accordés, en lecture seule ou avec commande à impulsion selon les autorisations. |
-| **Lire l'état** | Pour les appareils en lecture seule, relit l'état mis à jour. |
-| Paramètres personnels : thème | Sombre, Clair ou Automatique, seulement pour soi. |
-| Paramètres personnels : langue et **Enregistrer** | Langue de l'interface, seulement pour soi. |
-| Notifications par catégorie (Personnes, Véhicules, Bicyclettes, Animaux) avec interrupteur **Toutes** | Alertes personnelles pour cette maison. |
-| Bouton d'autorisation des notifications push | Autorise les notifications sur son propre téléphone. |
-| **Assistance** | Ouvre l'assistance. |
-| **Quitter** | Ferme l'accès sur cet appareil. |
+Le tableau de bord affiche les plugins autorisés avec des appareils ou fonctions disponibles. S’il est vide, vérifiez votre compte et demandez au propriétaire de vérifier les plugins. Vous pouvez ajuster votre langue, votre thème et vos notifications. Le propriétaire gère la configuration du logement.
 
-L'utilisateur invité ne modifie pas les paramètres techniques, n'invite pas d'autres personnes, ne change pas les autorisations et ne voit pas les appareils, images ou registres non assignés. Après expiration, désactivation ou retrait, il ne peut plus entrer.
+Les préférences concernent le compte et l’appareil utilisés. Vérifiez séparément le téléphone et la tablette. Sans plugin autorisé, vous ne recevez aucune alerte opérationnelle. Les catégories dépendent des plugins autorisés.
+
+Pour les sous-utilisateurs, Android Auto suit automatiquement les droits des plugins. Aucun interrupteur supplémentaire n’est nécessaire. Si le propriétaire retire un plugin, ses commandes deviennent indisponibles.
+
+Dans les paramètres de l’application, activez le déverrouillage biométrique pour ce compte, ce logement et cet appareil. Android accepte les données biométriques enregistrées sur l’appareil. Sur un téléphone partagé, utilisez le PIN si d’autres personnes ont enregistré leurs empreintes. Après modification du PIN ou des empreintes, une nouvelle activation peut être nécessaire.
 
 ## Partage de la maison et rôle d'installateur
 
@@ -73,16 +40,6 @@ Là où la gestion des maisons est active, le propriétaire trouve pour chaque m
 | --- | --- |
 | **Configuration de la maison** | Nom de la maison, nom du tableau de bord, fuseau horaire, étiquettes des appareils et éditeur de carte. Pour les rôles techniques aussi : secondes d'inactivité (15–86400, par défaut 60), luminosité au repos (0–100%, par défaut 20), luminosité active (0–100%, par défaut 70), interrupteur **Vibration** et bouton **Appliquer**. |
 | **Membres** | Liste des membres de la maison. Avec champ PIN de confirmation, **Accorder le rôle d'installateur** et **Révoquer le rôle d'installateur** pour chaque membre. |
-| **Nouvelle invitation** (partage) | Ouvre le formulaire d'invitation à la maison. |
-| **Modifier les autorisations / Réinviter** | Change les autorisations d'une invitation ou l'envoie de nouveau. |
-| **Révoquer l'accès** | Retire l'accès lié à cette invitation. |
-| Champ e-mail du formulaire d'invitation (maximum 254 caractères) | Personne à inviter. |
-| Menu **Rôle** : Invité / Installateur | Décide si la personne entre comme invitée ou comme installateur de la maison. |
-| Menu autorisation par appareil : Aucune / Lecture seule / Impulsion | Autorisation pour chaque appareil inclus dans l'invitation. |
-| Case **Envoyer un e-mail** | Si elle est cochée, l'invitation est aussi envoyée par e-mail. |
-| Champ PIN et boutons **Appliquer / Annuler** | Confirme avec le PIN et enregistre, ou annule sans modifications. |
-| Code ou lien d'invitation, lorsqu'il est généré | À remettre à la personne invitée ; traitez-le comme une clé. |
-| **Technicien** et **Mode développeur** | Vues techniques réservées aux rôles autorisés ; voir [Paramètres avancés et assistance](./avanzate-e-assistenza.md). |
 
 L'installateur ne doit être autorisé que pour la maison et le temps de l'intervention. Une fois le travail terminé, le propriétaire désactive ou retire l'accès et vérifie qu'il ne reste pas de concessions opérationnelles. L'installateur n'administre pas la plateforme, n'invite pas d'autres utilisateurs et ne lit pas de données réservées en clair.
 
@@ -93,10 +50,3 @@ Le transfert de propriété de la maison à une autre personne est **en prépara
 À titre d'orientation, le parcours prévu distingue qui envoie et qui reçoit, requiert une confirmation avec PIN, utilise un code avec expiration et permet de révoquer les offres en attente. L'identité personnelle, le PIN et les préférences ne se transfèrent pas avec la maison : le nouveau propriétaire utilise son propre compte et ses propres paramètres.
 
 Tant que la fonction n'est pas active, pour changer qui gère une maison, adressez-vous à l'assistance ou à l'installateur de confiance au lieu de partager compte et PIN.
-
-## Sécurité des invitations
-
-- N'invitez que l'adresse réelle de la personne et vérifiez que c'est bien elle qui accepte.
-- Ne partagez pas PIN et codes d'invitation dans des chats de groupe ou avec des personnes non autorisées.
-- Pour les portails, les portes basculantes et les caméras, réfléchissez à deux fois avant d'accorder commande ou vision.
-- Si une collaboration se termine, révoquez immédiatement l'accès ; si vous soupçonnez que le PIN a été diffusé, changez-le.

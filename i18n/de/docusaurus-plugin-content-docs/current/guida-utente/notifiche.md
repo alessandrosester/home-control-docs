@@ -23,15 +23,14 @@ In **Allgemein → Benachrichtigungen** wählt jede Person ihre eigenen Kategori
 | Aktualisierungen | Aktualisierungshinweise, wenn vorgesehen | |
 | Erneut versuchen | Lädt die Vorlieben nach einem Fehler neu | |
 
-Für Gäste befinden sich die Bewegungskategorien in den persönlichen Einstellungen des geteilten Hauses.
+Die Einstellungen gelten für das aktuelle Konto und Gerät. Prüfen Sie Telefon und Tablet getrennt. Ohne freigegebene Plugins erhalten Sie keine Betriebsmeldungen. Die Kategorien hängen von den freigegebenen Plugins ab.
 
 ## Benachrichtigungen auf diesem Gerät
 
 | Bedienelement | Wozu es dient | Hinweise |
 |---|---|---|
 | Benachrichtigungen aktivieren | Autorisiert dieses Telefon oder Tablet, Hinweise zu empfangen | Android fragt die Berechtigung: Ohne sie kein sichtbarer Hinweis |
-| Test senden | Sendet eine Testbenachrichtigung | Das Ergebnis meldet erfolgreiche Sendungen oder nicht mehr gültige Geräte |
-| Test / Widerrufen pro Gerät | Testet oder entfernt ein einzelnes registriertes Gerät | Widerrufe sofort ein verlorenes, weitergegebenes oder nicht mehr genutztes Telefon |
+| Eigentümer ·  Test senden | Sendet eine Testbenachrichtigung | Das Ergebnis meldet erfolgreiche Sendungen oder nicht mehr gültige Geräte |
 | Deaktivieren | Schaltet die Benachrichtigungen auf diesem Gerät aus | Verlauf und Hauptbildschirm bleiben einsehbar |
 
 Auf dem Telefon hat jede Hinweisart einen separaten **Kanal** in den Android-Einstellungen der App — Automatisierungen, Kamerabewegung, Tablet-Akku — mit einzeln einstellbarem Ton und Wichtigkeit. Bewegungsbenachrichtigungen können ein Vorschaubild enthalten: Überlege, ob es auf dem Sperrbildschirm gezeigt werden soll. Beim Tippen auf die Benachrichtigung öffnet sich das Detail des Ereignisses, nach dem Entsperren mit PIN oder Biometrie.
@@ -55,8 +54,8 @@ Die E-Mails betreffen vor allem die programmierten Kontrollen: Für jede Uhrzeit
 Prüfe in dieser Reihenfolge:
 
 1. **Android-Berechtigung:** Sind in den Telefoneinstellungen die Benachrichtigungen der App erlaubt und ist der Kanal nicht stummgeschaltet?
-2. **Aktive Kategorie:** Ist in **Allgemein → Benachrichtigungen** die Kategorie für dein Konto eingeschaltet?
-3. **Registriertes Gerät:** Erscheint dieses Telefon unter den Geräten und kommt der **Test** an?
+2. Die Einstellungen gelten für das aktuelle Konto und Gerät. Prüfen Sie Telefon und Tablet getrennt. Ohne freigegebene Plugins erhalten Sie keine Betriebsmeldungen. Die Kategorien hängen von den freigegebenen Plugins ab.
+3. Prüfen Sie, ob Benachrichtigungen auf diesem Gerät aktiviert sind.
 4. **Zeitfenster und Abstände:** War das Ereignis außerhalb des Zeitfensters oder innerhalb des Mindestabstands? Der Verlauf erklärt es.
 5. **Netzwerk und Akku:** Telefon mit Internet, App nicht durch Energiesparen blockiert; Haustablet eingeschaltet und im Hausnetzwerk für Ereignisse und programmierte Kontrollen.
 6. **Sitzung und Rolle:** Gültige Google-Anmeldung und noch aktive Berechtigungen für dieses Haus.

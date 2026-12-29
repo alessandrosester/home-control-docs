@@ -16,15 +16,15 @@ No. Non è un allarme certificato né un servizio di emergenza: l'antifurto è i
 
 ### 3. Perché servono sia account Google sia PIN?
 
-L'account Google verificato stabilisce chi sei; il PIN della casa protegge l'ingresso in quella casa. Cambiando casa serve il PIN della nuova casa. Eccezione dove attiva: chi accetta un invito con codice monouso (valido 7 giorni) inserisce prima il codice e poi conferma con il proprio account Google, entrando solo nell'ambito concesso senza il PIN del proprietario; il percorso famiglia/legacy con PIN resta per gli accessi esistenti e la funzione multiutente è in verifica graduale, non disponibile ovunque.
+Accedi con l’account Google corrispondente al Gmail autorizzato e inserisci il PIN della casa. Chiedi il PIN al proprietario in privato. Se hai accesso a più case, seleziona quella giusta prima di inserire il PIN.
 
 ### 4. L'amministratore può vedere la mia casa?
 
 No. L'amministratore dell'installazione gestisce progetti, registrazione, documenti e aggiornamenti con dati amministrativi minimi: non entra nelle case, non guarda telecamere e non comanda dispositivi senza un ruolo in quella casa.
 
-### 5. Che cosa può fare un familiare invitato?
+### 5. Subutente
 
-Solo ciò che gli è stato concesso: vedere dispositivi assegnati e, se previsto, inviare comandi precisi. Non modifica impostazioni tecniche, non invita altri e perde l'accesso a scadenza, disattivazione o rimozione.
+La dashboard mostra solo i plugin autorizzati con dispositivi o funzioni disponibili. Se è vuota, verifica l’account e chiedi al proprietario di controllare i plugin. Puoi cambiare lingua, tema e notifiche personali. La configurazione della casa resta al proprietario.
 
 ### 6. Che cosa può fare l'installatore?
 

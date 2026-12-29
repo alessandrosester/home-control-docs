@@ -8,6 +8,16 @@ sidebar_position: 4
 
 Ils s'ouvrent avec l'**appui prolongé sur le bouton Volume +** depuis le tableau de bord (avec un éventuel déverrouillage préalable, si l'écran de veille protégé est actif).
 
+:::note
+Home Control Web 1.7.38 · Android 1.3.16
+:::
+
+Le tableau de bord affiche les plugins autorisés avec des appareils ou fonctions disponibles. S’il est vide, vérifiez votre compte et demandez au propriétaire de vérifier les plugins. Vous pouvez ajuster votre langue, votre thème et vos notifications. Le propriétaire gère la configuration du logement.
+
+Dans les paramètres de l’application, activez le déverrouillage biométrique pour ce compte, ce logement et cet appareil. Android accepte les données biométriques enregistrées sur l’appareil. Sur un téléphone partagé, utilisez le PIN si d’autres personnes ont enregistré leurs empreintes. Après modification du PIN ou des empreintes, une nouvelle activation peut être nécessaire.
+
+## Propriétaire
+
 La barre supérieure est fixe : elle affiche le nom de l'application avec la version installée et deux boutons.
 
 | Bouton | Effet |

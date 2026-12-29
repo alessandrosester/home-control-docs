@@ -18,8 +18,8 @@ Travaillez par exclusion, du plus simple au plus spécifique, et notez l'heure e
 |---|---|
 | Écran de réseau non disponible | Vérifiez le Wi-Fi ou les données mobiles de l'appareil ; attendez la reconnexion automatique et utilisez **Réessayer**. Les commandes restent bloquées tant que le réseau n'est pas revenu, pour éviter des commandes dans le vide |
 | La connexion Google ne s'achève pas | Utilisez le même compte autorisé ; dans l'application Android, la demande d'autorisation expire après quelques minutes, donc répétez depuis le bouton de connexion dans le navigateur externe |
-| PIN refusé | Vérifiez que vous êtes dans la bonne maison : en changeant de maison, il faut le PIN de cette maison. Pour un invité, c'est le PIN de la maison du propriétaire qui vaut |
-| Maison qui n'est plus visible | L'invitation peut être expirée, désactivée ou retirée : demandez au propriétaire, ne cherchez pas d'accès alternatifs |
+| PIN refusé | Connectez-vous avec le compte Google correspondant à l’adresse Gmail autorisée et saisissez le PIN du logement. Demandez-le en privé au propriétaire. Si vous avez accès à plusieurs logements, sélectionnez le bon avant de saisir le PIN. |
+| Maison qui n'est plus visible | Le tableau de bord affiche les plugins autorisés avec des appareils ou fonctions disponibles. S’il est vide, vérifiez votre compte et demandez au propriétaire de vérifier les plugins. Vous pouvez ajuster votre langue, votre thème et vos notifications. Le propriétaire gère la configuration du logement. |
 | Liaison de l'application à confirmer | Comparez l'empreinte de liaison affichée par l'application avec celle fournie par l'administrateur avant de confirmer ; ne vous liez jamais à des adresses reçues d'inconnus |
 
 ### Plugins et appareils hors ligne

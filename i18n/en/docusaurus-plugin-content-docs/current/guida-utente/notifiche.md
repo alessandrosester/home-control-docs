@@ -23,15 +23,14 @@ In **General → Notifications** each person chooses their own categories:
 | Updates | Update alerts, when provided for | |
 | Retry | Reloads preferences after an error | |
 
-For guests, movement categories are in the personal settings of the shared home.
+Preferences apply to the current account and device. Check the phone and tablet separately. Without authorized plugins you receive no operational alerts. Available categories depend on plugin permissions.
 
 ## Notifications on this device
 
 | Control | What it does | Notes |
 |---|---|---|
 | Enable notifications | Authorises this phone or tablet to receive alerts | Android asks for permission: without it, no visible alert |
-| Send test | Sends a test notification | The outcome reports successful sends or devices that are no longer valid |
-| Test / Revoke per device | Tests or removes a single registered device | Immediately revoke a lost, handed-over or no longer used phone |
+| Owner ·  Send test | Sends a test notification | The outcome reports successful sends or devices that are no longer valid |
 | Disable | Turns off notifications on this device | History and main screen remain available to consult |
 
 On the phone, each type of alert has a separate **channel** in the app's Android settings — automations, camera movement, tablet battery — with sound and importance adjustable one by one. Movement notifications can include a preview photo: consider whether to show it on the lock screen. Tapping the notification opens the event detail, after unlocking with PIN or biometrics.
@@ -55,8 +54,8 @@ Emails mainly concern scheduled checks: for each time you choose whether to also
 Check in this order:
 
 1. **Android permission:** in the phone settings, are app notifications allowed and is the channel not silenced?
-2. **Active category:** in **General → Notifications** is the category on for your account?
-3. **Registered device:** does this phone appear among the devices and does the **Test** arrive?
+2. Preferences apply to the current account and device. Check the phone and tablet separately. Without authorized plugins you receive no operational alerts. Available categories depend on plugin permissions.
+3. Check that notifications are enabled on this device.
 4. **Windows and intervals:** was the event outside the time window or within the minimum interval? The history states this.
 5. **Network and battery:** phone with Internet, app not blocked by power saving; home tablet on and on the home network for events and scheduled checks.
 6. **Session and role:** valid Google sign-in and permissions still active for that home.

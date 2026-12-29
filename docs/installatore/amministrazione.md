@@ -20,7 +20,7 @@ Prima delle schede può comparire una schermata legale obbligatoria, quando devi
 | Casella marketing | Facoltativa e separata: non condiziona l'uso essenziale |
 | Pulsante **Continua** | Registra le scelte e, se complete, apre il pannello |
 
-Le schede sono sei: **Generale, Database, Progetti, Utenti, Documenti legali, Aggiornamenti**. Alcune voci compaiono solo quando la relativa funzione è attiva nell'installazione: registrazione pubblica, deleghe generalizzate e altre funzioni chiuse o in verifica non vanno promesse come disponibili.
+La scheda **Blacklist** mostra gli accessi Google negati. Consulta [Accesso e ruoli](../primi-passi/accesso-e-ruoli.md) per sbloccare un account.
 
 ## Scheda Generale
 
@@ -78,24 +78,19 @@ Prova sempre prima di aggiornare, tieni a portata di mano i parametri precedenti
 
 ### Preparazione e registrazione
 
-La registrazione di nuovi progetti è **chiusa per impostazione predefinita** e, in molte installazioni, resta chiusa o controllata finché la distribuzione non è annunciata. Non presentarla come disponibile se l'interruttore non è attivo.
+La registrazione pubblica è chiusa. Il proprietario aggiunge i subutenti da **Impostazioni → Sub-utenti**.
 
 | Controllo | Effetto |
 |---|---|
 | Pulsante **Prepara struttura progetti** | Visibile solo quando serve su un'installazione esistente: prepara in modo additivo la struttura per più progetti, preservando i dati; non apre la registrazione e non trasferisce proprietà |
 | Pulsanti **Annulla** / **Applica** nella conferma | Annullano oppure applicano la preparazione |
-| Testo di stato registrazione | Dice se la registrazione è aperta o chiusa |
-| Interruttore **Consenti registrazione pubblica** | Apre o chiude nuovi progetti su questa installazione; resta disattivato finché i documenti legali richiesti non sono pubblicati. Spegnendolo, i progetti esistenti non vengono cancellati |
 
-Ogni nuovo registrato, quando la registrazione è attiva, riceve una casa vuota e separata, senza dispositivi o contenuti copiati da altri, e non diventa amministratore.
-
-### Modalità e indirizzi autorizzati
+### Indirizzi autorizzati
 
 Questa parte compare solo quando la politica degli indirizzi autorizzati è presente.
 
 | Controllo | Effetto |
 |---|---|
-| Menu **Modalità** | Sceglie tra **Registrazione aperta** e **Solo indirizzi autorizzati** |
 | Campo **Email** | Indirizzo Google da autorizzare; obbligatorio |
 | Campo **Scadenza** | Data oltre la quale l'autorizzazione non vale più; obbligatoria |
 | Campo **Fuso orario** | Fuso con cui interpretare la scadenza; obbligatorio |
@@ -154,7 +149,7 @@ Gestisce i documenti **locali** dell'installazione. I documenti ufficiali dell'a
 | Pulsante **Salva bozza** | Salva senza pubblicare |
 | Pulsante **Pubblica** | Rende corrente la nuova versione; versioni precedenti e accettazioni storiche restano immutabili |
 
-Privacy e condizioni complete e pubblicate sono necessarie prima di aprire la registrazione; il marketing resta facoltativo per l'utente. Una modifica sostanziale può richiedere nuova presa visione o accettazione. Se i modelli non descrivono correttamente l'installazione, fermati e falli revisionare da un professionista.
+Il consenso marketing rimane facoltativo.
 
 ### Prove di accettazione
 

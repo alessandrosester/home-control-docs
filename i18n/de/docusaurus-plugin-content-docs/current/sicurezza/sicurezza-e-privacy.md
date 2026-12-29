@@ -16,7 +16,7 @@ Es ist keine zertifizierte Alarmanlage, kein Notdienst, kein Brandschutzsystem u
 |---|---|
 | Verifiziertes Google-Konto | Stellt fest, wer die Person ist; eine weitergeleitete Einladung oder eine angegebene Adresse reichen nicht aus |
 | Haus-PIN | Nach der Google-Anmeldung, bevor die Daten des Hauses sichtbar werden; für Familienmitglieder und Installateure gilt die Haus-PIN des Eigentümers |
-| Zugehörigkeit und Berechtigungen | Persönliche Einladungen, für genaue Geräte und Aktionen: verweigert, nur lesend oder Impuls |
+| Zugehörigkeit und Berechtigungen | Freigegebene Plugins und persönliche Einstellungen |
 | Bestätigungen für sensible Aktionen | Gewährungen, Entfernungen und heikle Vorgänge können die PIN und eine neue, aktuelle Google-Verifizierung erfordern |
 | Separate Admin-Sitzung | Die Verwaltung der Installation ist vom Hausbereich getrennt und gewährt keinen Zugriff auf die Häuser |
 | Verifizierte App-Verbindung | Die Android-App vergleicht den vom Administrator bereitgestellten Verbindungsfingerabdruck, bevor sie einem Standort vertraut |
@@ -34,16 +34,16 @@ Der Wechsel des Hauses macht den vorherigen PIN-Nachweis ungültig. Wenn ein Hau
 
 ## Minimale und widerrufbare Berechtigungen
 
-Jeder zusätzliche Zugriff entsteht aus einer Einladung oder einer genauen Gewährung und kann deaktiviert oder entfernt werden. Bei Zweifel an Zugehörigkeit, Rolle, Ablauf oder Autorisierung wird der Vorgang abgelehnt.
+Melden Sie sich mit dem Google-Konto der zugelassenen Gmail-Adresse an und geben Sie die Haus-PIN ein. Fragen Sie den Eigentümer vertraulich danach. Wählen Sie bei mehreren Häusern vor der PIN-Eingabe das richtige Haus aus.
 
 | Rolle | Kann | Kann nicht |
 |---|---|---|
-| Eigentümer des Hauses | Das eigene Haus steuern und konfigurieren, Personen einladen und entfernen | Andere Häuser sehen oder die gesamte Installation verwalten, wenn er nicht auch Administrator ist |
-| Eingeladenes Familienmitglied | Nur gewährte Geräte und Aktionen verwenden | Technische Einstellungen ändern, andere einladen, sehen, was ihm nicht zugewiesen ist |
+| Eigentümer des Hauses | Konfiguration und Benutzerverwaltung | Andere Häuser sehen oder die gesamte Installation verwalten, wenn er nicht auch Administrator ist |
+| Unterbenutzer | Freigegebene Plugins und persönliche Einstellungen | Konfiguration und Benutzerverwaltung |
 | Installateur des Hauses | Reduzierte und maskierte technische Ansicht eines einzigen Hauses, wenige erlaubte Parameter, Diagnose innerhalb des Rahmens | Die Plattform verwalten, Benutzer verwalten, Zugangsdaten im Klartext lesen, andere Häuser sehen |
 | Administrator der Installation | Projekte, Registrierung, lokale Dokumente, Aktualisierungen, Benutzer in administrativer Form | Häuser betreten, Kameras ansehen oder Geräte steuern ohne eine Rolle in diesem Haus |
 
-Gute Praktiken für den Eigentümer: Lade nur die echte Google-Adresse der Person ein; gewähre zuerst das Lesen und dann etwaige Steuerungen; gewähre für Tore und sensible Aktuatoren die Steuerung nur denen, die sie wirklich brauchen; autorisiere den Installateur für die notwendige Zeit und das notwendige Haus und entferne den Zugriff nach Abschluss der Arbeit; überprüfe regelmäßig Mitglieder und Installateure. Der Widerruf verhindert nachfolgende Zugriffe, aber ein vor dem Widerruf bereits vom Gerät akzeptierter Befehl ist möglicherweise nicht zurückzuziehen.
+Aktivieren Sie nur benötigte Plugins. Sind beispielsweise Tore aktiviert und Garagentore deaktiviert, kann die Person die Tore bedienen, aber die Garage nicht öffnen. Ein für das Haus deaktiviertes Plugin bleibt gesperrt. Prüfen Sie die Rechte nach der Umstellung und beim Hinzufügen von Geräten zu einem Plugin.
 
 Es gibt keine Support-Rolle mit Zugriff auf die Häuser: Es gibt eine konfigurierbare lokale Support-E-Mail und, wenn nötig, einen vom Eigentümer für ein bestimmtes Haus autorisierten Installateur.
 
@@ -78,4 +78,3 @@ Die Kenntnisnahme des Datenschutzes und die Annahme der Bedingungen sind von der
 - PIN, Passwörter, Einmalcodes und Zugangsdaten der Hersteller oder des Rekorders;
 - Schutzschlüssel, Sicherungskopien und vollständige Exporte von Benutzern oder Annahmenachweisen;
 - Bilder, Aufzeichnungen und Diagnoseberichte an öffentlichen Orten: Auch von Geheimnissen bereinigt können sie Uhrzeiten, Namen und Verläufe enthalten;
-- den Zugang zum Haus mit nicht autorisierten Personen, auch „nur für einen Moment“: Erstelle eine begrenzte und widerrufbare Einladung.

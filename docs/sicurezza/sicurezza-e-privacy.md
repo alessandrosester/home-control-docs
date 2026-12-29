@@ -16,7 +16,7 @@ Non è un allarme certificato, un servizio di emergenza, un sistema antincendio 
 |---|---|
 | Account Google verificato | Stabilisce chi è la persona; un invito inoltrato o un indirizzo dichiarato non bastano |
 | PIN della casa | Dopo l'accesso Google, prima di vedere i dati della casa; per familiari e installatori vale il PIN della casa del proprietario |
-| Appartenenza e permessi | Inviti personali, per dispositivi e azioni precisi: negato, sola lettura o impulso |
+| Appartenenza e permessi | Plugin autorizzati e preferenze personali |
 | Conferme per azioni sensibili | Concessioni, rimozioni e operazioni delicate possono richiedere PIN e una nuova verifica Google recente |
 | Sessione Admin separata | L'amministrazione dell'installazione è distinta dall'area casa e non concede accesso alle case |
 | Collegamento app verificato | L'app Android confronta l'impronta di collegamento fornita dall'amministratore prima di fidarsi di una sede |
@@ -34,16 +34,16 @@ Cambiare casa invalida la prova PIN precedente. Se una casa viene revocata, si t
 
 ## Permessi minimi e revocabili
 
-Ogni accesso aggiuntivo nasce da un invito o da una concessione precisa e può essere disattivato o rimosso. In caso di dubbio su appartenenza, ruolo, scadenza o autorizzazione, l'operazione viene rifiutata.
+Accedi con l’account Google corrispondente al Gmail autorizzato e inserisci il PIN della casa. Chiedi il PIN al proprietario in privato. Se hai accesso a più case, seleziona quella giusta prima di inserire il PIN.
 
 | Ruolo | Può | Non può |
 |---|---|---|
-| Proprietario della casa | Comandare e configurare la propria casa, invitare e rimuovere persone | Vedere altre case o amministrare l'intera installazione, se non è anche amministratore |
-| Familiare invitato | Usare solo dispositivi e azioni concessi | Modificare impostazioni tecniche, invitare altri, vedere ciò che non gli è assegnato |
+| Proprietario della casa | Configurazione e gestione degli utenti | Vedere altre case o amministrare l'intera installazione, se non è anche amministratore |
+| Subutente | Plugin autorizzati e preferenze personali | Configurazione e gestione degli utenti |
 | Installatore della casa | Vista tecnica ridotta e mascherata di una sola casa, pochi parametri consentiti, diagnostica nel perimetro | Amministrare la piattaforma, gestire utenti, leggere credenziali in chiaro, vedere altre case |
 | Amministratore dell'installazione | Progetti, registrazione, documenti locali, aggiornamenti, utenti in forma amministrativa | Entrare nelle case, guardare telecamere o comandare dispositivi senza un ruolo in quella casa |
 
-Buone pratiche per il proprietario: invita solo l'indirizzo Google reale della persona; concedi prima la lettura e poi eventuali comandi; per cancelli e attuatori sensibili concedi il comando solo a chi ne ha davvero bisogno; autorizza l'installatore per il tempo e la casa necessari e rimuovi l'accesso a lavoro finito; ricontrolla periodicamente membri e installatori. La revoca impedisce gli accessi successivi, ma un comando già accettato dal dispositivo prima della revoca potrebbe non essere ritirabile.
+Abilita solo i plugin necessari. Per esempio, con Cancelli attivo e Basculanti spento, la persona può usare i cancelli ma non aprire il garage. Un plugin disattivato nella casa resta indisponibile. Controlla i permessi dopo la migrazione e quando aggiungi dispositivi a un plugin.
 
 Non esiste un ruolo di supporto con accesso alle case: esiste un'email di supporto locale configurabile e, se serve, un installatore autorizzato dal proprietario per una specifica casa.
 
@@ -78,4 +78,3 @@ Presa visione della privacy e accettazione delle condizioni sono separate dal co
 - PIN, password, codici monouso e credenziali dei produttori o del registratore;
 - chiavi di protezione, copie di sicurezza ed esportazioni complete di utenti o prove di accettazione;
 - immagini, registrazioni e rapporti diagnostici in luoghi pubblici: anche ripuliti dai segreti, possono contenere orari, nomi e cronologie;
-- l'accesso alla casa con persone non autorizzate, anche «solo per un momento»: crea un invito limitato e revocabile.

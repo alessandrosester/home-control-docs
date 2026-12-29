@@ -16,7 +16,7 @@ Ce n'est ni une alarme certifiée, ni un service d'urgence, ni un système anti-
 |---|---|
 | Compte Google vérifié | Établit l'identité de la personne ; une invitation transférée ou une adresse déclarée ne suffisent pas |
 | PIN de la maison | Après la connexion Google, avant de voir les données de la maison ; pour les membres de la famille et les installateurs, c'est le PIN de la maison du propriétaire qui s'applique |
-| Appartenance et autorisations | Invitations personnelles, pour des appareils et des actions précis : refusé, lecture seule ou impulsion |
+| Appartenance et autorisations | Plugins autorisés et préférences personnelles |
 | Confirmations pour les actions sensibles | Les octrois, les retraits et les opérations délicates peuvent exiger le PIN et une nouvelle vérification Google récente |
 | Session Admin séparée | L'administration de l'installation est distincte de l'espace maison et n'accorde pas l'accès aux maisons |
 | Connexion de l'application vérifiée | L'application Android compare l'empreinte de connexion fournie par l'administrateur avant de faire confiance à un site |
@@ -34,16 +34,16 @@ Changer de maison invalide la preuve PIN précédente. Si l'accès à une maison
 
 ## Autorisations minimales et révocables
 
-Chaque accès supplémentaire naît d'une invitation ou d'un octroi précis et peut être désactivé ou retiré. En cas de doute sur l'appartenance, le rôle, l'expiration ou l'autorisation, l'opération est refusée.
+Connectez-vous avec le compte Google correspondant à l’adresse Gmail autorisée et saisissez le PIN du logement. Demandez-le en privé au propriétaire. Si vous avez accès à plusieurs logements, sélectionnez le bon avant de saisir le PIN.
 
 | Rôle | Peut | Ne peut pas |
 |---|---|---|
-| Propriétaire de la maison | Commander et configurer sa propre maison, inviter et retirer des personnes | Voir d'autres maisons ou administrer l'ensemble de l'installation, s'il n'est pas aussi administrateur |
-| Membre de la famille invité | Utiliser uniquement les appareils et les actions accordés | Modifier les paramètres techniques, inviter d'autres personnes, voir ce qui ne lui est pas attribué |
+| Propriétaire de la maison | Configuration et gestion des utilisateurs | Voir d'autres maisons ou administrer l'ensemble de l'installation, s'il n'est pas aussi administrateur |
+| Sous-utilisateur | Plugins autorisés et préférences personnelles | Configuration et gestion des utilisateurs |
 | Installateur de la maison | Vue technique réduite et masquée d'une seule maison, quelques paramètres autorisés, diagnostic dans le périmètre | Administrer la plateforme, gérer les utilisateurs, lire les identifiants en clair, voir d'autres maisons |
 | Administrateur de l'installation | Projets, inscription, documents locaux, mises à jour, utilisateurs sous forme administrative | Entrer dans les maisons, regarder les caméras ou commander des appareils sans un rôle dans cette maison |
 
-Bonnes pratiques pour le propriétaire : n'invitez que l'adresse Google réelle de la personne ; accordez d'abord la lecture, puis les éventuelles commandes ; pour les portails et les actionneurs sensibles, n'accordez la commande qu'à ceux qui en ont vraiment besoin ; autorisez l'installateur pour la durée et la maison nécessaires et retirez l'accès une fois le travail terminé ; revérifiez périodiquement les membres et les installateurs. La révocation empêche les accès ultérieurs, mais une commande déjà acceptée par l'appareil avant la révocation pourrait ne pas pouvoir être retirée.
+Activez uniquement les plugins nécessaires. Par exemple, avec les portails activés et les portes de garage désactivées, la personne peut actionner les portails sans ouvrir le garage. Un plugin désactivé pour le logement reste indisponible. Vérifiez les droits après la migration et lors de l’ajout d’appareils à un plugin.
 
 Il n'existe pas de rôle d'assistance ayant accès aux maisons : il existe une adresse e-mail d'assistance locale configurable et, si nécessaire, un installateur autorisé par le propriétaire pour une maison précise.
 
@@ -78,4 +78,3 @@ La prise de connaissance de la politique de confidentialité et l'acceptation de
 - PIN, mots de passe, codes à usage unique et identifiants des fabricants ou de l'enregistreur ;
 - clés de protection, copies de sauvegarde et exportations complètes d'utilisateurs ou de preuves d'acceptation ;
 - images, enregistrements et rapports de diagnostic dans des lieux publics : même nettoyés des secrets, ils peuvent contenir des horaires, des noms et des historiques ;
-- l'accès à la maison avec des personnes non autorisées, même « juste pour un moment » : créez une invitation limitée et révocable.

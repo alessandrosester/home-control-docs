@@ -18,8 +18,8 @@ Work by elimination, from the simplest to the most specific, and note the time a
 |---|---|
 | Network unavailable screen | Check the device's Wi-Fi or mobile data; wait for automatic reconnection and use **Retry**. Commands remain blocked until the network returns, to avoid commands sent into the void |
 | Google sign-in does not complete | Use the same authorised account; in the Android app the authorisation request expires after a few minutes, so repeat from the sign-in button in the external browser |
-| PIN rejected | Check that you are in the right home: when changing home, the PIN for that home is required. For a guest, the PIN of the owner's home applies |
-| Home no longer visible | The invitation may have expired, been deactivated or removed: ask the owner, do not look for alternative access |
+| PIN rejected | Sign in with the Google account matching the authorized Gmail address and enter the home PIN. Ask the owner for the PIN privately. If you have access to several homes, select the correct one before entering its PIN. |
+| Home no longer visible | The dashboard shows authorized plugins with available devices or features. If it is empty, check your account and ask the owner to check the plugins. You can change your language, theme and notification preferences. The owner manages the home configuration. |
 | App connection to confirm | Compare the connection fingerprint shown by the app with the one provided by the administrator before confirming; never connect to addresses received from strangers |
 
 ### Plugins and offline devices

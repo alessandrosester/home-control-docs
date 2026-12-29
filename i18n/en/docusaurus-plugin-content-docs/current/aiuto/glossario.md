@@ -11,8 +11,8 @@ sidebar_position: 3
 | **Installation** | The whole Home Control environment operated by an administrator: projects, registration, local documents and updates. It is distinct from individual homes |
 | **Home / project** | A single dwelling with its own devices, map, integrations, images and notifications. Access to one home does not give access to others |
 | **Project identifier** | A stable number that identifies a home. It is not a password and does not grant access |
-| **Owner** | The person responsible for a home: commands, configuration, invitations and removals in their own home |
-| **Family member / guest** | A person with limited access to devices and actions granted by the owner; they are not a second owner |
+| **Owner** | Configuration and user management |
+| **Sub-user** | Authorized plugins and personal preferences |
 | **Installer** | A technician authorised for a single home, with a reduced and masked view and few permitted parameters |
 | **Administrator** | Whoever operates the whole installation from the Admin panel, without implicit access to homes |
 | **Area** | A customisable dashboard group, for example Gates, Overhead doors, Thermostat, Cameras, Burglar alarm, Lights, Other devices, Clock and weather. Home Control organises by areas, not by rooms |

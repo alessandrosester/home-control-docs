@@ -18,8 +18,8 @@ Arbeite durch Ausschluss, vom Einfachsten zum Spezifischsten, und notiere Uhrzei
 |---|---|
 | Bildschirm „Netzwerk nicht verfügbar“ | Prüfe WLAN oder mobile Daten des Geräts; warte auf die automatische erneute Verbindung und verwende **Erneut versuchen**. Die Befehle bleiben gesperrt, solange das Netzwerk nicht zurückkehrt, um Befehle ins Leere zu vermeiden |
 | Google-Zugang wird nicht abgeschlossen | Verwende dasselbe autorisierte Konto; in der Android-App läuft die Genehmigungsanfrage nach wenigen Minuten ab, wiederhole sie daher über die Anmeldeschaltfläche im externen Browser |
-| PIN abgelehnt | Prüfe, ob du im richtigen Haus bist: Beim Wechsel des Hauses ist die PIN dieses Hauses erforderlich. Für einen Eingeladenen gilt die Haus-PIN des Eigentümers |
-| Haus nicht mehr sichtbar | Die Einladung kann abgelaufen, deaktiviert oder entfernt sein: Frage den Eigentümer, suche keine alternativen Zugänge |
+| PIN abgelehnt | Melden Sie sich mit dem Google-Konto der zugelassenen Gmail-Adresse an und geben Sie die Haus-PIN ein. Fragen Sie den Eigentümer vertraulich danach. Wählen Sie bei mehreren Häusern vor der PIN-Eingabe das richtige Haus aus. |
+| Haus nicht mehr sichtbar | Das Dashboard zeigt freigegebene Plugins mit verfügbaren Geräten oder Funktionen. Prüfen Sie bei leerem Dashboard Ihr Konto und bitten Sie den Eigentümer, die Plugins zu prüfen. Sprache, Design und Benachrichtigungen können Sie selbst anpassen. Der Eigentümer verwaltet die Hauskonfiguration. |
 | App-Verbindung zu bestätigen | Vergleiche den von der App angezeigten Verbindungsabdruck mit dem vom Administrator bereitgestellten, bevor du bestätigst; verbinde dich niemals mit Adressen, die du von Unbekannten erhalten hast |
 
 ### Plugins und Geräte offline

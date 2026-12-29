@@ -20,7 +20,7 @@ Before the tabs, a mandatory legal screen may appear, when you need to read or a
 | Marketing checkbox | Optional and separate: it does not condition essential use |
 | **Continue** button | Records the choices and, if complete, opens the panel |
 
-There are six tabs: **General, Database, Projects, Users, Legal documents, Updates**. Some items only appear when the relevant function is active in the installation: public registration, generalised delegations and other closed functions or functions being verified must not be promised as available.
+The **Blacklist** tab shows denied Google sign-ins. See [Access and roles](../primi-passi/accesso-e-ruoli.md) to unblock an account.
 
 ## General tab
 
@@ -78,24 +78,19 @@ Always test before updating, keep the previous parameters and a verified backup 
 
 ### Preparation and registration
 
-Registration of new projects is **closed by default** and, in many installations, remains closed or controlled until distribution is announced. Do not present it as available if the switch is not active.
+Public registration is closed. Owners add household members in the user section of Settings.
 
 | Control | Effect |
 |---|---|
 | **Prepare projects structure** button | Visible only when needed on an existing installation: prepares the structure for multiple projects in an additive way, preserving the data; it does not open registration and does not transfer ownership |
 | **Cancel** / **Apply** buttons in the confirmation | Cancel or apply the preparation |
-| Registration status text | Says whether registration is open or closed |
-| **Allow public registration** switch | Opens or closes new projects on this installation; it remains disabled until the required legal documents are published. Switching it off does not delete existing projects |
 
-Each newly registered person, when registration is active, receives an empty, separate home, with no devices or content copied from others, and does not become an administrator.
-
-### Mode and authorised addresses
+### Authorized addresses
 
 This part only appears when the authorised addresses policy is present.
 
 | Control | Effect |
 |---|---|
-| **Mode** menu | Chooses between **Open registration** and **Authorised addresses only** |
 | **Email** field | Google address to authorise; required |
 | **Expiry** field | Date after which the authorisation is no longer valid; required |
 | **Time zone** field | Time zone with which to interpret the expiry; required |
@@ -154,7 +149,7 @@ This manages the **local** documents of the installation. The author's official 
 | **Save draft** button | Saves without publishing |
 | **Publish** button | Makes the new version current; previous versions and historical acceptances remain immutable |
 
-Complete, published privacy policy and terms are required before opening registration; marketing remains optional for the user. A substantial change may require reading or accepting again. If the templates do not correctly describe the installation, stop and have them reviewed by a professional.
+Marketing consent remains optional.
 
 ### Acceptance evidence
 

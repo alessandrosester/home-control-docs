@@ -20,7 +20,7 @@ Vor den Registerkarten kann ein verpflichtender rechtlicher Bildschirm erscheine
 | Kontrollkästchen Marketing | Optional und getrennt: Es bedingt die wesentliche Nutzung nicht |
 | Schaltfläche **Weiter** | Zeichnet die Auswahl auf und öffnet, wenn sie vollständig ist, den Bereich |
 
-Die Registerkarten sind sechs: **Allgemein, Datenbank, Projekte, Benutzer, Rechtsdokumente, Aktualisierungen**. Einige Einträge erscheinen nur, wenn die jeweilige Funktion in der Installation aktiv ist: Öffentliche Registrierung, verallgemeinerte Delegationen und andere geschlossene oder in Prüfung befindliche Funktionen dürfen nicht als verfügbar versprochen werden.
+Die **Sperrliste** zeigt abgelehnte Google-Anmeldungen. Zum Entsperren siehe [Zugang und Rollen](../primi-passi/accesso-e-ruoli.md).
 
 ## Registerkarte Allgemein
 
@@ -78,24 +78,19 @@ Teste immer, bevor du aktualisierst, halte die vorherigen Parameter und eine gep
 
 ### Vorbereitung und Registrierung
 
-Die Registrierung neuer Projekte ist **standardmäßig geschlossen** und bleibt in vielen Installationen geschlossen oder kontrolliert, solange die Verteilung nicht angekündigt ist. Stelle sie nicht als verfügbar dar, wenn der Schalter nicht aktiv ist.
+Die öffentliche Registrierung ist geschlossen. Eigentümer fügen Haushaltsmitglieder in den Einstellungen hinzu.
 
 | Steuerelement | Wirkung |
 |---|---|
 | Schaltfläche **Projektstruktur vorbereiten** | Nur sichtbar, wenn sie bei einer bestehenden Installation erforderlich ist: Sie bereitet die Struktur für mehrere Projekte in additiver Weise vor und bewahrt die Daten; sie öffnet die Registrierung nicht und überträgt kein Eigentum |
 | Schaltflächen **Abbrechen** / **Anwenden** in der Bestätigung | Brechen die Vorbereitung ab oder wenden sie an |
-| Statustext der Registrierung | Sagt, ob die Registrierung offen oder geschlossen ist |
-| Schalter **Öffentliche Registrierung erlauben** | Öffnet oder schließt neue Projekte auf dieser Installation; er bleibt deaktiviert, solange die erforderlichen Rechtsdokumente nicht veröffentlicht sind. Durch Ausschalten werden bestehende Projekte nicht gelöscht |
 
-Jede neu registrierte Person erhält, wenn die Registrierung aktiv ist, ein leeres und getrenntes Haus, ohne von anderen kopierte Geräte oder Inhalte, und wird nicht Administrator.
-
-### Modus und autorisierte Adressen
+### Freigegebene Adressen
 
 Dieser Teil erscheint nur, wenn die Richtlinie der autorisierten Adressen vorhanden ist.
 
 | Steuerelement | Wirkung |
 |---|---|
-| Menü **Modus** | Wählt zwischen **Offene Registrierung** und **Nur autorisierte Adressen** |
 | Feld **E-Mail** | Zu autorisierende Google-Adresse; Pflichtfeld |
 | Feld **Frist** | Datum, nach dem die Genehmigung nicht mehr gilt; Pflichtfeld |
 | Feld **Zeitzone** | Zeitzone, mit der die Frist zu interpretieren ist; Pflichtfeld |
@@ -154,7 +149,7 @@ Sie verwaltet die **lokalen** Dokumente der Installation. Die offiziellen Dokume
 | Schaltfläche **Entwurf speichern** | Speichert, ohne zu veröffentlichen |
 | Schaltfläche **Veröffentlichen** | Macht die neue Version zur aktuellen; vorherige Versionen und historische Annahmen bleiben unveränderlich |
 
-Vollständige und veröffentlichte Datenschutz- und Bedingungsdokumente sind erforderlich, bevor die Registrierung geöffnet wird; Marketing bleibt für den Benutzer optional. Eine wesentliche Änderung kann eine erneute Kenntnisnahme oder Annahme erfordern. Wenn die Vorlagen die Installation nicht korrekt beschreiben, halte an und lass sie von einem Fachmann prüfen.
+Die Zustimmung zu Marketing bleibt freiwillig.
 
 ### Annahmebeweise
 

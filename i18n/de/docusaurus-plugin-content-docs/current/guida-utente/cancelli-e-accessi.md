@@ -19,7 +19,6 @@ Ein Impuls bewegt einen realen Zugang. Vergewissere dich vor der Fernsteuerung, 
 | Runde Taste mit Name und Symbol | Sendet einen Impuls an dieses Tor oder Schwingtor | Wird während des Sendens und bei unzuverlässigem Status deaktiviert; ein zweiter Impuls wird nicht in eine Warteschlange gestellt |
 | ✕ Schließen auf der Vorschau | Schließt die vergrößerte Kamera nach dem Impuls | Die Vorschau hat einen Countdown und schließt sich von selbst |
 | Kleine Box (Sensor, falls vorhanden) | Zeigt Kontakt Offen/Geschlossen/Unbekannt, Helligkeit, Akku und Neigung | Nur lesend, höchstens ein Sensor im Bereich Tore; weist darauf hin, wenn die Messung alt ist |
-| Status lesen | Liest den Status für Geräte im Nur-Lese-Modus erneut | Für Gäste ohne Steuerungsberechtigung |
 
 Ist dem Gerät eine Kamera zugeordnet, wird diese Kamera nach einem bestätigten Impuls im Bereich Kameras für die vom Eigentümer gewählte Zeit vergrößert — von 5 bis 60 Sekunden —, sodass du den Zugang in Bewegung sehen kannst. Das ist eine visuelle Hilfe, kein Nachweis des Schließens.
 
@@ -37,9 +36,9 @@ Für eine programmierte Kontrolle zu festgelegten Zeiten gibt es die visuelle Pr
 
 ## Berechtigungen und Nutzung durch andere
 
-- Der Eigentümer entscheidet für jeden Gast und jeden Zugang zwischen Verweigern, nur Lesen und Impuls. Gewähre den Impuls nur denen, die ihn wirklich brauchen.
+- Aktivieren Sie nur benötigte Plugins. Sind beispielsweise Tore aktiviert und Garagentore deaktiviert, kann die Person die Tore bedienen, aber die Garage nicht öffnen. Ein für das Haus deaktiviertes Plugin bleibt gesperrt. Prüfen Sie die Rechte nach der Umstellung und beim Hinzufügen von Geräten zu einem Plugin.
 - Der Installateur steuert die Zugänge nur, wenn ihm dies ausdrücklich gewährt wurde.
-- Die Nutzung aus dem Auto wird geprüft und ist als allgemeine Funktion **noch nicht verfügbar**: Verlasse dich nicht darauf, um ins Haus zu gelangen.
+- Für Unterbenutzer übernimmt Android Auto automatisch die Plugin-Rechte. Es gibt keinen zusätzlichen Schalter. Entzieht der Eigentümer eine Freigabe, entfallen die zugehörigen Befehle.
 
 ## Wenn der Befehl nicht startet
 

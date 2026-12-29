@@ -8,6 +8,16 @@ sidebar_position: 4
 
 Si aprono con la **pressione prolungata del tasto Volume +** dalla dashboard (con eventuale sblocco prima, se il salvaschermo protetto è attivo).
 
+:::note
+Home Control Web 1.7.38 · Android 1.3.16
+:::
+
+La dashboard mostra solo i plugin autorizzati con dispositivi o funzioni disponibili. Se è vuota, verifica l’account e chiedi al proprietario di controllare i plugin. Puoi cambiare lingua, tema e notifiche personali. La configurazione della casa resta al proprietario.
+
+Nelle impostazioni dell’app puoi attivare lo sblocco biometrico per questo account, questa casa e questo dispositivo. Android accetta le biometrie registrate sul dispositivo. Su un telefono condiviso usa il PIN se altre persone hanno registrato un’impronta. Dopo una modifica del PIN o delle impronte può servire una nuova attivazione.
+
+## Proprietario
+
 La barra superiore è fissa: mostra il nome dell'app con la versione installata e due pulsanti.
 
 | Pulsante | Effetto |

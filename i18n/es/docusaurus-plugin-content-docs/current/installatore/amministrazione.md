@@ -20,7 +20,7 @@ Antes de las pestañas puede aparecer una pantalla legal obligatoria, cuando deb
 | Casilla de marketing | Opcional y separada: no condiciona el uso esencial |
 | Botón **Continuar** | Registra las elecciones y, si están completas, abre el panel |
 
-Las pestañas son seis: **General, Base de datos, Proyectos, Usuarios, Documentos legales, Actualizaciones**. Algunas opciones aparecen solo cuando la función correspondiente está activa en la instalación: el registro público, las delegaciones generalizadas y otras funciones cerradas o en verificación no deben prometerse como disponibles.
+La **Lista negra** muestra los accesos de Google denegados. Para desbloquear una cuenta, consulta [Acceso y roles](../primi-passi/accesso-e-ruoli.md).
 
 ## Pestaña General
 
@@ -78,24 +78,19 @@ Prueba siempre antes de actualizar, ten a mano los parámetros anteriores y una 
 
 ### Preparación y registro
 
-El registro de nuevos proyectos está **cerrado por defecto** y, en muchas instalaciones, permanece cerrado o controlado hasta que se anuncie la distribución. No lo presentes como disponible si el interruptor no está activo.
+El registro público está cerrado. El propietario añade a los miembros de la casa desde los ajustes.
 
 | Control | Efecto |
 |---|---|
 | Botón **Preparar estructura de proyectos** | Visible solo cuando hace falta en una instalación existente: prepara de forma aditiva la estructura para varios proyectos, preservando los datos; no abre el registro ni transfiere la propiedad |
 | Botones **Cancelar** / **Aplicar** en la confirmación | Cancelan o aplican la preparación |
-| Texto de estado del registro | Dice si el registro está abierto o cerrado |
-| Interruptor **Permitir registro público** | Abre o cierra nuevos proyectos en esta instalación; permanece desactivado hasta que los documentos legales requeridos estén publicados. Al apagarlo, los proyectos existentes no se borran |
 
-Cada nuevo registrado, cuando el registro está activo, recibe una casa vacía y separada, sin dispositivos ni contenidos copiados de otros, y no se convierte en administrador.
-
-### Modo y direcciones autorizadas
+### Direcciones autorizadas
 
 Esta parte aparece solo cuando está presente la política de direcciones autorizadas.
 
 | Control | Efecto |
 |---|---|
-| Menú **Modo** | Elige entre **Registro abierto** y **Solo direcciones autorizadas** |
 | Campo **Correo electrónico** | Dirección de Google que hay que autorizar; obligatorio |
 | Campo **Vencimiento** | Fecha a partir de la cual la autorización ya no es válida; obligatorio |
 | Campo **Zona horaria** | Zona con la que interpretar el vencimiento; obligatorio |
@@ -154,7 +149,7 @@ Gestiona los documentos **locales** de la instalación. Los documentos oficiales
 | Botón **Guardar borrador** | Guarda sin publicar |
 | Botón **Publicar** | Hace vigente la nueva versión; las versiones anteriores y las aceptaciones históricas permanecen inmutables |
 
-La privacidad y las condiciones completas y publicadas son necesarias antes de abrir el registro; el marketing sigue siendo opcional para el usuario. Una modificación sustancial puede requerir una nueva lectura o aceptación. Si las plantillas no describen correctamente la instalación, detente y haz que un profesional las revise.
+El consentimiento de marketing sigue siendo opcional.
 
 ### Pruebas de aceptación
 
