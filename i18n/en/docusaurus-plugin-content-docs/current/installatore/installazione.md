@@ -39,6 +39,17 @@ Before starting, the operator preparing the installation must have set up:
 
 If even one of these elements is missing, do not start. A reachable installation page does not mean that anyone can claim the installation: without a valid one-time code, the procedure does not continue.
 
+## Preparation from the browser
+
+From Web 1.7.50 no command line or server settings are needed.
+
+1. Upload the contents of the package’s `webroot` folder to the public folder of your hosting.
+2. Open the site. The first page checks PHP, extensions, HTTPS and folders and says what is missing.
+3. Press the button to create the private folder beside the public one.
+4. With the hosting file manager open `setup-code.php` in the private folder, copy the code and paste it in the page. The code proves that the hosting is yours.
+
+If the hosting does not allow a folder beside the public one, an operator must prepare the installation.
+
 ## Guided procedure in seven steps
 
 The procedure always shows which step you are on and reports errors generically, without exposing private data. The interface is provided in Italian, English, French, Spanish and German.
@@ -143,6 +154,10 @@ In steps 3 to 6, the **Verify Google again** button is present. It returns to st
 | Interruption during start-up | Do not delete data or configurations in order to retry: diagnosis and local restore by the operator are required |
 | Database not empty or not suitable | Stop: a dedicated, empty database, prepared by the operator, is required |
 | Local documents not suitable | Stop and have them reviewed before publishing them |
+
+## Turn on notifications
+
+Notifications travel through a central service run by the author of Home Control. Open Admin, **Notifications** tab, and copy the request code. Send it to the author: you receive an activation code valid only for your installation. Paste it in the same page. Then sign in from the Android app on each phone and allow notifications.
 
 ## Immediately after installation
 

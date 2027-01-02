@@ -7,7 +7,7 @@ sidebar_position: 4
 # Users and sharing
 
 :::note
-Home Control Web 1.7.38 · Android 1.3.16
+Home Control Web 1.7.50 · Android 1.3.25
 :::
 
 ## Owner
@@ -31,6 +31,10 @@ Preferences apply to the current account and device. Check the phone and tablet 
 For sub-users, Android Auto follows plugin permissions automatically. No separate switch is required. When the owner revokes a plugin its commands become unavailable.
 
 In app settings you can enable biometric unlock for this account, home and device. Android accepts biometrics enrolled on the device. On a shared phone, use the PIN if others have enrolled fingerprints. A new PIN or changed fingerprints may require re-enrollment.
+
+## Additional homes
+
+Each home has its own sub-users. Select the home in the dashboard, then open **Settings → Sub-users** and add the Gmail address. The person sees only the devices, cameras and notifications of that home. The PIN is the household one, the same in all your homes. If you delete an additional home, its sub-users lose access immediately.
 
 ## Home sharing and installer role
 

@@ -7,7 +7,7 @@ sidebar_position: 4
 # Benutzer und Freigaben
 
 :::note
-Home Control Web 1.7.38 · Android 1.3.16
+Home Control Web 1.7.50 · Android 1.3.25
 :::
 
 ## Eigentümer
@@ -31,6 +31,10 @@ Die Einstellungen gelten für das aktuelle Konto und Gerät. Prüfen Sie Telefon
 Für Unterbenutzer übernimmt Android Auto automatisch die Plugin-Rechte. Es gibt keinen zusätzlichen Schalter. Entzieht der Eigentümer eine Freigabe, entfallen die zugehörigen Befehle.
 
 In den App-Einstellungen können Sie die biometrische Entsperrung für dieses Konto, Haus und Gerät aktivieren. Android akzeptiert die auf dem Gerät hinterlegten biometrischen Merkmale. Verwenden Sie bei gemeinsam genutzten Telefonen die PIN, wenn andere Personen Fingerabdrücke hinterlegt haben. Nach Änderungen an PIN oder Fingerabdrücken kann eine erneute Aktivierung erforderlich sein.
+
+## Weitere Häuser
+
+Jedes Haus hat eigene Unterbenutzer. Wählen Sie das Haus im Dashboard, öffnen Sie dann die **Einstellungen**, den Bereich der Unterbenutzer, und fügen Sie die Gmail-Adresse hinzu. Die Person sieht nur Geräte, Kameras und Benachrichtigungen dieses Hauses. Es gilt die Haushalts-PIN, dieselbe in allen Ihren Häusern. Wenn Sie ein weiteres Haus löschen, verlieren seine Unterbenutzer sofort den Zugriff.
 
 ## Freigabe des Zuhauses und Installateurrolle
 

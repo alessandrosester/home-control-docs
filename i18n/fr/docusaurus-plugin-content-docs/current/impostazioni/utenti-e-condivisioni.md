@@ -7,7 +7,7 @@ sidebar_position: 4
 # Utilisateurs et partages
 
 :::note
-Home Control Web 1.7.38 · Android 1.3.16
+Home Control Web 1.7.50 · Android 1.3.25
 :::
 
 ## Propriétaire
@@ -31,6 +31,10 @@ Les préférences concernent le compte et l’appareil utilisés. Vérifiez sép
 Pour les sous-utilisateurs, Android Auto suit automatiquement les droits des plugins. Aucun interrupteur supplémentaire n’est nécessaire. Si le propriétaire retire un plugin, ses commandes deviennent indisponibles.
 
 Dans les paramètres de l’application, activez le déverrouillage biométrique pour ce compte, ce logement et cet appareil. Android accepte les données biométriques enregistrées sur l’appareil. Sur un téléphone partagé, utilisez le PIN si d’autres personnes ont enregistré leurs empreintes. Après modification du PIN ou des empreintes, une nouvelle activation peut être nécessaire.
+
+## Maisons supplémentaires
+
+Chaque maison a ses propres sous-utilisateurs. Sélectionnez la maison dans le tableau de bord, ouvrez les sous-utilisateurs dans les **Paramètres** et ajoutez l’adresse Gmail. La personne ne voit que les appareils, les caméras et les notifications de cette maison. Le code PIN est celui du foyer, le même dans toutes vos maisons. Si vous supprimez une maison supplémentaire, ses sous-utilisateurs perdent immédiatement l’accès.
 
 ## Partage de la maison et rôle d'installateur
 

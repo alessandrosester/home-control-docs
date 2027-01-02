@@ -7,7 +7,7 @@ sidebar_position: 4
 # Usuarios y uso compartido
 
 :::note
-Home Control Web 1.7.38 · Android 1.3.16
+Home Control Web 1.7.50 · Android 1.3.25
 :::
 
 ## Propietario
@@ -31,6 +31,10 @@ Las preferencias corresponden a la cuenta y al dispositivo actuales. Comprueba e
 Para los subusuarios, Android Auto sigue automáticamente los permisos de los plugins. No hace falta otro interruptor. Si el propietario revoca un plugin, sus comandos dejan de estar disponibles.
 
 En los ajustes de la aplicación puedes activar el desbloqueo biométrico para esta cuenta, vivienda y dispositivo. Android acepta la biometría registrada en el dispositivo. Si otras personas han registrado huellas en un teléfono compartido, usa el PIN. Los cambios de PIN o de huellas pueden requerir una nueva activación.
+
+## Casas adicionales
+
+Cada casa tiene sus propios subusuarios. Selecciona la casa en el panel, abre los subusuarios en **Ajustes** y añade la dirección de Gmail. La persona solo ve los dispositivos, las cámaras y las notificaciones de esa casa. El PIN es el del hogar, el mismo en todas tus casas. Si eliminas una casa adicional, sus subusuarios pierden el acceso de inmediato.
 
 ## Uso compartido de la casa y rol instalador
 

@@ -7,7 +7,7 @@ sidebar_position: 4
 # Utenti e condivisioni
 
 :::note
-Home Control Web 1.7.38 · Android 1.3.16
+Home Control Web 1.7.50 · Android 1.3.25
 :::
 
 ## Proprietario
@@ -31,6 +31,10 @@ Le preferenze riguardano l’account e il dispositivo in uso. Verifica separatam
 Per un subutente Android Auto segue automaticamente i plugin autorizzati. Non serve un secondo interruttore. Se il proprietario revoca un plugin, i relativi comandi non sono più disponibili.
 
 Nelle impostazioni dell’app puoi attivare lo sblocco biometrico per questo account, questa casa e questo dispositivo. Android accetta le biometrie registrate sul dispositivo. Su un telefono condiviso usa il PIN se altre persone hanno registrato un’impronta. Dopo una modifica del PIN o delle impronte può servire una nuova attivazione.
+
+## Case aggiuntive
+
+Ogni casa ha i propri subutenti. Seleziona la casa dalla dashboard, poi apri **Impostazioni → Subutenti** e aggiungi l’indirizzo Gmail. La persona vede soltanto i dispositivi, le telecamere e le notifiche di quella casa. Il PIN è quello della famiglia, uguale in tutte le tue case. Se elimini una casa aggiuntiva, i suoi subutenti perdono subito l’accesso.
 
 ## Condivisione della casa e ruolo installatore
 
