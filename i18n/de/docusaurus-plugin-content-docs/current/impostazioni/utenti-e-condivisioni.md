@@ -7,7 +7,7 @@ sidebar_position: 4
 # Benutzer und Freigaben
 
 :::note
-Home Control Web 1.7.50 · Android 1.3.25
+Home Control Web 1.7.51 · Android 1.3.25
 :::
 
 ## Eigentümer
@@ -34,23 +34,18 @@ In den App-Einstellungen können Sie die biometrische Entsperrung für dieses Ko
 
 ## Weitere Häuser
 
-Jedes Haus hat eigene Unterbenutzer. Wählen Sie das Haus im Dashboard, öffnen Sie dann die **Einstellungen**, den Bereich der Unterbenutzer, und fügen Sie die Gmail-Adresse hinzu. Die Person sieht nur Geräte, Kameras und Benachrichtigungen dieses Hauses. Es gilt die Haushalts-PIN, dieselbe in allen Ihren Häusern. Wenn Sie ein weiteres Haus löschen, verlieren seine Unterbenutzer sofort den Zugriff.
+Jedes Haus hat eigene Unterbenutzer. Öffnen Sie die allgemeinen Einstellungen, wählen Sie das Haus unter **Häuser** und dann **Dashboard öffnen**. Öffnen Sie danach in den **Einstellungen** den Bereich der Unterbenutzer und fügen Sie die Gmail-Adresse hinzu. Die Person sieht nur Geräte, Kameras und Benachrichtigungen dieses Hauses. Es gilt die Haushalts-PIN, dieselbe in allen Ihren Häusern. Wenn Sie ein weiteres Haus löschen, verlieren seine Unterbenutzer sofort den Zugriff.
 
-## Freigabe des Zuhauses und Installateurrolle
+## Eigentum an einem Haus übertragen
 
-Wo die Verwaltung der Zuhause aktiv ist, findet der Eigentümer für jedes Zuhause seine eigene Rolle (Eigentümer, Installateur oder Gast) und die Verwaltungsschaltflächen. Die sichtbaren Einträge hängen von der Rolle und vom Einführungsstand der Funktion ab.
+Die Übertragung betrifft nur das gerade geöffnete Haus.
 
-| Bedienelement | Wirkung |
-| --- | --- |
-| **Konfiguration des Zuhauses** | Name des Zuhauses, Name des Dashboards, Zeitzone, Gerätebeschriftungen und Karteneditor. Für technische Rollen auch: Sekunden der Inaktivität (15–86400, voreingestellt 60), Helligkeit im Ruhezustand (0–100 %, voreingestellt 20), aktive Helligkeit (0–100 %, voreingestellt 70), Schalter **Vibration** und Schaltfläche **Anwenden**. |
-| **Mitglieder** | Liste der Mitglieder des Zuhauses. Mit Feld für die Bestätigungs-PIN, **Installateurrolle gewähren** und **Installateurrolle widerrufen** für jedes Mitglied. |
+1. Öffnen Sie das Haus und dann **Eigentum übertragen** in den allgemeinen Einstellungen. Geben Sie die Gmail-Adresse des neuen Eigentümers und Ihre PIN ein und wählen Sie **E-Mail-Einladung senden**. Ist kein E-Mail-Versand eingerichtet, erscheint ein Link zum Teilen.
+2. Der neue Eigentümer öffnet den Link und meldet sich innerhalb von sieben Tagen mit diesem Google-Konto an. Vor Ihrer Bestätigung sieht er nichts.
+3. Kehren Sie zur selben Seite zurück und wählen Sie **Bestätigen und übertragen**.
 
-Der Installateur darf nur für das Zuhause und die Dauer des Einsatzes autorisiert werden. Nach Abschluss der Arbeit deaktiviert oder entfernt der Eigentümer den Zugriff und prüft, dass keine wirksamen Gewährungen zurückbleiben. Der Installateur verwaltet die Plattform nicht, lädt keine anderen Benutzer ein und liest keine vertraulichen Daten im Klartext.
+Eine Google-Anmeldung aus den letzten 15 Minuten ist nötig. Erscheint der Hinweis, melden Sie sich ab, wieder an und versuchen Sie es erneut.
 
-## Übertragung des Zuhauses: noch nicht verfügbar
+Bei einem weiteren Haus gehen Name, Anordnung und Geräte über. Ihre Zugangsdaten, der Verlauf, die Aufnahmen, die Tablets und die Unterbenutzer dieses Hauses werden gelöscht. Der neue Eigentümer gibt eigene Zugangsdaten ein, verwendet die eigene PIN und fügt eigene Unterbenutzer hinzu.
 
-Die Übertragung des Eigentums am Zuhause an eine andere Person ist **in Vorbereitung und darf nicht als verfügbar angesehen werden**. Wo Einträge zur Übertragung erscheinen, dürfen sie nur verwendet werden, wenn die Funktion für deine Installation als aktiv angekündigt wurde.
-
-Zur Orientierung unterscheidet der vorgesehene Ablauf, wer sendet und wer empfängt, erfordert eine Bestätigung mit PIN, verwendet einen Code mit Ablauf und erlaubt es, ausstehende Angebote zu widerrufen. Persönliche Identität, PIN und Einstellungen werden nicht mit dem Zuhause übertragen: Der neue Eigentümer verwendet sein eigenes Konto und seine eigenen Einstellungen.
-
-Solange die Funktion nicht aktiv ist, wende dich, um zu ändern, wer ein Zuhause verwaltet, an den Support oder an den Installateur deines Vertrauens, statt Konten und PINs zu teilen.
+Das Haupthaus kann nur übertragen werden, wenn es das einzige ist. Der neue Eigentümer muss zuerst die Geräte neu verbinden.

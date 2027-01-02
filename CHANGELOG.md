@@ -5,6 +5,8 @@ software version increase.
 
 ## Unreleased
 
+- Documented ownership transfer and choosing the home from Settings, and removed the withdrawn house access section, in all five locales (Web 1.7.51).
+
 - Documented sub-users in additional homes, preparation from the browser and the notification link in all five locales (Web 1.7.50).
 
 - Documented denied Google sign-ins and operator unblocking in all five locales. Removed obsolete code-based access guidance from the sign-in page.

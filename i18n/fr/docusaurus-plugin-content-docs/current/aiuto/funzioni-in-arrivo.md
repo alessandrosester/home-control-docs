@@ -13,7 +13,7 @@ Certaines fonctions sont prévues ou en cours de vérification, mais **elles ne 
 | Inscription publique ouverte | Fermée par défaut ; lorsqu'elle est présente, elle est contrôlée par la personne qui gère l'installation. Elle n'est pas promise de manière générale |
 | Distribution autonome à des tiers | Non autorisée par ce wiki : installer pour d'autres personnes nécessite une autorisation explicite et des procédures vérifiées |
 | Délégations et installateur généralisés | Les invitations et les octrois complets pour chaque installation sont en cours de vérification ; n'utilisez que ce que le propriétaire de votre maison vous a effectivement accordé |
-| Transfert de propriété de la maison | Prévu mais pas encore disponible de manière générale ; l'identité, le PIN et les préférences personnelles ne seraient pas transférés et le matériel devrait être réassocié |
+| Transfert de propriété de la maison | Disponible depuis Web 1.7.51, voir [Utilisateurs et partages](../impostazioni/utenti-e-condivisioni.md) |
 | Transfert de l'administration générale | Opération distincte du transfert de la maison, elle aussi pas encore disponible de manière générale |
 | Android Auto | En préparation ou en cours de vérification selon l'installation : ne le considérez pas comme disponible tant qu'il n'est pas annoncé et autorisé sur votre téléphone, véhicule à l'arrêt |
 | Google Home | Simple prévision : ce n'est pas une intégration disponible |

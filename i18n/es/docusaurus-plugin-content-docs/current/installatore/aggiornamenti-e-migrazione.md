@@ -56,11 +56,9 @@ La migración es una operación del operador, no un botón para el usuario final
 
 Los identificadores de la instalación y del proyecto ayudan a reconocer la continuidad, pero por sí solos no conceden acceso ni prueban que una nueva sede sea de confianza. Si la verificación de continuidad falla, permanece en la configuración antigua y no envíes credenciales a la nueva sede.
 
-## Transferencia de una casa: con precaución
+## Transferencia de una casa
 
-La transferencia de propiedad de una casa y la de la administración general son dos operaciones separadas. Están predispuestas pero **todavía no disponibles de forma general**: esta wiki no las promete ni indica fechas. Hasta que se habiliten y se anuncien, no existe un procedimiento que seguir de forma autónoma.
-
-El comportamiento previsto, cuando se habilite, protege a ambas partes: invitación de un solo uso con vencimiento breve a un destinatario verificado, doble confirmación con verificación de Google y PIN mostrando la identidad y la casa, posibilidad de revocar antes de la aceptación, identificador y datos de la casa preservados, identidad, PIN, sesiones y preferencias personales del antiguo propietario no transferidos, invitaciones y autorizaciones anteriores revocadas, conexiones de hardware que hay que reasociar con las credenciales del nuevo propietario y credenciales históricas nunca entregadas en claro.
+El propietario transfiere la casa abierta desde los ajustes generales. Sigue [Usuarios y uso compartido](../impostazioni/utenti-e-condivisioni.md). La transferencia de la administración general es una operación aparte y aún no está disponible.
 
 ## Eliminaciones y cierre
 

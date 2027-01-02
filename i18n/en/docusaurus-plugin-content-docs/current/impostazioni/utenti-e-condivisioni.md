@@ -7,7 +7,7 @@ sidebar_position: 4
 # Users and sharing
 
 :::note
-Home Control Web 1.7.50 · Android 1.3.25
+Home Control Web 1.7.51 · Android 1.3.25
 :::
 
 ## Owner
@@ -34,23 +34,18 @@ In app settings you can enable biometric unlock for this account, home and devic
 
 ## Additional homes
 
-Each home has its own sub-users. Select the home in the dashboard, then open **Settings → Sub-users** and add the Gmail address. The person sees only the devices, cameras and notifications of that home. The PIN is the household one, the same in all your homes. If you delete an additional home, its sub-users lose access immediately.
+Each home has its own sub-users. Open **Settings → General**, choose the home under **Homes** and select **Open dashboard**. Then open **Settings → Sub-users** and add the Gmail address. The person sees only the devices, cameras and notifications of that home. The PIN is the household one, the same in all your homes. If you delete an additional home, its sub-users lose access immediately.
 
-## Home sharing and installer role
+## Transfer ownership of a home
 
-Where home management is active, the owner finds for each home their own role (Owner, Installer or Guest) and the management buttons. The visible items depend on the role and on the release status of the function.
+A transfer concerns only the home that is open at that moment.
 
-| Control | Effect |
-| --- | --- |
-| **Home configuration** | Home name, dashboard name, time zone, device labels and map editor. For technical roles also: seconds of inactivity (15–86400, default 60), idle brightness (0–100%, default 20), active brightness (0–100%, default 70), **Vibration** switch and **Apply** button. |
-| **Members** | List of home members. With a confirmation PIN field, **Grant installer role** and **Revoke installer role** for each member. |
+1. Open the home, then **Settings → General → Transfer ownership**. Enter the new owner’s Gmail address and your PIN, then select **Send email invitation**. If email is not configured, a link to share appears.
+2. The new owner opens the link and signs in with that Google account within seven days. They see nothing until you confirm.
+3. Return to the same page and select **Accept and transfer**.
 
-The installer should be authorised only for the home and the time of the work. When the work is finished, the owner disables or removes the access and checks that no operational grants remain. The installer does not administer the platform, does not invite other users and does not read confidential data in plain text.
+A Google sign-in from the last 15 minutes is required. If the notice appears, sign out, sign in again and retry.
 
-## Home transfer: not yet available
+With an additional home, its name, layout and devices pass to the new owner. Your credentials, history, recordings, tablets and sub-users of that home are deleted. The new owner enters their own credentials, uses their own PIN and adds their own sub-users.
 
-Transferring ownership of the home to another person is **in preparation and should not be taken as available**. Where transfer items appear, they should be used only if the function has been announced as active for your installation.
-
-By way of guidance, the intended process distinguishes who sends and who receives, requires confirmation with a PIN, uses a code with an expiry and allows pending offers to be revoked. Personal identity, PIN and preferences are not transferred with the home: the new owner uses their own account and their own settings.
-
-Until the function is active, to change who manages a home, contact support or your trusted installer instead of sharing accounts and PINs.
+The main home can be transferred only when it is the only one. Its new owner must reconnect the devices first.

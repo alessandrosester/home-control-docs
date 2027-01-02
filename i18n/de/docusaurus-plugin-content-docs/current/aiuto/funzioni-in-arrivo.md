@@ -13,7 +13,7 @@ Einige Funktionen sind vorbereitet oder in Prüfung, aber **noch nicht allgemein
 | Offene öffentliche Registrierung | Standardmäßig geschlossen; wo vorhanden, wird sie von dem kontrolliert, der die Installation verwaltet. Sie wird nicht allgemein versprochen |
 | Autonome Verteilung an Dritte | Von dieser Wiki nicht autorisiert: Für andere Personen zu installieren erfordert ausdrückliche Erlaubnis und verifizierte Verfahren |
 | Verallgemeinerte Delegationen und Installateur | Vollständige Einladungen und Gewährungen für jede Installation sind in Prüfung; verwende nur das, was der Eigentümer deines Hauses dir tatsächlich gewährt hat |
-| Übertragung des Eigentums des Hauses | Vorbereitet, aber noch nicht allgemein verfügbar; Identität, PIN und persönliche Präferenzen würden nicht übertragen, und die Hardware müsste erneut zugeordnet werden |
+| Übertragung des Eigentums des Hauses | Verfügbar ab Web 1.7.51, siehe [Benutzer und Freigaben](../impostazioni/utenti-e-condivisioni.md) |
 | Übertragung der allgemeinen Verwaltung | Vom Hausübertrag getrennter Vorgang, ebenfalls noch nicht allgemein verfügbar |
 | Android Auto | In Vorbereitung oder in Prüfung je nach Installation: Betrachte es nicht als verfügbar, bis es angekündigt und auf deinem Telefon autorisiert ist, bei stehendem Fahrzeug |
 | Google Home | Nur Vorbereitung: Es ist keine verfügbare Integration |

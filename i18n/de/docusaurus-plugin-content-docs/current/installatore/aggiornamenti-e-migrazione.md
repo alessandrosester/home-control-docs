@@ -56,11 +56,9 @@ Die Migration ist ein Vorgang für den Betreiber, keine Schaltfläche für den E
 
 Die Kennungen der Installation und des Projekts helfen dabei, die Kontinuität zu erkennen, aber sie gewähren allein keinen Zugang und beweisen nicht, dass ein neuer Standort vertrauenswürdig ist. Wenn die Kontinuitätsprüfung fehlschlägt, bleibe bei der alten Konfiguration und sende keine Zugangsdaten an den neuen Standort.
 
-## Übertragung eines Hauses: mit Vorsicht
+## Übertragung eines Hauses
 
-Die Übertragung des Eigentums an einem Haus und die der allgemeinen Verwaltung sind zwei getrennte Vorgänge. Sie sind vorbereitet, aber **noch nicht allgemein verfügbar**: Diese Wiki verspricht sie nicht und nennt keine Daten. Solange sie nicht aktiviert und angekündigt werden, gibt es kein Verfahren, dem eigenständig zu folgen wäre.
-
-Das vorgesehene Verhalten wird, wenn es aktiviert wird, beide Seiten schützen: Einmalige Einladung mit kurzer Frist an einen geprüften Empfänger, doppelte Bestätigung mit Google-Prüfung und PIN unter Anzeige von Identität und Haus, Möglichkeit des Widerrufs vor der Annahme, Kennung und Daten des Hauses bewahrt, Identität, PIN, Sitzungen und persönliche Vorlieben des alten Eigentümers nicht übertragen, vorherige Einladungen und Genehmigungen widerrufen, Hardware-Verbindungen mit den Zugangsdaten des neuen Eigentümers erneut zuzuordnen und historische Zugangsdaten niemals im Klartext übergeben.
+Der Eigentümer überträgt das geöffnete Haus in den allgemeinen Einstellungen. Folgen Sie [Benutzer und Freigaben](../impostazioni/utenti-e-condivisioni.md). Die Übertragung der allgemeinen Verwaltung ist ein eigener Vorgang und noch nicht verfügbar.
 
 ## Entfernungen und Schließung
 

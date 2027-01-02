@@ -56,11 +56,9 @@ Migration is an operator operation, not a button for the end user. In a safe sum
 
 The installation and project identifiers help to recognise continuity, but on their own they do not grant access and do not prove that a new location is trusted. If continuity verification fails, stay on the old configuration and do not send credentials to the new location.
 
-## Transferring a home: with caution
+## Transferring a home
 
-Transfer of ownership of a home and transfer of general administration are two separate operations. They are provided for but **not yet generally available**: this wiki does not promise them and does not indicate dates. Until they are enabled and announced, there is no procedure to follow independently.
-
-The intended behaviour, when it is enabled, protects both parties: a single-use invitation with a short expiry to a verified recipient, double confirmation with Google verification and PIN showing identity and home, the ability to revoke before acceptance, the home identifier and data preserved, the previous owner's identity, PIN, sessions and personal preferences not transferred, previous invitations and authorisations revoked, hardware connections to be re-associated with the new owner's credentials and historical credentials never handed over in plain text.
+The owner transfers the open home from the general settings. Follow [Users and sharing](../impostazioni/utenti-e-condivisioni.md). Transferring general administration is a separate operation and is not yet available.
 
 ## Removals and closure
 
