@@ -39,6 +39,17 @@ Antes de empezar, el operador que prepara la instalación debe haber predispuest
 
 Si falta aunque sea uno solo de estos elementos, no empieces. Que una página de instalación sea accesible no significa que cualquiera pueda reclamar la instalación: sin un código de un solo uso válido, el procedimiento no continúa.
 
+## Preparación desde el navegador
+
+Desde Web 1.7.50 no hacen falta línea de comandos ni ajustes del servidor.
+
+1. Sube el contenido de la carpeta `webroot` del paquete a la carpeta pública de tu alojamiento.
+2. Abre el sitio. La primera página comprueba PHP, extensiones, HTTPS y carpetas e indica qué falta.
+3. Pulsa el botón para crear la carpeta privada junto a la pública.
+4. Con el gestor de archivos del alojamiento abre `setup-code.php` en la carpeta privada, copia el código y pégalo en la página. El código demuestra que el alojamiento es tuyo.
+
+Si el alojamiento no permite una carpeta junto a la pública, un operador debe preparar la instalación.
+
 ## Asistente guiado en siete pasos
 
 El asistente muestra siempre en qué paso estás y señala los errores de forma genérica, sin exponer datos privados. La interfaz está predispuesta en italiano, inglés, francés, español y alemán.
@@ -143,6 +154,10 @@ En los pasos del 3 al 6 está presente el botón **Verificar de nuevo Google**. 
 | Interrupción durante el inicio | No borres datos ni configuraciones para reintentarlo: hace falta diagnóstico y restauración local por parte del operador |
 | Base de datos no vacía o no idónea | Detente: hace falta una base de datos dedicada y vacía, preparada por el operador |
 | Documentos locales no adecuados | Interrumpe el proceso y haz que se revisen antes de publicarlos |
+
+## Activar las notificaciones
+
+Las notificaciones pasan por un servicio central gestionado por el autor de Home Control. Abre Admin, pestaña **Notificaciones**, y copia el código de solicitud. Envíalo al autor: recibirás un código de activación válido solo para tu instalación. Pégalo en la misma página. Después inicia sesión desde la app Android en cada teléfono y permite las notificaciones.
 
 ## Justo después de la instalación
 

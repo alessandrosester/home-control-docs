@@ -39,6 +39,17 @@ Avant de commencer, l'opérateur qui prépare l'installation doit avoir prévu :
 
 S'il manque ne serait-ce qu'un seul de ces éléments, ne commencez pas. Une page d'installation accessible ne signifie pas que n'importe qui peut revendiquer l'installation : sans code à usage unique valide, la procédure ne continue pas.
 
+## Préparation depuis le navigateur
+
+Depuis Web 1.7.50, ni ligne de commande ni réglages du serveur ne sont nécessaires.
+
+1. Envoyez le contenu du dossier `webroot` du paquet dans le dossier public de votre hébergement.
+2. Ouvrez le site. La première page contrôle PHP, les extensions, HTTPS et les dossiers et indique ce qui manque.
+3. Appuyez sur le bouton pour créer le dossier privé à côté du dossier public.
+4. Avec le gestionnaire de fichiers de l’hébergement, ouvrez `setup-code.php` dans le dossier privé, copiez le code et collez-le dans la page. Le code prouve que l’hébergement est à vous.
+
+Si l’hébergement n’autorise pas de dossier à côté du dossier public, un opérateur doit préparer l’installation.
+
 ## Procédure guidée en sept étapes
 
 La procédure montre toujours à quelle étape vous vous trouvez et signale les erreurs de manière générique, sans exposer de données privées. L'interface est prévue en italien, anglais, français, espagnol et allemand.
@@ -143,6 +154,10 @@ Aux étapes 3 à 6 se trouve le bouton **Vérifier à nouveau Google**. Il ramè
 | Interruption pendant le démarrage | Ne supprimez pas de données ni de configurations pour réessayer : un diagnostic et une restauration locale par l'opérateur sont nécessaires |
 | Base de données non vide ou non adaptée | Arrêtez-vous : il faut une base de données dédiée et vide, préparée par l'opérateur |
 | Documents locaux non adaptés | Interrompez et faites-les relire avant de les publier |
+
+## Activer les notifications
+
+Les notifications passent par un service central géré par l’auteur de Home Control. Ouvrez Admin, onglet **Notifications**, et copiez le code de demande. Envoyez-le à l’auteur : vous recevrez un code d’activation valable uniquement pour votre installation. Collez-le dans la même page. Connectez-vous ensuite depuis l’application Android sur chaque téléphone et autorisez les notifications.
 
 ## Juste après l'installation
 

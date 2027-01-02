@@ -39,6 +39,17 @@ Vor Beginn muss der Betreiber, der die Installation vorbereitet, Folgendes berei
 
 Wenn auch nur eines dieser Elemente fehlt, beginne nicht. Eine erreichbare Installationsseite bedeutet nicht, dass irgendjemand die Installation für sich beanspruchen kann: Ohne gültigen Einmalcode geht das Verfahren nicht weiter.
 
+## Vorbereitung im Browser
+
+Ab Web 1.7.50 sind weder Befehlszeile noch Servereinstellungen nötig.
+
+1. Laden Sie den Inhalt des Ordners `webroot` aus dem Paket in den öffentlichen Ordner Ihres Hostings.
+2. Öffnen Sie die Website. Die erste Seite prüft PHP, Erweiterungen, HTTPS und Ordner und zeigt, was fehlt.
+3. Drücken Sie die Schaltfläche, um den privaten Ordner neben dem öffentlichen anzulegen.
+4. Öffnen Sie mit dem Dateimanager des Hostings `setup-code.php` im privaten Ordner, kopieren Sie den Code und fügen Sie ihn auf der Seite ein. Der Code belegt, dass das Hosting Ihnen gehört.
+
+Erlaubt das Hosting keinen Ordner neben dem öffentlichen, muss ein Betreiber die Installation vorbereiten.
+
 ## Geführtes Verfahren in sieben Schritten
 
 Das Verfahren zeigt immer, in welchem Schritt du dich befindest, und meldet Fehler in allgemeiner Form, ohne private Daten offenzulegen. Die Oberfläche ist in Italienisch, Englisch, Französisch, Spanisch und Deutsch vorbereitet.
@@ -143,6 +154,10 @@ In den Schritten 3 bis 6 ist die Schaltfläche **Google erneut prüfen** vorhand
 | Unterbrechung während des Starts | Lösche keine Daten oder Konfigurationen, um es erneut zu versuchen: Erforderlich sind Diagnose und lokale Wiederherstellung durch den Betreiber |
 | Datenbank nicht leer oder nicht geeignet | Halte an: Erforderlich ist eine eigene, leere Datenbank, die vom Betreiber vorbereitet wurde |
 | Lokale Dokumente nicht geeignet | Brich ab und lass sie vor der Veröffentlichung prüfen |
+
+## Benachrichtigungen aktivieren
+
+Benachrichtigungen laufen über einen zentralen Dienst des Autors von Home Control. Öffnen Sie Admin, Reiter **Benachrichtigungen**, und kopieren Sie den Anfragecode. Senden Sie ihn dem Autor: Sie erhalten einen Aktivierungscode, der nur für Ihre Installation gilt. Fügen Sie ihn auf derselben Seite ein. Melden Sie sich danach auf jedem Telefon in der Android-App an und erlauben Sie Benachrichtigungen.
 
 ## Unmittelbar nach der Installation
 

@@ -39,6 +39,17 @@ Prima di iniziare, l'operatore che prepara l'installazione deve aver predisposto
 
 Se manca anche uno solo di questi elementi, non iniziare. Una pagina di installazione raggiungibile non significa che chiunque possa rivendicare l'installazione: senza codice monouso valido la procedura non prosegue.
 
+## Preparazione dal browser
+
+Da Web 1.7.50 non servono riga di comando né impostazioni del server.
+
+1. Carica il contenuto della cartella `webroot` del pacchetto nella cartella pubblica del tuo hosting.
+2. Apri il sito. La prima pagina controlla PHP, estensioni, HTTPS e cartelle e indica che cosa manca.
+3. Premi il pulsante per creare la cartella privata accanto a quella pubblica.
+4. Con il gestore file dell’hosting apri `setup-code.php` nella cartella privata, copia il codice e incollalo nella pagina. Il codice dimostra che l’hosting è tuo.
+
+Se l’hosting non permette una cartella accanto a quella pubblica, serve la preparazione da parte di un operatore.
+
 ## Procedura guidata in sette passaggi
 
 La procedura mostra sempre a che passaggio sei e segnala gli errori in modo generico, senza esporre dati privati. L'interfaccia è predisposta in italiano, inglese, francese, spagnolo e tedesco.
@@ -143,6 +154,10 @@ Nei passaggi dal 3 al 6 è presente il pulsante **Verifica nuovamente Google**. 
 | Interruzione durante l'avvio | Non cancellare dati o configurazioni per riprovare: serve diagnosi e ripristino locale da parte dell'operatore |
 | Database non vuoto o non idoneo | Fermati: serve un database dedicato e vuoto, preparato dall'operatore |
 | Documenti locali non adatti | Interrompi e falli revisionare prima di pubblicarli |
+
+## Attivare le notifiche
+
+Le notifiche passano da un servizio centrale gestito dall’autore di Home Control. Apri Admin, scheda **Notifiche**, e copia il codice di richiesta. Invialo all’autore: riceverai un codice di attivazione, valido solo per la tua installazione. Incollalo nella stessa pagina. Poi, su ogni telefono, accedi dall’app Android e consenti le notifiche.
 
 ## Subito dopo l'installazione
 

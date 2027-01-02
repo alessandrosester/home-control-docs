@@ -5,6 +5,8 @@ software version increase.
 
 ## Unreleased
 
+- Documented sub-users in additional homes, preparation from the browser and the notification link in all five locales (Web 1.7.50).
+
 - Documented denied Google sign-ins and operator unblocking in all five locales. Removed obsolete code-based access guidance from the sign-in page.
 
 - Integrated the Android installation guidance for notifications and background activity in all five languages. Long permission names now wrap in tables on phones.
