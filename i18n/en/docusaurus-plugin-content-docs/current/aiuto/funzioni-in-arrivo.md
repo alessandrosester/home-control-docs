@@ -13,7 +13,7 @@ Some features are prepared or being verified, but **they are not yet generally a
 | Open public registration | Closed by default; where present it is controlled by whoever operates the installation. It is not promised in general |
 | Autonomous distribution to third parties | Not authorised by this wiki: installing for other people requires explicit permission and verified procedures |
 | Generalised delegations and installer | Complete invitations and grants for every installation are being verified; use only what the owner of your home has actually granted you |
-| Transfer of home ownership | Prepared but not yet generally available; personal identity, PIN and preferences would not be transferred and the hardware would need to be re-associated |
+| Transfer of home ownership | Available since Web 1.7.51, see [Users and sharing](../impostazioni/utenti-e-condivisioni.md) |
 | Transfer of general administration | An operation separate from the home transfer, likewise not yet generally available |
 | Android Auto | In preparation or being verified depending on the installation: do not consider it available until it is announced and authorised on your phone, with the vehicle stationary |
 | Google Home | Preparation only: it is not an available integration |

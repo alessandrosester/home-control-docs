@@ -56,11 +56,9 @@ La migration est une opération d'opérateur, pas un bouton pour l'utilisateur f
 
 Les identifiants de l'installation et du projet aident à reconnaître la continuité, mais à eux seuls ils n'accordent pas d'accès et ne prouvent pas qu'un nouveau lieu est fiable. Si la vérification de continuité échoue, restez sur l'ancienne configuration et n'envoyez pas d'identifiants au nouveau lieu.
 
-## Transfert d'une maison : avec précaution
+## Transfert d'une maison
 
-Le transfert de propriété d'une maison et celui de l'administration générale sont deux opérations séparées. Ils sont prévus mais **pas encore disponibles de manière générale** : ce wiki ne les promet pas et n'indique pas de dates. Tant qu'ils ne sont pas activés et annoncés, il n'existe pas de procédure à suivre en autonomie.
-
-Le comportement prévu, lorsqu'il sera activé, protège les deux parties : invitation à usage unique avec échéance courte à un destinataire vérifié, double confirmation avec vérification Google et PIN affichant l'identité et la maison, possibilité de révoquer avant l'acceptation, identifiant et données de la maison préservés, identité, PIN, sessions et préférences personnelles de l'ancien propriétaire non transférés, invitations et autorisations précédentes révoquées, liaisons matérielles à réassocier avec les identifiants du nouveau propriétaire et identifiants historiques jamais remis en clair.
+Le propriétaire transfère la maison ouverte depuis les paramètres généraux. Suivez [Utilisateurs et partages](../impostazioni/utenti-e-condivisioni.md). Le transfert de l’administration générale est une opération distincte, pas encore disponible.
 
 ## Retraits et fermeture
 

@@ -13,7 +13,7 @@ Alcune funzioni sono predisposte o in verifica, ma **non sono ancora disponibili
 | Registrazione pubblica aperta | Chiusa per impostazione predefinita; dove presente è controllata da chi gestisce l'installazione. Non è promessa in modo generale |
 | Distribuzione autonoma a terzi | Non autorizzata da questa wiki: installare per altre persone richiede permesso esplicito e procedure verificate |
 | Deleghe e installatore generalizzati | Inviti e concessioni complete per ogni installazione sono in verifica; usa solo ciò che il proprietario della tua casa ti ha effettivamente concesso |
-| Trasferimento di proprietà della casa | Predisposto ma non ancora disponibile in modo generale; identità, PIN e preferenze personali non si trasferirebbero e l'hardware andrebbe riassociato |
+| Trasferimento di proprietà della casa | Disponibile da Web 1.7.51, vedi [Utenti e condivisioni](../impostazioni/utenti-e-condivisioni.md) |
 | Trasferimento dell'amministrazione generale | Operazione separata dal trasferimento casa, anch'essa non ancora disponibile in modo generale |
 | Android Auto | In preparazione o in verifica a seconda dell'installazione: non considerarlo disponibile finché non è annunciato e autorizzato sul tuo telefono, a veicolo fermo |
 | Google Home | Solo predisposizione: non è un'integrazione disponibile |

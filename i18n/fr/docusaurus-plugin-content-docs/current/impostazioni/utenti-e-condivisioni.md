@@ -7,7 +7,7 @@ sidebar_position: 4
 # Utilisateurs et partages
 
 :::note
-Home Control Web 1.7.50 · Android 1.3.25
+Home Control Web 1.7.51 · Android 1.3.25
 :::
 
 ## Propriétaire
@@ -34,23 +34,18 @@ Dans les paramètres de l’application, activez le déverrouillage biométrique
 
 ## Maisons supplémentaires
 
-Chaque maison a ses propres sous-utilisateurs. Sélectionnez la maison dans le tableau de bord, ouvrez les sous-utilisateurs dans les **Paramètres** et ajoutez l’adresse Gmail. La personne ne voit que les appareils, les caméras et les notifications de cette maison. Le code PIN est celui du foyer, le même dans toutes vos maisons. Si vous supprimez une maison supplémentaire, ses sous-utilisateurs perdent immédiatement l’accès.
+Chaque maison a ses propres sous-utilisateurs. Ouvrez **Paramètres → Général**, choisissez la maison sous **Maisons** et touchez **Ouvrir le tableau de bord**. Ouvrez ensuite les sous-utilisateurs dans les **Paramètres** et ajoutez l’adresse Gmail. La personne ne voit que les appareils, les caméras et les notifications de cette maison. Le code PIN est celui du foyer, le même dans toutes vos maisons. Si vous supprimez une maison supplémentaire, ses sous-utilisateurs perdent immédiatement l’accès.
 
-## Partage de la maison et rôle d'installateur
+## Transférer la propriété d’une maison
 
-Là où la gestion des maisons est active, le propriétaire trouve pour chaque maison son propre rôle (Propriétaire, Installateur ou Invité) et les boutons de gestion. Les entrées visibles dépendent du rôle et de l'état de déploiement de la fonction.
+Le transfert concerne uniquement la maison ouverte à ce moment-là.
 
-| Contrôle | Effet |
-| --- | --- |
-| **Configuration de la maison** | Nom de la maison, nom du tableau de bord, fuseau horaire, étiquettes des appareils et éditeur de carte. Pour les rôles techniques aussi : secondes d'inactivité (15–86400, par défaut 60), luminosité au repos (0–100%, par défaut 20), luminosité active (0–100%, par défaut 70), interrupteur **Vibration** et bouton **Appliquer**. |
-| **Membres** | Liste des membres de la maison. Avec champ PIN de confirmation, **Accorder le rôle d'installateur** et **Révoquer le rôle d'installateur** pour chaque membre. |
+1. Ouvrez la maison, puis **Transférer la propriété** dans les paramètres généraux. Saisissez l’adresse Gmail du nouveau propriétaire et votre PIN, puis touchez **Envoyer l’invitation par e-mail**. Si la messagerie n’est pas configurée, un lien à partager apparaît.
+2. Le nouveau propriétaire ouvre le lien et se connecte avec ce compte Google dans les sept jours. Il ne voit rien avant votre confirmation.
+3. Revenez sur la même page et touchez **Accepter et transférer**.
 
-L'installateur ne doit être autorisé que pour la maison et le temps de l'intervention. Une fois le travail terminé, le propriétaire désactive ou retire l'accès et vérifie qu'il ne reste pas de concessions opérationnelles. L'installateur n'administre pas la plateforme, n'invite pas d'autres utilisateurs et ne lit pas de données réservées en clair.
+Une connexion Google de moins de 15 minutes est nécessaire. Si l’avis apparaît, déconnectez-vous, reconnectez-vous et réessayez.
 
-## Transfert de la maison : pas encore disponible
+Pour une maison supplémentaire, le nom, la disposition et les appareils sont transmis. Vos identifiants, l’historique, les enregistrements, les tablettes et les sous-utilisateurs de cette maison sont supprimés. Le nouveau propriétaire saisit ses identifiants, utilise son PIN et ajoute ses sous-utilisateurs.
 
-Le transfert de propriété de la maison à une autre personne est **en préparation et ne doit pas être tenu pour disponible**. Là où des entrées de transfert apparaissent, elles ne doivent être utilisées que si la fonction a été annoncée comme active pour votre installation.
-
-À titre d'orientation, le parcours prévu distingue qui envoie et qui reçoit, requiert une confirmation avec PIN, utilise un code avec expiration et permet de révoquer les offres en attente. L'identité personnelle, le PIN et les préférences ne se transfèrent pas avec la maison : le nouveau propriétaire utilise son propre compte et ses propres paramètres.
-
-Tant que la fonction n'est pas active, pour changer qui gère une maison, adressez-vous à l'assistance ou à l'installateur de confiance au lieu de partager compte et PIN.
+La maison principale ne peut être transférée que si elle est la seule. Son nouveau propriétaire doit d’abord reconnecter les appareils.

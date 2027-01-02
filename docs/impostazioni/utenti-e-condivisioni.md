@@ -7,7 +7,7 @@ sidebar_position: 4
 # Utenti e condivisioni
 
 :::note
-Home Control Web 1.7.50 · Android 1.3.25
+Home Control Web 1.7.51 · Android 1.3.25
 :::
 
 ## Proprietario
@@ -34,23 +34,18 @@ Nelle impostazioni dell’app puoi attivare lo sblocco biometrico per questo acc
 
 ## Case aggiuntive
 
-Ogni casa ha i propri subutenti. Seleziona la casa dalla dashboard, poi apri **Impostazioni → Subutenti** e aggiungi l’indirizzo Gmail. La persona vede soltanto i dispositivi, le telecamere e le notifiche di quella casa. Il PIN è quello della famiglia, uguale in tutte le tue case. Se elimini una casa aggiuntiva, i suoi subutenti perdono subito l’accesso.
+Ogni casa ha i propri subutenti. Apri **Impostazioni → Generali**, scegli la casa in **Case** e premi **Apri dashboard**. Poi apri **Impostazioni → Sub-utenti** e aggiungi l’indirizzo Gmail. La persona vede soltanto i dispositivi, le telecamere e le notifiche di quella casa. Il PIN è quello della famiglia, uguale in tutte le tue case. Se elimini una casa aggiuntiva, i suoi subutenti perdono subito l’accesso.
 
-## Condivisione della casa e ruolo installatore
+## Trasferire la proprietà di una casa
 
-Dove la gestione case è attiva, il proprietario trova per ogni casa il proprio ruolo (Proprietario, Installatore o Ospite) e i pulsanti di gestione. Le voci visibili dipendono dal ruolo e dallo stato di rilascio della funzione.
+Il trasferimento riguarda solo la casa aperta in quel momento.
 
-| Controllo | Effetto |
-| --- | --- |
-| **Configurazione casa** | Nome casa, nome dashboard, fuso orario, etichette dispositivi ed editor mappa. Per i ruoli tecnici anche: secondi di inattività (15–86400, predefinito 60), luminosità a riposo (0–100%, predefinito 20), luminosità attiva (0–100%, predefinito 70), interruttore **Vibrazione** e pulsante **Applica**. |
-| **Membri** | Elenco dei membri della casa. Con campo PIN di conferma, **Concedi ruolo installatore** e **Revoca ruolo installatore** per ciascun membro. |
+1. Apri la casa, poi **Impostazioni → Generali → Trasferisci proprietà**. Scrivi il Gmail del nuovo proprietario e il tuo PIN, poi premi **Invia invito email**. Se la posta non è configurata, compare un link da condividere.
+2. Il nuovo proprietario apre il link e accede con quell’account Google entro sette giorni. Finché non confermi, non vede nulla.
+3. Torna nella stessa pagina e premi **Accetta e trasferisci**.
 
-L'installatore va autorizzato solo per la casa e il tempo dell'intervento. A lavoro finito, il proprietario disattiva o rimuove l'accesso e verifica che non restino concessioni operative. L'installatore non amministra la piattaforma, non invita altri utenti e non legge dati riservati in chiaro.
+Serve un accesso Google degli ultimi 15 minuti. Se compare l’avviso, esci, accedi di nuovo e riprova.
 
-## Trasferimento della casa: non ancora disponibile
+Con una casa aggiuntiva passano nome, disposizione e dispositivi. Le tue credenziali, lo storico, le registrazioni, i tablet e i subutenti di quella casa vengono cancellati. Il nuovo proprietario inserisce le proprie credenziali, usa il proprio PIN e aggiunge i propri subutenti.
 
-Il trasferimento di proprietà della casa a un'altra persona è **in preparazione e non va dato per disponibile**. Dove compaiono voci di trasferimento, vanno usate solo se la funzione è stata annunciata come attiva per la tua installazione.
-
-A titolo di orientamento, il percorso previsto distingue chi invia e chi riceve, richiede conferma con PIN, usa un codice con scadenza e permette di revocare le offerte in attesa. Identità personale, PIN e preferenze non si trasferiscono con la casa: il nuovo proprietario usa il proprio account e le proprie impostazioni.
-
-Finché la funzione non è attiva, per cambiare chi gestisce una casa rivolgiti all'assistenza o all'installatore di fiducia invece di condividere account e PIN.
+La casa principale si trasferisce solo quando è l’unica. Il nuovo proprietario deve prima ricollegare i dispositivi.
